@@ -329,7 +329,7 @@ const CSS = FONTS + fs.readFileSync('assets/styles.css', 'utf8')
   .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n').replace(/\s*([{};:,>])\s*/g, '$1').replace(/;}/g, '}');
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
-for (const f of fs.readdirSync('assets')) fs.copyFileSync(path.join('assets', f), path.join(OUT, 'assets', f));
+fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
 const write = (name, html) => fs.writeFileSync(path.join(OUT, name), html);
 write('index.html', home());
 write('all-recipes.html', redirectPage(null));
