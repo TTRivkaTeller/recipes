@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "My Recipe Collection",
-  "short_name": "Recipes",
+  "name": "My Cooking Collection",
+  "short_name": "My Cooking",
   "description": "Recipes kids love to make and eat | מתכונים שילדים אוהבים להכין ולאכול",
   "lang": "en",
   "start_url": "./",
