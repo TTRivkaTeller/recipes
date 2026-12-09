@@ -695,3 +695,5 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .lp .lp-t-en, .lp .lp-t-he { line-height: 1.15; }
   .lp .lp-t-he { margin-top: 0; }
 }
+/* printed footer: English at the left edge, Hebrew at the right edge */
+@media print { .print-foot { display: flex !important; justify-content: space-between; align-items: baseline; } }
