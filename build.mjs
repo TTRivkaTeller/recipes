@@ -50,7 +50,7 @@ function page({ title, description, body, bodyClass = '' }) {
 <html lang="en" dir="ltr" data-lang="en">
 <head>
 <meta charset="utf-8">
-<script>var p=location.pathname;if(location.hostname.slice(-10)==='github.io'&&p.slice(-1)!=='/'&&p.split('/').pop().indexOf('.')<0)location.replace(p+'/'+location.search+location.hash)</script>
+<script>var p=location.pathname;if(location.hostname.slice(-10)==='github.io'&&p.slice(-1)!=='/'&&p.split('/').length===2)location.replace(p+'/'+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -70,18 +70,18 @@ function page({ title, description, body, bodyClass = '' }) {
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="bar wrap">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <span class="brand-mark">${ICON.logo}</span>
       <span class="brand-text"><b>${bi(SITE_NAME)}</b><small>${biAlt(SITE_NAME)}</small></span>
     </a>
     <nav class="top-nav" aria-label="Main">
-      <a href="baking.html">${bi(CATS.baking)}</a>
-      <a href="mains.html">${bi(CATS.mains)}</a>
-      <a href="sides.html">${bi(CATS.sides)}</a>
-      <a href="all-recipes.html">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
+      <a href="baking">${bi(CATS.baking)}</a>
+      <a href="mains">${bi(CATS.mains)}</a>
+      <a href="sides">${bi(CATS.sides)}</a>
+      <a href="all-recipes">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
     </nav>
     <div class="bar-buttons">
-      <a class="icon-btn" href="index.html#favourites" aria-label="My favourites">${ICON.heart}</a>
+      <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
     </div>
   </div>
@@ -119,7 +119,7 @@ function tile(r, cls = '') {
 }
 
 function card(r) {
-  return `<a class="card" href="${r.id}.html" data-cat="${r.category}">
+  return `<a class="card" href="${r.id}" data-cat="${r.category}">
   ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}
   <span class="card-title">${bi(r.title)}</span>
   <span class="card-sub">${biAlt(r.title)}</span>
@@ -127,7 +127,7 @@ function card(r) {
 }
 
 function row(r) {
-  return `<a class="row" href="${r.id}.html">
+  return `<a class="row" href="${r.id}">
   <span class="row-sq tint-${CATS[r.category].tint}">${ICON[r.category]}</span>
   <span class="row-text"><b>${bi(r.title)}</b><small>${biAlt(r.title)}</small></span>
   <span class="row-go">${ICON.chevron}</span>
@@ -147,7 +147,7 @@ function home() {
   </section>
 
   <div class="home-grid">
-    <a class="feature" href="${newest.id}.html">
+    <a class="feature" href="${newest.id}">
       ${tile(newest, 'big')}
       <div class="feature-text">
         <span class="pill-dark">${bi({ en: 'Newest', he: 'הכי חדש' })}</span>
@@ -157,7 +157,7 @@ function home() {
     </a>
     <div class="side-col">
       <div class="cats">
-        ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}.html">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
+        ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
       </div>
     </div>
   </div>
@@ -168,14 +168,14 @@ function home() {
   </section>
 
   <section class="shelf">
-    <div class="shelf-head"><h2>${bi({ en: 'Easy for little chefs', he: 'קל לשפים קטנים' })}</h2><a href="all-recipes.html">${bi({ en: 'All', he: 'הכל' })}</a></div>
+    <div class="shelf-head"><h2>${bi({ en: 'Easy for little chefs', he: 'קל לשפים קטנים' })}</h2><a href="all-recipes">${bi({ en: 'All', he: 'הכל' })}</a></div>
     <div class="scroller">${easy.map(card).join('\n')}</div>
   </section>
 
   <section class="recent">
     <h2>${bi({ en: 'Recently added', he: 'נוספו לאחרונה' })}</h2>
     <div class="rows">${recipes.slice(0, 8).map(row).join('\n')}</div>
-    <a class="more" href="all-recipes.html">${bi({ en: `See all ${recipes.length} recipes`, he: `לכל ${recipes.length} המתכונים` })}</a>
+    <a class="more" href="all-recipes">${bi({ en: `See all ${recipes.length} recipes`, he: `לכל ${recipes.length} המתכונים` })}</a>
   </section>
 </div>`;
   return page({ title: `${SITE_NAME.en} | ${SITE_NAME.he}`, description: `${TAGLINE.en}. ${TAGLINE.he}.`, body, bodyClass: 'is-home' });
@@ -184,7 +184,7 @@ function home() {
 // ---------- list pages ----------
 function list(active) {
   const heading = active ? CATS[active] : { en: 'All recipes', he: 'כל המתכונים' };
-  const chips = [['all', { en: 'All', he: 'הכל' }, 'all-recipes.html'], ...Object.entries(CATS).map(([k, c]) => [k, c, `${k}.html`])];
+  const chips = [['all', { en: 'All', he: 'הכל' }, 'all-recipes'], ...Object.entries(CATS).map(([k, c]) => [k, c, `${k}`])];
   const body = `
 <div class="wrap list">
   <h1>${bi(heading)}</h1>
@@ -245,11 +245,11 @@ function recipePage(r) {
 <article class="recipe" data-id="${r.id}">
   <div class="recipe-hero">
     ${tile(r, 'hero')}
-    <a class="back-btn no-print" href="${r.category}.html" aria-label="Back">${ICON.back}</a>
+    <a class="back-btn no-print" href="${r.category}" aria-label="Back">${ICON.back}</a>
   </div>
   <div class="wrap recipe-wrap">
     <section class="intro">
-      <a class="eyebrow" href="${r.category}.html">${bi(c)}</a>
+      <a class="eyebrow" href="${r.category}">${bi(c)}</a>
       <h1>${bi(r.title)}</h1>
       <p class="sub-title">${biAlt(r.title)}</p>
       <p class="desc">${bi(r.description)}</p>
@@ -313,7 +313,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
 // VERSION changes on every build, so a new site version replaces the old copies.
 fs.writeFileSync(path.join(OUT, 'sw.js'), `// Generated by build.mjs — do not edit by hand.
 const CACHE = 'recipes-${VERSION}';
-const CORE = ['./', 'index.html', 'all-recipes.html', 'baking.html', 'mains.html', 'sides.html', 'search.json',
+const CORE = ['./', 'all-recipes', 'baking', 'mains', 'sides', 'search.json',
   'manifest.webmanifest', 'assets/styles.css?v=${VERSION}', 'assets/app.js?v=${VERSION}', 'assets/favicon.ico',
   'assets/icon-192.png', 'assets/icon-512.png'];
 
@@ -323,7 +323,7 @@ self.addEventListener('install', (e) => {
     await Promise.allSettled(CORE.map((u) => cache.add(u)));
     try {
       const idx = await (await fetch('search.json')).json();
-      await Promise.allSettled(idx.map((r) => cache.add(r.id + '.html')));
+      await Promise.allSettled(idx.map((r) => cache.add(r.id)));
     } catch (err) {}
     await self.skipWaiting();
   })());
@@ -346,9 +346,10 @@ self.addEventListener('fetch', (e) => {
     // pages: show the saved copy straight away (works offline) and refresh it in the background
     e.respondWith((async () => {
       const cache = await caches.open(CACHE);
-      const hit = await cache.match(req, { ignoreSearch: true });
+      const p = url.pathname;
+      const hit = (await cache.match(req, { ignoreSearch: true })) || (await cache.match(p.endsWith('/') ? './' : p.slice(1)));
       const fresh = fetch(req).then((res) => { if (res.ok) cache.put(req, res.clone()); return res; }).catch(() => null);
-      return hit || (await fresh) || (await cache.match('index.html')) || Response.error();
+      return hit || (await fresh) || (await cache.match('./')) || Response.error();
     })());
     return;
   }
