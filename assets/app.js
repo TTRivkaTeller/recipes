@@ -8,7 +8,7 @@
   };
   var lang = function () { return root.dataset.lang === 'he' ? 'he' : 'en'; };
   var CAT = { baking: { en: 'Baking', he: 'אפייה', tint: 'pink' }, mains: { en: 'Main dishes', he: 'מנות עיקריות', tint: 'yellow' }, sides: { en: 'Side dishes', he: 'תוספות', tint: 'teal' } };
-  var SVG = {"baking": "<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg>", "mains": "<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg>", "sides": "<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg>"};
+  var SVG = {"baking": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 20h16\"/><path d=\"M5 20v-7h14v7\"/><path d=\"M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0\"/><path d=\"M12 13V9\"/><path d=\"M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z\"/></svg>", "mains": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z\"/><path d=\"M2 11h2M20 11h2\"/><path d=\"M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4\"/></svg>", "sides": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z\"/><path d=\"M5 19l7-7\"/></svg>"};
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function toast(msg) {
     var t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
