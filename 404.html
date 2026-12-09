@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=mxg55uy0">
+<link rel="stylesheet" href="assets/styles.css?v=mxg5zyv2">
 <script>try{var l=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='he'?'he':'en');document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr'}catch(e){}</script>
 </head>
 <body class="">
@@ -26,6 +26,14 @@
       <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg></span>
       <span class="brand-text"><b><span class="t-en" lang="en">My Cooking Collection</span><span class="t-he" lang="he" dir="rtl">אוסף הבישולים שלי</span></b><small><span class="x-en" lang="he" dir="rtl">אוסף הבישולים שלי</span><span class="x-he" lang="en" dir="ltr">My Cooking Collection</span></small></span>
     </a>
+    <div class="bar-search">
+    <div class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
+          data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+    </div>
     <nav class="top-nav" aria-label="Main">
       <a href="baking"><span class="t-en" lang="en">Baking</span><span class="t-he" lang="he" dir="rtl">אפייה</span></a>
       <a href="mains"><span class="t-en" lang="en">Main dishes</span><span class="t-he" lang="he" dir="rtl">מנות עיקריות</span></a>
@@ -35,14 +43,6 @@
     <div class="bar-buttons">
       <a class="icon-btn" href="./#favourites" aria-label="My favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></a>
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
-    </div>
-  </div>
-  <div class="wrap search-wrap">
-    <div class="search" role="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-        data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
-      <div class="search-results" id="search-results" hidden></div>
     </div>
   </div>
 </header>
@@ -57,6 +57,6 @@
     <p class="small">© 2026 Rivka Teller et al.</p>
   </div>
 </footer>
-<script src="assets/app.js?v=mxg55uy0" defer></script>
+<script src="assets/app.js?v=mxg5zyv2" defer></script>
 </body>
 </html>

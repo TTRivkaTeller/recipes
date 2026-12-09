@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=mxg55uy0">
+<link rel="stylesheet" href="assets/styles.css?v=mxg5zyv2">
 <script>try{var l=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='he'?'he':'en');document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr'}catch(e){}</script>
 </head>
 <body class="">
@@ -26,6 +26,14 @@
       <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg></span>
       <span class="brand-text"><b><span class="t-en" lang="en">My Cooking Collection</span><span class="t-he" lang="he" dir="rtl">אוסף הבישולים שלי</span></b><small><span class="x-en" lang="he" dir="rtl">אוסף הבישולים שלי</span><span class="x-he" lang="en" dir="ltr">My Cooking Collection</span></small></span>
     </a>
+    <div class="bar-search">
+    <div class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
+          data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+    </div>
     <nav class="top-nav" aria-label="Main">
       <a href="baking"><span class="t-en" lang="en">Baking</span><span class="t-he" lang="he" dir="rtl">אפייה</span></a>
       <a href="mains"><span class="t-en" lang="en">Main dishes</span><span class="t-he" lang="he" dir="rtl">מנות עיקריות</span></a>
@@ -35,14 +43,6 @@
     <div class="bar-buttons">
       <a class="icon-btn" href="./#favourites" aria-label="My favourites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></a>
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
-    </div>
-  </div>
-  <div class="wrap search-wrap">
-    <div class="search" role="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-        data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
-      <div class="search-results" id="search-results" hidden></div>
     </div>
   </div>
 </header>
@@ -56,45 +56,53 @@
     <a class="chip" href="mains"><span class="t-en" lang="en">Main dishes</span><span class="t-he" lang="he" dir="rtl">מנות עיקריות</span> <span class="n">12</span></a>
     <a class="chip on" href="sides" aria-current="page"><span class="t-en" lang="en">Side dishes</span><span class="t-he" lang="he" dir="rtl">תוספות</span> <span class="n">8</span></a>
   </nav>
-  <div class="grid"><a class="card" href="courgettes-tomato-sauce" data-cat="sides">
+  <div class="grid"><a class="card" href="courgettes-tomato-sauce" data-id="courgettes-tomato-sauce" data-cat="sides" data-level="easy" data-time="short">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Courgettes in Tomato Sauce with Olives</span><span class="t-he" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span><span class="x-he" lang="en" dir="ltr">Courgettes in Tomato Sauce with Olives</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
 </a>
-<a class="card" href="honey-carrot-basmati-rice" data-cat="sides">
+<a class="card" href="honey-carrot-basmati-rice" data-id="honey-carrot-basmati-rice" data-cat="sides" data-level="easy" data-time="mid">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Honey Carrot Basmati Rice Pilaf</span><span class="t-he" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span><span class="x-he" lang="en" dir="ltr">Honey Carrot Basmati Rice Pilaf</span></span>
+  <span class="card-meta"><span class="t-en">40 min · Easy</span><span class="t-he">40 דקות · קל</span></span>
 </a>
-<a class="card" href="sushi-rice" data-cat="sides">
+<a class="card" href="sushi-rice" data-id="sushi-rice" data-cat="sides" data-level="easy" data-time="mid">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Simple Sushi Rice</span><span class="t-he" lang="he" dir="rtl">אורז סושי פשוט</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">אורז סושי פשוט</span><span class="x-he" lang="en" dir="ltr">Simple Sushi Rice</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
 </a>
-<a class="card" href="potato-kugel" data-cat="sides">
+<a class="card" href="potato-kugel" data-id="potato-kugel" data-cat="sides" data-level="easy" data-time="long">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Potato Kugel</span><span class="t-he" lang="he" dir="rtl">קוגל תפוחי אדמה</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קוגל תפוחי אדמה</span><span class="x-he" lang="en" dir="ltr">Potato Kugel</span></span>
+  <span class="card-meta"><span class="t-en">75 min · Easy</span><span class="t-he">75 דקות · קל</span></span>
 </a>
-<a class="card" href="kneidelach" data-cat="sides">
+<a class="card" href="kneidelach" data-id="kneidelach" data-cat="sides" data-level="easy" data-time="mid">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Kneidelach</span><span class="t-he" lang="he" dir="rtl">קניידלך</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קניידלך</span><span class="x-he" lang="en" dir="ltr">Kneidelach</span></span>
+  <span class="card-meta"><span class="t-en">35 min · Easy</span><span class="t-he">35 דקות · קל</span></span>
 </a>
-<a class="card" href="honey-garlic-green-beans" data-cat="sides">
+<a class="card" href="honey-garlic-green-beans" data-id="honey-garlic-green-beans" data-cat="sides" data-level="easy" data-time="short">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Honey Garlic Green Beans</span><span class="t-he" lang="he" dir="rtl">שעועית ירוקה ברוטב דבש ושום</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">שעועית ירוקה ברוטב דבש ושום</span><span class="x-he" lang="en" dir="ltr">Honey Garlic Green Beans</span></span>
+  <span class="card-meta"><span class="t-en">15 min · Easy</span><span class="t-he">15 דקות · קל</span></span>
 </a>
-<a class="card" href="potato-latkes" data-cat="sides">
+<a class="card" href="potato-latkes" data-id="potato-latkes" data-cat="sides" data-level="easy" data-time="short">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Classic Potato Latkes</span><span class="t-he" lang="he" dir="rtl">לביבות תפוחי אדמה קלאסיות</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">לביבות תפוחי אדמה קלאסיות</span><span class="x-he" lang="en" dir="ltr">Classic Potato Latkes</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
 </a>
-<a class="card" href="resek-tomato-dip" data-cat="sides">
+<a class="card" href="resek-tomato-dip" data-id="resek-tomato-dip" data-cat="sides" data-level="easy" data-time="long">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Resek (Tomato Dip)</span><span class="t-he" lang="he" dir="rtl">רסק עגבניות ביתי</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">רסק עגבניות ביתי</span><span class="x-he" lang="en" dir="ltr">Resek (Tomato Dip)</span></span>
+  <span class="card-meta"><span class="t-en">2.5 hours · Easy</span><span class="t-he">שעתיים וחצי · קל</span></span>
 </a></div>
 </div>
 </main>
@@ -106,6 +114,6 @@
     <p class="small">© 2026 Rivka Teller et al.</p>
   </div>
 </footer>
-<script src="assets/app.js?v=mxg55uy0" defer></script>
+<script src="assets/app.js?v=mxg5zyv2" defer></script>
 </body>
 </html>

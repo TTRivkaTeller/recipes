@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/styles.css?v=mxg55uy0">
+<link rel="stylesheet" href="assets/styles.css?v=mxg5zyv2">
 <script>try{var l=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='he'?'he':'en');document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr'}catch(e){}</script>
 </head>
 <body class="is-home">
@@ -26,6 +26,14 @@
       <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg></span>
       <span class="brand-text"><b><span class="t-en" lang="en">My Cooking Collection</span><span class="t-he" lang="he" dir="rtl">אוסף הבישולים שלי</span></b><small><span class="x-en" lang="he" dir="rtl">אוסף הבישולים שלי</span><span class="x-he" lang="en" dir="ltr">My Cooking Collection</span></small></span>
     </a>
+    <div class="bar-search">
+    <div class="search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
+          data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+    </div>
     <nav class="top-nav" aria-label="Main">
       <a href="baking"><span class="t-en" lang="en">Baking</span><span class="t-he" lang="he" dir="rtl">אפייה</span></a>
       <a href="mains"><span class="t-en" lang="en">Main dishes</span><span class="t-he" lang="he" dir="rtl">מנות עיקריות</span></a>
@@ -37,18 +45,302 @@
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
     </div>
   </div>
-  <div class="wrap search-wrap">
-    <div class="search" role="search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-        data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
-      <div class="search-results" id="search-results" hidden></div>
-    </div>
-  </div>
 </header>
 <main id="main">
 
-<div class="wrap home">
+<div class="wrap home-desk">
+  <aside class="filters" aria-label="Filters">
+    <div class="f-group">
+      <h2><span class="t-en" lang="en">Category</span><span class="t-he" lang="he" dir="rtl">קטגוריה</span></h2>
+      <button type="button" class="f-cat on" data-f-cat="all" aria-pressed="true"><span class="f-name"><span class="t-en" lang="en">All recipes</span><span class="t-he" lang="he" dir="rtl">כל המתכונים</span></span><span class="n">42</span></button>
+      <button type="button" class="f-cat tint-pink-on" data-f-cat="baking" aria-pressed="false"><span class="f-name"><span class="t-en" lang="en">Baking</span><span class="t-he" lang="he" dir="rtl">אפייה</span></span><span class="n">22</span></button>
+      <button type="button" class="f-cat tint-yellow-on" data-f-cat="mains" aria-pressed="false"><span class="f-name"><span class="t-en" lang="en">Main dishes</span><span class="t-he" lang="he" dir="rtl">מנות עיקריות</span></span><span class="n">12</span></button>
+      <button type="button" class="f-cat tint-teal-on" data-f-cat="sides" aria-pressed="false"><span class="f-name"><span class="t-en" lang="en">Side dishes</span><span class="t-he" lang="he" dir="rtl">תוספות</span></span><span class="n">8</span></button>
+    </div>
+    <div class="f-group">
+      <h2><span class="t-en" lang="en">How hard?</span><span class="t-he" lang="he" dir="rtl">כמה קשה?</span></h2>
+      <label class="f-check"><input type="checkbox" data-f-level="very easy"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Very easy</span><span class="t-he" lang="he" dir="rtl">קל מאוד</span></label>
+      <label class="f-check"><input type="checkbox" data-f-level="easy"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Easy</span><span class="t-he" lang="he" dir="rtl">קל</span></label>
+      <label class="f-check"><input type="checkbox" data-f-level="medium"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Medium</span><span class="t-he" lang="he" dir="rtl">בינוני</span></label>
+    </div>
+    <div class="f-group">
+      <h2><span class="t-en" lang="en">How long?</span><span class="t-he" lang="he" dir="rtl">כמה זמן?</span></h2>
+      <label class="f-check"><input type="checkbox" data-f-time="short"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Under 30 min</span><span class="t-he" lang="he" dir="rtl">עד חצי שעה</span></label>
+      <label class="f-check"><input type="checkbox" data-f-time="mid"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Under an hour</span><span class="t-he" lang="he" dir="rtl">עד שעה</span></label>
+      <label class="f-check"><input type="checkbox" data-f-time="long"><span class="box" aria-hidden="true"></span><span class="t-en" lang="en">Longer</span><span class="t-he" lang="he" dir="rtl">יותר משעה</span></label>
+    </div>
+    <button type="button" class="f-fav" data-f-fav aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="f-name"><span class="t-en" lang="en">My favourites</span><span class="t-he" lang="he" dir="rtl">המועדפים שלי</span></span></button>
+  </aside>
+  <div class="desk-main">
+    <div class="desk-hello">
+      <h1><span class="t-en" lang="en">What are we cooking today?</span><span class="t-he" lang="he" dir="rtl">מה מבשלים היום?</span></h1>
+      <p><span class="t-en" lang="en">42 recipes kids love to make and eat</span><span class="t-he" lang="he" dir="rtl">42 מתכונים שילדים אוהבים להכין ולאכול</span></p>
+    </div>
+    <a class="feature-row" href="coffee-crinkle-cookies">
+      <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+      <div class="feature-row-text">
+        <span class="pill-dark"><span class="t-en" lang="en">Newest</span><span class="t-he" lang="he" dir="rtl">הכי חדש</span></span>
+        <span class="feature-title"><span class="t-en" lang="en">Coffee Crinkle Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות קפה קמוטות</span></span>
+        <span class="feature-desc"><span class="t-en" lang="en">Soft coffee cookies with a beautiful crinkled sugar coating!</span><span class="t-he" lang="he" dir="rtl">עוגיות קפה רכות עם ציפוי סוכר קמוט ויפהפה!</span></span>
+      </div>
+    </a>
+    <div class="desk-head"><h2 data-f-heading><span class="t-en" lang="en">All recipes</span><span class="t-he" lang="he" dir="rtl">כל המתכונים</span></h2><span class="desk-count"><span class="t-en"><b data-n>42</b> recipes</span><span class="t-he"><b data-n>42</b> מתכונים</span></span></div>
+    <div class="desk-grid"><a class="card" href="coffee-crinkle-cookies" data-id="coffee-crinkle-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Coffee Crinkle Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות קפה קמוטות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות קפה קמוטות</span><span class="x-he" lang="en" dir="ltr">Coffee Crinkle Cookies</span></span>
+  <span class="card-meta"><span class="t-en">25 min · Easy</span><span class="t-he">25 דקות · קל</span></span>
+</a>
+<a class="card" href="courgettes-tomato-sauce" data-id="courgettes-tomato-sauce" data-cat="sides" data-level="easy" data-time="short">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Courgettes in Tomato Sauce with Olives</span><span class="t-he" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span><span class="x-he" lang="en" dir="ltr">Courgettes in Tomato Sauce with Olives</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="unstuffed-cabbage" data-id="unstuffed-cabbage" data-cat="mains" data-level="medium" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Unstuffed Cabbage</span><span class="t-he" lang="he" dir="rtl">כרוב ממולא לא ממולא</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">כרוב ממולא לא ממולא</span><span class="x-he" lang="en" dir="ltr">Unstuffed Cabbage</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Medium</span><span class="t-he">60 דקות · בינוני</span></span>
+</a>
+<a class="card" href="bagels" data-id="bagels" data-cat="baking" data-level="easy" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Bagels</span><span class="t-he" lang="he" dir="rtl">בייגלס</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">בייגלס</span><span class="x-he" lang="en" dir="ltr">Bagels</span></span>
+  <span class="card-meta"><span class="t-en">2 hours · Easy</span><span class="t-he">שעתיים · קל</span></span>
+</a>
+<a class="card" href="one-bowl-cinnamon-swirl-cake" data-id="one-bowl-cinnamon-swirl-cake" data-cat="baking" data-level="easy" data-time="mid">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">One-Bowl Cinnamon Swirl Cake</span><span class="t-he" lang="he" dir="rtl">עוגת קינמון בקערה אחת</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת קינמון בקערה אחת</span><span class="x-he" lang="en" dir="ltr">One-Bowl Cinnamon Swirl Cake</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
+</a>
+<a class="card" href="apple-crumb-pie" data-id="apple-crumb-pie" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Apple Crumb Pie</span><span class="t-he" lang="he" dir="rtl">פאי תפוחים עם פירורים</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פאי תפוחים עם פירורים</span><span class="x-he" lang="en" dir="ltr">Apple Crumb Pie</span></span>
+  <span class="card-meta"><span class="t-en">72 min · Medium</span><span class="t-he">72 דקות · בינוני</span></span>
+</a>
+<a class="card" href="honey-cake" data-id="honey-cake" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Majestic and Moist Honey Cake</span><span class="t-he" lang="he" dir="rtl">עוגת דבש לחה ומושלמת</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת דבש לחה ומושלמת</span><span class="x-he" lang="en" dir="ltr">Majestic and Moist Honey Cake</span></span>
+  <span class="card-meta"><span class="t-en">75 min · Medium</span><span class="t-he">75 דקות · בינוני</span></span>
+</a>
+<a class="card" href="honey-carrot-basmati-rice" data-id="honey-carrot-basmati-rice" data-cat="sides" data-level="easy" data-time="mid">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Honey Carrot Basmati Rice Pilaf</span><span class="t-he" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span><span class="x-he" lang="en" dir="ltr">Honey Carrot Basmati Rice Pilaf</span></span>
+  <span class="card-meta"><span class="t-en">40 min · Easy</span><span class="t-he">40 דקות · קל</span></span>
+</a>
+<a class="card" href="lasagna" data-id="lasagna" data-cat="mains" data-level="medium" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Fresh Cherry Tomato Lasagna</span><span class="t-he" lang="he" dir="rtl">לזניה עם עגבניות שרי טריות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">לזניה עם עגבניות שרי טריות</span><span class="x-he" lang="en" dir="ltr">Fresh Cherry Tomato Lasagna</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Medium</span><span class="t-he">60 דקות · בינוני</span></span>
+</a>
+<a class="card" href="hershey-chocolate-cake" data-id="hershey-chocolate-cake" data-cat="baking" data-level="easy" data-time="mid">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Hershey's Perfect Chocolate Cake</span><span class="t-he" lang="he" dir="rtl">עוגת שוקולד מושלמת של הרשי</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת שוקולד מושלמת של הרשי</span><span class="x-he" lang="en" dir="ltr">Hershey's Perfect Chocolate Cake</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
+</a>
+<a class="card" href="pizza-dough" data-id="pizza-dough" data-cat="mains" data-level="easy" data-time="short">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Pizza Dough</span><span class="t-he" lang="he" dir="rtl">בצק לפיצה</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">בצק לפיצה</span><span class="x-he" lang="en" dir="ltr">Pizza Dough</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="sushi-rice" data-id="sushi-rice" data-cat="sides" data-level="easy" data-time="mid">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Simple Sushi Rice</span><span class="t-he" lang="he" dir="rtl">אורז סושי פשוט</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">אורז סושי פשוט</span><span class="x-he" lang="en" dir="ltr">Simple Sushi Rice</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
+</a>
+<a class="card" href="bbq-chicken-rice" data-id="bbq-chicken-rice" data-cat="mains" data-level="easy" data-time="long">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">BBQ Chicken and Rice</span><span class="t-he" lang="he" dir="rtl">עוף בברביקיו עם אורז</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוף בברביקיו עם אורז</span><span class="x-he" lang="en" dir="ltr">BBQ Chicken and Rice</span></span>
+  <span class="card-meta"><span class="t-en">70 min · Easy</span><span class="t-he">70 דקות · קל</span></span>
+</a>
+<a class="card" href="classic-chicken-soup" data-id="classic-chicken-soup" data-cat="mains" data-level="easy" data-time="long">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Classic Chicken Soup</span><span class="t-he" lang="he" dir="rtl">מרק עוף קלאסי</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">מרק עוף קלאסי</span><span class="x-he" lang="en" dir="ltr">Classic Chicken Soup</span></span>
+  <span class="card-meta"><span class="t-en">4.5 hours · Easy</span><span class="t-he">4.5 שעות · קל</span></span>
+</a>
+<a class="card" href="potato-kugel" data-id="potato-kugel" data-cat="sides" data-level="easy" data-time="long">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Potato Kugel</span><span class="t-he" lang="he" dir="rtl">קוגל תפוחי אדמה</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קוגל תפוחי אדמה</span><span class="x-he" lang="en" dir="ltr">Potato Kugel</span></span>
+  <span class="card-meta"><span class="t-en">75 min · Easy</span><span class="t-he">75 דקות · קל</span></span>
+</a>
+<a class="card" href="shepherds-pie" data-id="shepherds-pie" data-cat="mains" data-level="easy" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Shepherd's Pie</span><span class="t-he" lang="he" dir="rtl">פאי רועים</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פאי רועים</span><span class="x-he" lang="en" dir="ltr">Shepherd's Pie</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Easy</span><span class="t-he">60 דקות · קל</span></span>
+</a>
+<a class="card" href="kneidelach" data-id="kneidelach" data-cat="sides" data-level="easy" data-time="mid">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Kneidelach</span><span class="t-he" lang="he" dir="rtl">קניידלך</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קניידלך</span><span class="x-he" lang="en" dir="ltr">Kneidelach</span></span>
+  <span class="card-meta"><span class="t-en">35 min · Easy</span><span class="t-he">35 דקות · קל</span></span>
+</a>
+<a class="card" href="ultimate-oreo-cake" data-id="ultimate-oreo-cake" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Ultimate Oreo Cake</span><span class="t-he" lang="he" dir="rtl">עוגת אוריאו מושלמת</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת אוריאו מושלמת</span><span class="x-he" lang="en" dir="ltr">Ultimate Oreo Cake</span></span>
+  <span class="card-meta"><span class="t-en">90 min · Medium</span><span class="t-he">90 דקות · בינוני</span></span>
+</a>
+<a class="card" href="quick-focaccia" data-id="quick-focaccia" data-cat="baking" data-level="easy" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Quick Focaccia</span><span class="t-he" lang="he" dir="rtl">פוקצ'ה מהירה</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פוקצ'ה מהירה</span><span class="x-he" lang="en" dir="ltr">Quick Focaccia</span></span>
+  <span class="card-meta"><span class="t-en">90 min · Easy</span><span class="t-he">90 דקות · קל</span></span>
+</a>
+<a class="card" href="brownie-hamantaschen" data-id="brownie-hamantaschen" data-cat="baking" data-level="medium" data-time="mid">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Brownie Hamantaschen</span><span class="t-he" lang="he" dir="rtl">אוזני המן בראוניז</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">אוזני המן בראוניז</span><span class="x-he" lang="en" dir="ltr">Brownie Hamantaschen</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Medium</span><span class="t-he">45 דקות · בינוני</span></span>
+</a>
+<a class="card" href="hamburger-soup" data-id="hamburger-soup" data-cat="mains" data-level="easy" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Hamburger Soup</span><span class="t-he" lang="he" dir="rtl">מרק המבורגר</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">מרק המבורגר</span><span class="x-he" lang="en" dir="ltr">Hamburger Soup</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Easy</span><span class="t-he">60 דקות · קל</span></span>
+</a>
+<a class="card" href="rustic-bread" data-id="rustic-bread" data-cat="baking" data-level="easy" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Easy No-Knead Rustic Bread</span><span class="t-he" lang="he" dir="rtl">לחם כפרי קל ללא לישה</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">לחם כפרי קל ללא לישה</span><span class="x-he" lang="en" dir="ltr">Easy No-Knead Rustic Bread</span></span>
+  <span class="card-meta"><span class="t-en">2 hours 10 min · Easy</span><span class="t-he">שעתיים ו-10 דקות · קל</span></span>
+</a>
+<a class="card" href="sprinkle-cookies" data-id="sprinkle-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Sprinkle Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות עם סוכריות צבעוניות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות עם סוכריות צבעוניות</span><span class="x-he" lang="en" dir="ltr">Sprinkle Cookies</span></span>
+  <span class="card-meta"><span class="t-en">25 min · Easy</span><span class="t-he">25 דקות · קל</span></span>
+</a>
+<a class="card" href="easy-spicy-maple-wings" data-id="easy-spicy-maple-wings" data-cat="mains" data-level="very easy" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Easy Spicy Maple Wings</span><span class="t-he" lang="he" dir="rtl">כנפיים חריפות במייפל - הכי קל שיש</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">כנפיים חריפות במייפל - הכי קל שיש</span><span class="x-he" lang="en" dir="ltr">Easy Spicy Maple Wings</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Very Easy</span><span class="t-he">45 דקות · קל מאוד</span></span>
+</a>
+<a class="card" href="lemon-pound-cake" data-id="lemon-pound-cake" data-cat="baking" data-level="easy" data-time="mid">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Glazed Lemon Pound Cake</span><span class="t-he" lang="he" dir="rtl">עוגת לימון</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת לימון</span><span class="x-he" lang="en" dir="ltr">Glazed Lemon Pound Cake</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Easy</span><span class="t-he">60 דקות · קל</span></span>
+</a>
+<a class="card" href="chocolate-babka" data-id="chocolate-babka" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Chocolate Babka with Crumble</span><span class="t-he" lang="he" dir="rtl">בבקה שוקולד עם שטרויזל</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">בבקה שוקולד עם שטרויזל</span><span class="x-he" lang="en" dir="ltr">Chocolate Babka with Crumble</span></span>
+  <span class="card-meta"><span class="t-en">75 min · Medium</span><span class="t-he">75 דקות · בינוני</span></span>
+</a>
+<a class="card" href="grape-juice-chicken" data-id="grape-juice-chicken" data-cat="mains" data-level="easy" data-time="long">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Sweet and Tangy Grape Juice Chicken</span><span class="t-he" lang="he" dir="rtl">עוף במיץ ענבים</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוף במיץ ענבים</span><span class="x-he" lang="en" dir="ltr">Sweet and Tangy Grape Juice Chicken</span></span>
+  <span class="card-meta"><span class="t-en">80 min · Easy</span><span class="t-he">80 דקות · קל</span></span>
+</a>
+<a class="card" href="tastiest-spelt-challah" data-id="tastiest-spelt-challah" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">The Tastiest Spelt Challah</span><span class="t-he" lang="he" dir="rtl">חלת הכוסמין הכי טעימה</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">חלת הכוסמין הכי טעימה</span><span class="x-he" lang="en" dir="ltr">The Tastiest Spelt Challah</span></span>
+  <span class="card-meta"><span class="t-en">2.5 hours · Medium</span><span class="t-he">2.5 שעות · בינוני</span></span>
+</a>
+<a class="card" href="sugar-cookies" data-id="sugar-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Easy Sugar Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות סוכר קלות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות סוכר קלות</span><span class="x-he" lang="en" dir="ltr">Easy Sugar Cookies</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="chicken-curry" data-id="chicken-curry" data-cat="mains" data-level="easy" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Easy Chicken or Turkey Curry</span><span class="t-he" lang="he" dir="rtl">קארי עוף או הודו</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קארי עוף או הודו</span><span class="x-he" lang="en" dir="ltr">Easy Chicken or Turkey Curry</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
+</a>
+<a class="card" href="gingersnap-cookies" data-id="gingersnap-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Gingersnap Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות ג'ינג'ר פריכות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות ג'ינג'ר פריכות</span><span class="x-he" lang="en" dir="ltr">Gingersnap Cookies</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="honey-garlic-green-beans" data-id="honey-garlic-green-beans" data-cat="sides" data-level="easy" data-time="short">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Honey Garlic Green Beans</span><span class="t-he" lang="he" dir="rtl">שעועית ירוקה ברוטב דבש ושום</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">שעועית ירוקה ברוטב דבש ושום</span><span class="x-he" lang="en" dir="ltr">Honey Garlic Green Beans</span></span>
+  <span class="card-meta"><span class="t-en">15 min · Easy</span><span class="t-he">15 דקות · קל</span></span>
+</a>
+<a class="card" href="potato-latkes" data-id="potato-latkes" data-cat="sides" data-level="easy" data-time="short">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Classic Potato Latkes</span><span class="t-he" lang="he" dir="rtl">לביבות תפוחי אדמה קלאסיות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">לביבות תפוחי אדמה קלאסיות</span><span class="x-he" lang="en" dir="ltr">Classic Potato Latkes</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="resek-tomato-dip" data-id="resek-tomato-dip" data-cat="sides" data-level="easy" data-time="long">
+  <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Resek (Tomato Dip)</span><span class="t-he" lang="he" dir="rtl">רסק עגבניות ביתי</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">רסק עגבניות ביתי</span><span class="x-he" lang="en" dir="ltr">Resek (Tomato Dip)</span></span>
+  <span class="card-meta"><span class="t-en">2.5 hours · Easy</span><span class="t-he">שעתיים וחצי · קל</span></span>
+</a>
+<a class="card" href="whole-wheat-crepes" data-id="whole-wheat-crepes" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Whole Wheat Crepes</span><span class="t-he" lang="he" dir="rtl">קרפ מקמח מלא</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קרפ מקמח מלא</span><span class="x-he" lang="en" dir="ltr">Whole Wheat Crepes</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
+</a>
+<a class="card" href="yemenite-meat-soup" data-id="yemenite-meat-soup" data-cat="mains" data-level="medium" data-time="long">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Yemenite Meat Soup</span><span class="t-he" lang="he" dir="rtl">מרק בשר תימני</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">מרק בשר תימני</span><span class="x-he" lang="en" dir="ltr">Yemenite Meat Soup</span></span>
+  <span class="card-meta"><span class="t-en">2.5 hours · Medium</span><span class="t-he">שעתיים וחצי · בינוני</span></span>
+</a>
+<a class="card" href="whole-wheat-pancakes" data-id="whole-wheat-pancakes" data-cat="baking" data-level="easy" data-time="mid">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">100% Whole Wheat Pancakes</span><span class="t-he" lang="he" dir="rtl">פנקייק מקמח מלא</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פנקייק מקמח מלא</span><span class="x-he" lang="en" dir="ltr">100% Whole Wheat Pancakes</span></span>
+  <span class="card-meta"><span class="t-en">60 min · Easy</span><span class="t-he">60 דקות · קל</span></span>
+</a>
+<a class="card" href="homemade-donuts" data-id="homemade-donuts" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Homemade Donuts</span><span class="t-he" lang="he" dir="rtl">סופגניות ביתיות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">סופגניות ביתיות</span><span class="x-he" lang="en" dir="ltr">Homemade Donuts</span></span>
+  <span class="card-meta"><span class="t-en">2.5 hours · Medium</span><span class="t-he">שעתיים וחצי · בינוני</span></span>
+</a>
+<a class="card" href="simple-cheesecake" data-id="simple-cheesecake" data-cat="baking" data-level="medium" data-time="long">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Cheesecake with Fruit Topping</span><span class="t-he" lang="he" dir="rtl">עוגת גבינה עם ציפוי פירות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת גבינה עם ציפוי פירות</span><span class="x-he" lang="en" dir="ltr">Cheesecake with Fruit Topping</span></span>
+  <span class="card-meta"><span class="t-en">4 hours · Medium</span><span class="t-he">4 שעות · בינוני</span></span>
+</a>
+<a class="card" href="sriracha-honey-chicken" data-id="sriracha-honey-chicken" data-cat="mains" data-level="easy" data-time="mid">
+  <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Mild Sriracha Honey Chicken</span><span class="t-he" lang="he" dir="rtl">עוף בסריראצ'ה ודבש עדין</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוף בסריראצ'ה ודבש עדין</span><span class="x-he" lang="en" dir="ltr">Mild Sriracha Honey Chicken</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
+</a>
+<a class="card" href="white-chocolate-cookies" data-id="white-chocolate-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">White Chocolate Chip Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות שוקולד צ׳פס לבן</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות שוקולד צ׳פס לבן</span><span class="x-he" lang="en" dir="ltr">White Chocolate Chip Cookies</span></span>
+  <span class="card-meta"><span class="t-en">25 min · Easy</span><span class="t-he">25 דקות · קל</span></span>
+</a>
+<a class="card" href="powdered-sugar-cookies" data-id="powdered-sugar-cookies" data-cat="baking" data-level="easy" data-time="short">
+  <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
+  <span class="card-title"><span class="t-en" lang="en">Easy Powdered Sugar Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות אבקת סוכר קלות</span></span>
+  <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות אבקת סוכר קלות</span><span class="x-he" lang="en" dir="ltr">Easy Powdered Sugar Cookies</span></span>
+  <span class="card-meta"><span class="t-en">20 min · Easy</span><span class="t-he">20 דקות · קל</span></span>
+</a></div>
+    <p class="desk-empty" data-f-empty hidden><span class="t-en" lang="en">No recipes match. Try fewer filters.</span><span class="t-he" lang="he" dir="rtl">אין מתכונים מתאימים. נסו פחות סינונים.</span></p>
+  </div>
+</div>
+<div class="wrap home home-mobile">
   <section class="hello">
     <h1><span class="t-en" lang="en">What are we cooking today?</span><span class="t-he" lang="he" dir="rtl">מה מבשלים היום?</span></h1>
     <p><span class="t-en" lang="en">Recipes kids love to make and eat</span><span class="t-he" lang="he" dir="rtl">מתכונים שילדים אוהבים להכין ולאכול</span></p>
@@ -79,45 +371,53 @@
 
   <section class="shelf">
     <div class="shelf-head"><h2><span class="t-en" lang="en">Easy for little chefs</span><span class="t-he" lang="he" dir="rtl">קל לשפים קטנים</span></h2><a href="all-recipes"><span class="t-en" lang="en">All</span><span class="t-he" lang="he" dir="rtl">הכל</span></a></div>
-    <div class="scroller"><a class="card" href="coffee-crinkle-cookies" data-cat="baking">
+    <div class="scroller"><a class="card" href="coffee-crinkle-cookies" data-id="coffee-crinkle-cookies" data-cat="baking" data-level="easy" data-time="short">
   <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Coffee Crinkle Cookies</span><span class="t-he" lang="he" dir="rtl">עוגיות קפה קמוטות</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגיות קפה קמוטות</span><span class="x-he" lang="en" dir="ltr">Coffee Crinkle Cookies</span></span>
+  <span class="card-meta"><span class="t-en">25 min · Easy</span><span class="t-he">25 דקות · קל</span></span>
 </a>
-<a class="card" href="courgettes-tomato-sauce" data-cat="sides">
+<a class="card" href="courgettes-tomato-sauce" data-id="courgettes-tomato-sauce" data-cat="sides" data-level="easy" data-time="short">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Courgettes in Tomato Sauce with Olives</span><span class="t-he" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">קישואים ברוטב עגבניות עם זיתים</span><span class="x-he" lang="en" dir="ltr">Courgettes in Tomato Sauce with Olives</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
 </a>
-<a class="card" href="bagels" data-cat="baking">
+<a class="card" href="bagels" data-id="bagels" data-cat="baking" data-level="easy" data-time="long">
   <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Bagels</span><span class="t-he" lang="he" dir="rtl">בייגלס</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">בייגלס</span><span class="x-he" lang="en" dir="ltr">Bagels</span></span>
+  <span class="card-meta"><span class="t-en">2 hours · Easy</span><span class="t-he">שעתיים · קל</span></span>
 </a>
-<a class="card" href="one-bowl-cinnamon-swirl-cake" data-cat="baking">
+<a class="card" href="one-bowl-cinnamon-swirl-cake" data-id="one-bowl-cinnamon-swirl-cake" data-cat="baking" data-level="easy" data-time="mid">
   <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">One-Bowl Cinnamon Swirl Cake</span><span class="t-he" lang="he" dir="rtl">עוגת קינמון בקערה אחת</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת קינמון בקערה אחת</span><span class="x-he" lang="en" dir="ltr">One-Bowl Cinnamon Swirl Cake</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
 </a>
-<a class="card" href="honey-carrot-basmati-rice" data-cat="sides">
+<a class="card" href="honey-carrot-basmati-rice" data-id="honey-carrot-basmati-rice" data-cat="sides" data-level="easy" data-time="mid">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Honey Carrot Basmati Rice Pilaf</span><span class="t-he" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">פילאף אורז בסמטי עם גזר ודבש</span><span class="x-he" lang="en" dir="ltr">Honey Carrot Basmati Rice Pilaf</span></span>
+  <span class="card-meta"><span class="t-en">40 min · Easy</span><span class="t-he">40 דקות · קל</span></span>
 </a>
-<a class="card" href="hershey-chocolate-cake" data-cat="baking">
+<a class="card" href="hershey-chocolate-cake" data-id="hershey-chocolate-cake" data-cat="baking" data-level="easy" data-time="mid">
   <div class="tile  tint-pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Hershey's Perfect Chocolate Cake</span><span class="t-he" lang="he" dir="rtl">עוגת שוקולד מושלמת של הרשי</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">עוגת שוקולד מושלמת של הרשי</span><span class="x-he" lang="en" dir="ltr">Hershey's Perfect Chocolate Cake</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
 </a>
-<a class="card" href="pizza-dough" data-cat="mains">
+<a class="card" href="pizza-dough" data-id="pizza-dough" data-cat="mains" data-level="easy" data-time="short">
   <div class="tile  tint-yellow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Pizza Dough</span><span class="t-he" lang="he" dir="rtl">בצק לפיצה</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">בצק לפיצה</span><span class="x-he" lang="en" dir="ltr">Pizza Dough</span></span>
+  <span class="card-meta"><span class="t-en">30 min · Easy</span><span class="t-he">30 דקות · קל</span></span>
 </a>
-<a class="card" href="sushi-rice" data-cat="sides">
+<a class="card" href="sushi-rice" data-id="sushi-rice" data-cat="sides" data-level="easy" data-time="mid">
   <div class="tile  tint-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
   <span class="card-title"><span class="t-en" lang="en">Simple Sushi Rice</span><span class="t-he" lang="he" dir="rtl">אורז סושי פשוט</span></span>
   <span class="card-sub"><span class="x-en" lang="he" dir="rtl">אורז סושי פשוט</span><span class="x-he" lang="en" dir="ltr">Simple Sushi Rice</span></span>
+  <span class="card-meta"><span class="t-en">45 min · Easy</span><span class="t-he">45 דקות · קל</span></span>
 </a></div>
   </section>
 
@@ -175,6 +475,6 @@
     <p class="small">© 2026 Rivka Teller et al.</p>
   </div>
 </footer>
-<script src="assets/app.js?v=mxg55uy0" defer></script>
+<script src="assets/app.js?v=mxg5zyv2" defer></script>
 </body>
 </html>

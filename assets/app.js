@@ -141,6 +141,52 @@
     toast(lang() === 'he' ? 'עדיין אין מועדפים — לחצו על ♥ במתכון' : 'No favourites yet — tap ♥ on a recipe');
   }
 
+  /* ---------- desktop home: filters ---------- */
+  var desk = document.querySelector('.home-desk');
+  if (desk) {
+    var st = { cat: 'all', lv: [], tm: [], fav: false };
+    var heading = desk.querySelector('[data-f-heading]');
+    var favBtn = desk.querySelector('[data-f-fav]');
+    var applyFilters = function () {
+      var f = favs(), n = 0;
+      desk.querySelectorAll('.desk-grid .card').forEach(function (c) {
+        var ok = (st.cat === 'all' || c.dataset.cat === st.cat) &&
+          (!st.lv.length || st.lv.indexOf(c.dataset.level) > -1) &&
+          (!st.tm.length || st.tm.indexOf(c.dataset.time) > -1) &&
+          (!st.fav || f.indexOf(c.dataset.id) > -1);
+        c.hidden = !ok; if (ok) n++;
+      });
+      desk.querySelectorAll('[data-n]').forEach(function (e) { e.textContent = n; });
+      desk.querySelector('[data-f-empty]').hidden = n > 0;
+      var src = st.fav ? favBtn : desk.querySelector('[data-f-cat="' + st.cat + '"]');
+      heading.innerHTML = src.querySelector('.f-name').innerHTML;
+    };
+    desk.querySelectorAll('[data-f-cat]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        st.cat = b.dataset.fCat; st.fav = false; favBtn.setAttribute('aria-pressed', 'false');
+        desk.querySelectorAll('[data-f-cat]').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+        applyFilters();
+      });
+    });
+    var boxes = function (attr, key) {
+      desk.querySelectorAll('[' + attr + ']').forEach(function (i) {
+        i.addEventListener('change', function () {
+          st[key] = [].slice.call(desk.querySelectorAll('[' + attr + ']:checked')).map(function (x) { return x.getAttribute(attr); });
+          applyFilters();
+        });
+      });
+    };
+    boxes('data-f-level', 'lv'); boxes('data-f-time', 'tm');
+    var setFav = function (on) {
+      st.fav = on; favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) { st.cat = 'all'; desk.querySelectorAll('[data-f-cat]').forEach(function (x) { var a = x.dataset.fCat === 'all'; x.classList.toggle('on', a); x.setAttribute('aria-pressed', a ? 'true' : 'false'); }); }
+      applyFilters();
+    };
+    favBtn.addEventListener('click', function () { setFav(!st.fav); });
+    var fromHash = function () { if (location.hash === '#favourites' && getComputedStyle(desk).display !== 'none') { setFav(true); window.scrollTo(0, 0); } };
+    fromHash(); window.addEventListener('hashchange', fromHash);
+  }
+
   /* ---------- scaling amounts ---------- */
   var FR = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 0.125 };
   var NUM = '(?:\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:\\.\\d+)?(?:\\s*[½¼¾⅓⅔])?|[½¼¾⅓⅔⅛])';
