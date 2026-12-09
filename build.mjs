@@ -188,20 +188,18 @@ function home() {
       ${catBtn('all', { en: 'All recipes', he: 'כל המתכונים' }, recipes.length, true)}
       ${Object.entries(CATS).map(([k, c]) => catBtn(k, c, counts[k], false)).join('\n      ')}
     </div>
-    <div class="f-group">
-      <h2>${bi({ en: 'How hard?', he: 'כמה קשה?' })}</h2>
-      ${levels.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-level="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('\n      ')}
-    </div>
-    <div class="f-group">
-      <h2>${bi({ en: 'How long?', he: 'כמה זמן?' })}</h2>
-      ${times.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-time="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('\n      ')}
-    </div>
     <button type="button" class="f-fav" data-f-fav hidden aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
   </aside>
   <div class="desk-main">
     ${pairBlock(TAGLINE, null, 'h1', 'desk-hello tag-only')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
-    ${VIEW_TOGGLE}
+    <div class="desk-tools">
+      <details class="f-menu"><summary><span class="bi-sum"><b>How hard?</b><b lang="he" dir="rtl">כמה קשה?</b></span><span class="f-count" data-menu-count hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="f-pop">${levels.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-level="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('')}</div></details>
+      <details class="f-menu"><summary><span class="bi-sum"><b>How long?</b><b lang="he" dir="rtl">כמה זמן?</b></span><span class="f-count" data-menu-count hidden></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="f-pop">${times.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-time="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('')}</div></details>
+      ${VIEW_TOGGLE}
+    </div>
     <div class="desk-grid" data-view="list">${recipes.map(card).join('\n')}</div>
     <div class="desk-empty" data-f-empty hidden>
       <div class="de-card" data-empty-filter><div class="de-en" lang="en" dir="ltr"><b>No recipes match</b><span>Try fewer filters.</span></div><div class="de-he" lang="he" dir="rtl"><b>אין מתכונים מתאימים</b><span>נסו פחות סינונים.</span></div></div>
