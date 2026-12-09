@@ -280,23 +280,42 @@ function stepsBlock(steps, lang) {
 
 function recipePage(r) {
   const c = CATS[r.category];
-  const langBlock = (lang) => `
-  <div class="lang-block only-${lang}" lang="${lang}" dir="${lang === 'he' ? 'rtl' : 'ltr'}">
+  const he = (t) => `<span lang="he" dir="rtl">${t}</span>`;
+  const en = (t) => `<span lang="en" dir="ltr">${t}</span>`;
+  let n = 0;
+  const ingGroups = (r.ingredients.en || []).map((g, gi) => {
+    const hg = (r.ingredients.he || [])[gi] || { items: [] };
+    return `
+      ${g.heading || hg.heading ? `<h3 class="bi-pair">${en(esc(g.heading || ''))}${he(esc(hg.heading || ''))}</h3>` : ''}
+      <ul class="bi-ings">
+        ${g.items.map((it, i) => { n++; return `<li><label><input type="checkbox" data-tick="${r.id}-${n}"><span class="box" aria-hidden="true"></span><span class="ing" lang="en" dir="ltr" data-orig="${esc(it)}">${esc(it)}</span><span class="ing" lang="he" dir="rtl" data-orig="${esc(hg.items[i] || '')}">${esc(hg.items[i] || '')}</span></label></li>`; }).join('\n        ')}
+      </ul>`;
+  }).join('');
+  const steps = (r.steps.en || []).map((st, i) => `
+        <li><div class="bi-en" lang="en" dir="ltr">${paragraphs(st)}</div><span class="num n${i % 4}">${i + 1}</span><div class="bi-he" lang="he" dir="rtl">${paragraphs((r.steps.he || [])[i] || '')}</div></li>`).join('');
+  const tip = r.tips?.en || r.tips?.he ? `
+    <section class="tip bi-tip">
+      <div lang="en" dir="ltr"><h2>Tip</h2>${paragraphs(r.tips.en || '')}</div>
+      <div lang="he" dir="rtl"><h2>טיפ</h2>${paragraphs(r.tips.he || '')}</div>
+    </section>` : '';
+  const biBody = `
+  <div class="bi-body">
     <section class="ingredients panel">
       <div class="panel-head">
-        <h2>${lang === 'he' ? 'מצרכים' : 'Ingredients'}</h2>
-        <div class="scale" role="group" aria-label="${lang === 'he' ? 'כמות' : 'Amount'}" dir="ltr">
+        <h2 class="bi-pair">${en('Ingredients')}${he('מצרכים')}</h2>
+        <div class="scale" role="group" aria-label="Amount" dir="ltr">
           <button type="button" data-scale="0.5">×½</button><button type="button" data-scale="1" class="on">×1</button><button type="button" data-scale="2">×2</button><button type="button" data-scale="3">×3</button>
         </div>
       </div>
-      <p class="hint no-print">${lang === 'he' ? 'סמנו כל מצרך שהכנתם' : 'Tick off each ingredient as you get it ready'}</p>
-      ${ingredientBlock(r.ingredients[lang] || [], lang, r.id)}
+      <p class="hint no-print">${bi({ en: 'Tick off each ingredient as you get it ready', he: 'סמנו כל מצרך שהכנתם' })}</p>
+      ${ingGroups}
     </section>
     <section class="method">
-      <h2>${lang === 'he' ? 'שלבי הכנה' : 'Steps'}</h2>
-      ${stepsBlock(r.steps[lang] || [], lang)}
+      <h2 class="bi-pair">${en('Steps')}${he('שלבי הכנה')}</h2>
+      <ol class="bi-steps">${steps}
+      </ol>
     </section>
-    ${r.tips?.[lang] ? `<section class="tip"><h2>${lang === 'he' ? 'טיפ' : 'Tip'}</h2>${paragraphs(r.tips[lang], lang)}</section>` : ''}
+    ${tip}
   </div>`;
 
   const body = `
@@ -313,7 +332,8 @@ function recipePage(r) {
       <a class="eyebrow" href="${r.category}">${bi(c)}</a>
       <h1>${bi(r.title)}</h1>
       <p class="sub-title">${biAlt(r.title)}</p>
-      <p class="desc">${bi(r.description)}</p>
+      <p class="desc" lang="en" dir="ltr">${esc(r.description?.en || '')}</p>
+      ${r.description?.he ? `<p class="desc desc-he" lang="he" dir="rtl">${esc(r.description.he)}</p>` : ''}
       <div class="facts">
         ${r.time?.en ? `<div class="fact tint-yellow">${ICON.clock}<span>${bi(r.time)}</span></div>` : ''}
         ${r.level?.en ? `<div class="fact tint-teal">${ICON.level}<span>${bi(r.level)}</span></div>` : ''}
@@ -326,7 +346,7 @@ function recipePage(r) {
       </div>
     </section>
     </div>
-    <div class="recipe-body">${langBlock('en')}${langBlock('he')}</div>
+    <div class="recipe-body">${biBody}</div>
     <p class="print-foot">${esc(SITE_NAME.en)} · ${esc(SITE_NAME.he)}</p>
   </div>
 </article>`;

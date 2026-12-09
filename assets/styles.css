@@ -216,7 +216,7 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 @media print {
   @page { size: A4; margin: 14mm 15mm; }
   body { font-size: 11.5pt; line-height: 1.4; }
-  .site-header, .site-footer, .recipe-hero, .no-print, .skip, .sub-title, .scale, .toast { display: none !important; }
+  .site-header, .site-footer, .recipe-hero, .no-print, .skip, .scale, .toast { display: none !important; }
   .wrap { max-width: none; padding: 0; }
   .intro { padding: 0 0 10px; border-bottom: 2.5pt solid #FFB3C7; }
   .intro h1 { font-size: 26pt; }
@@ -344,4 +344,86 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
   .brand { gap: 8px; }
   .brand-text b { font-size: 15px; }
   .brand-text small { font-size: 12px; }
+}
+
+/* ---------- recipes: English and Hebrew side by side, line by line ---------- */
+.desc-he { margin-top: 4px; }
+html[dir="ltr"] .desc-he { text-align: left; }
+html[dir="rtl"] .desc[lang="en"] { text-align: right; }
+.bi-body { direction: ltr; display: flex; flex-direction: column; gap: 22px; }
+.bi-pair { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0; }
+.bi-pair [lang="he"] { text-align: right; }
+.ingredients .panel-head { flex-direction: column; align-items: stretch; gap: 10px; }
+.ingredients .panel-head .scale { align-self: flex-start; }
+.ingredients .panel-head .scale button { flex: none; }
+.ingredients h3.bi-pair { font-size: 16px; margin: 14px 0 2px; color: var(--pink-dark); }
+.bi-ings { list-style: none; margin: 0; padding: 0; }
+.bi-ings li { border-bottom: 1px solid #E6E1F0; }
+.bi-ings li:last-child { border-bottom: none; }
+.bi-ings label { position: relative; display: grid; grid-template-columns: 26px 1fr 1fr; gap: 10px; align-items: start; padding: 11px 0; cursor: pointer; }
+.bi-ings input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.bi-ings .ing[lang="he"] { text-align: right; }
+.bi-ings input:checked + .box { background: var(--teal); border-color: var(--teal); }
+.bi-ings input:checked + .box::after { content: ''; width: 12px; height: 7px; border: solid #FFFFFF; border-width: 0 0 3px 3px; transform: rotate(-45deg) translate(1px, -1px); }
+.bi-ings input:checked ~ .ing { color: #8C8399; text-decoration: line-through; }
+.bi-ings input:focus-visible + .box { outline: 3px solid var(--purple); outline-offset: 2px; }
+.bi-steps { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.bi-steps li { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: start; padding: 14px 12px; border-radius: 22px; border: 2px solid var(--line); }
+.bi-steps .num { width: 34px; height: 34px; font-size: 17px; }
+.bi-en, .bi-he { font-size: 16px; line-height: 1.45; padding-top: 4px; min-width: 0; }
+.bi-he { text-align: right; }
+.bi-en p, .bi-he p { margin: 0; }
+.bi-en p + p, .bi-he p + p { margin-top: 6px; }
+.bi-tip { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.bi-tip [lang="he"] { text-align: right; }
+@media (max-width: 420px) {
+  .bi-steps li { padding: 12px 10px; gap: 8px; }
+  .bi-en, .bi-he { font-size: 15px; }
+  .bi-ings label { gap: 8px; font-size: 16px; }
+}
+@media screen and (min-width: 1000px) {
+  .bi-body { gap: 28px; }
+  .ingredients.panel { padding: 24px 28px; }
+  .bi-ings { columns: 2; column-gap: 56px; }
+  .bi-ings li { break-inside: avoid; }
+  .method { padding-top: 0; }
+  .bi-steps li { padding: 18px 24px; gap: 24px; }
+  .bi-steps .num { width: 40px; height: 40px; font-size: 19px; }
+  .bi-en, .bi-he { font-size: 18px; line-height: 1.5; }
+  .bi-tip { gap: 40px; padding: 20px 24px; }
+}
+@media print {
+  .desc-he { margin-top: 2px; }
+  .sub-title { font-size: 13pt; margin-top: 2px; }
+  .bi-body { gap: 10px; }
+  .ingredients.panel { padding: 0; background: none; }
+  .ingredients .panel-head { gap: 0; }
+  .bi-ings { columns: 2; column-gap: 24px; margin-top: 4px; }
+  .bi-ings li { border: none; break-inside: avoid; }
+  .bi-ings label { grid-template-columns: 12px 1fr 1fr; gap: 6px; padding: 2px 0; font-size: 10.5pt; }
+  .bi-ings input:checked ~ .ing { color: inherit; text-decoration: none; }
+  .ingredients h3.bi-pair { font-size: 11pt; margin: 6px 0 0; column-span: all; }
+  .bi-steps { gap: 6px; margin-top: 6px; }
+  .bi-steps li { border: none; padding: 0; gap: 10px; grid-template-columns: 1fr 22px 1fr; break-inside: avoid; }
+  .bi-steps .num { width: 22px; height: 22px; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bi-en, .bi-he { font-size: 10.5pt; line-height: 1.35; padding-top: 1px; }
+  .bi-tip { padding: 8px 12px; gap: 16px; break-inside: avoid; }
+  .bi-tip h2 { font-size: 11.5pt; }
+}
+@media print {
+  @page { size: A4; margin: 11mm 13mm; }
+  .intro { padding-bottom: 6px; }
+  .intro h1 { font-size: 22pt; }
+  .eyebrow { display: none; }
+  .desc { font-size: 10pt; margin-top: 2px; }
+  .facts { margin-top: 5px; }
+  .recipe-body { margin-top: 8px; }
+  .ingredients h2, .method h2 { font-size: 13pt; }
+  .bi-ings label, .bi-en, .bi-he, .tip p { font-size: 10pt; }
+  .bi-ings label { padding: 1px 0; }
+  .bi-steps { gap: 4px; }
+  .bi-en, .bi-he { line-height: 1.3; }
+  .bi-body { gap: 8px; }
+  .tip h2 { font-size: 10.5pt; margin-bottom: 2px; }
+  .print-foot { margin-top: 8px; }
 }
