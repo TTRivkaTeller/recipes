@@ -134,7 +134,8 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .list h1 { font-size: clamp(28px, 5vw, 40px); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; }
 .chip { height: 44px; padding: 0 16px; border-radius: 22px; border: 2px solid var(--line); display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); font-weight: 600; }
-.chip .n { opacity: 0.6; font-weight: 500; }
+.chip .n { color: var(--muted); font-weight: 500; }
+.chip.on .n { color: #DCD6EA; }
 .chip:hover { border-color: #D9D1EA; color: var(--ink); }
 .chip.on { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
@@ -159,8 +160,8 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .actions { display: flex; gap: 8px; margin-top: 12px; max-width: 560px; }
 .actions button { flex: 1; height: 48px; border-radius: 24px; display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 16px; font-weight: 600; }
 .actions svg { width: 19px; height: 19px; }
-.btn-primary { border: none; background: var(--pink); color: #FFFFFF !important; font-weight: 700 !important; }
-.btn-primary:hover { background: #F2477A; }
+.btn-primary { border: none; background: #D92B60; color: #FFFFFF !important; font-weight: 700 !important; }
+.btn-primary:hover { background: var(--pink-dark); }
 .btn { border: 2px solid var(--line); background: #FFFFFF; }
 .btn:hover { border-color: #D9D1EA; }
 .fav[aria-pressed="true"] { background: var(--tint-pink); border-color: var(--pink); }
@@ -178,7 +179,7 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .ingredients h2, .method h2 { font-size: 25px; }
 .scale { display: flex; background: #FFFFFF; border-radius: 16px; padding: 3px; }
 .scale button { min-width: 44px; height: 40px; border: none; border-radius: 13px; background: transparent; font-size: 15px; font-weight: 600; }
-.scale button.on { background: var(--purple); color: #FFFFFF; font-weight: 700; }
+.scale button.on { background: #6B48F2; color: #FFFFFF; font-weight: 700; }
 .hint { margin: 6px 0 4px; font-size: 14px; color: var(--muted); }
 .ingredients h3 { font-size: 17px; margin: 16px 0 2px; color: var(--pink-dark); }
 .ings { list-style: none; margin: 0; padding: 0; }
