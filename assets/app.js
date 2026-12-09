@@ -132,9 +132,6 @@
     });
   }
   renderFavourites();
-  if (location.hash === '#favourites' && !favs().length && document.body.classList.contains('is-home')) {
-    toast('No favourites yet — tap ♥ on a recipe · עדיין אין מועדפים');
-  }
 
   /* ---------- desktop home: filters ---------- */
   var desk = document.querySelector('.home-desk');
@@ -157,6 +154,7 @@
       desk.querySelector('[data-empty-filter]').hidden = st.fav && n === 0;
       var src = st.fav ? favBtn : desk.querySelector('[data-f-cat="' + st.cat + '"]');
       heading.innerHTML = src.querySelector('.f-name').innerHTML;
+      desk.classList.toggle('is-fav', !!st.fav);
     };
     desk.querySelectorAll('[data-f-cat]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -187,7 +185,16 @@
     };
     favBtn.addEventListener('click', function () { setFav(!st.fav); });
     var fromHash = function () { if (location.hash === '#favourites' && getComputedStyle(desk).display !== 'none') { setFav(true); window.scrollTo(0, 0); } };
-    fromHash(); window.addEventListener('hashchange', fromHash);
+    var fromQuery = function () {
+      var c = new URLSearchParams(location.search).get('cat'), b = c && desk.querySelector('[data-f-cat="' + c + '"]');
+      if (b) b.click();
+    };
+    desk.querySelectorAll('[data-f-cat]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        try { history.replaceState(null, '', b.dataset.fCat === 'all' ? location.pathname : '?cat=' + b.dataset.fCat); } catch (e) {}
+      });
+    });
+    fromQuery(); fromHash(); window.addEventListener('hashchange', fromHash);
   }
 
 
