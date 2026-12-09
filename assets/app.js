@@ -65,8 +65,12 @@
       } else {
         box.innerHTML = hits.map(function (h) {
           var r = h.r, c = CAT[r.c];
-          var sub = h.inIng ? 'Has · <bdi>מכיל</bdi>: ' + highlight(snippet(r.i.en, h.inIng) || snippet(r.i.he, h.inIng), words) : esc(c.en) + ' · <span dir="rtl">' + esc(c.he) + '</span>';
-          return '<a href="' + r.id + '"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t.en, words) + ' <span class="he-t" dir="rtl">' + highlight(r.t.he, words) + '</span></b><small>' + sub + '</small></span></a>';
+          var subEn, subHe;
+          if (h.inIng) {
+            subEn = highlight(snippet(r.i.en, h.inIng), words); subHe = highlight(snippet(r.i.he, h.inIng), words);
+            subEn = subEn ? 'Has: ' + subEn : ''; subHe = subHe ? 'מכיל: ' + subHe : '';
+          } else { subEn = esc(c.en); subHe = esc(c.he); }
+          return '<a href="' + r.id + '"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span class="sr-text"><b class="sr-t-en" lang="en" dir="ltr">' + highlight(r.t.en, words) + '</b><b class="sr-t-he" lang="he" dir="rtl">' + highlight(r.t.he, words) + '</b><small class="sr-s-en" lang="en" dir="ltr">' + subEn + '</small><small class="sr-s-he" lang="he" dir="rtl">' + subHe + '</small></span></a>';
         }).join('');
       }
       active = -1;
@@ -149,6 +153,8 @@
       });
       desk.querySelectorAll('[data-n]').forEach(function (e) { e.textContent = n; });
       desk.querySelector('[data-f-empty]').hidden = n > 0;
+      desk.querySelector('[data-empty-fav]').hidden = !(st.fav && n === 0);
+      desk.querySelector('[data-empty-filter]').hidden = st.fav && n === 0;
       var src = st.fav ? favBtn : desk.querySelector('[data-f-cat="' + st.cat + '"]');
       heading.innerHTML = src.querySelector('.f-name').innerHTML;
     };
