@@ -721,3 +721,8 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .search-results .sr-s-en { order: 2; } .search-results .sr-t-he { order: 3; } .search-results .sr-s-he { order: 4; }
 }
 @media (min-width: 900px) { .search-results { right: auto; width: min(640px, 92vw); } .search-results .sr-text { align-items: start; } }
+
+/* home: just the tagline, no big heading */
+.lp.tag-only .lp-title { font-size: 22px !important; font-weight: 600; color: var(--muted); line-height: 1.3; }
+@media (min-width: 640px) { .lp.tag-only .lp-title { font-size: 24px !important; } }
+.lp.tag-only { margin-bottom: 4px; }

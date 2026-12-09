@@ -194,7 +194,7 @@ function home() {
     <button type="button" class="f-fav" data-f-fav aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
   </aside>
   <div class="desk-main">
-    ${pairBlock({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' }, { en: `${recipes.length} recipes kids love to make and eat`, he: `${recipes.length} מתכונים שילדים אוהבים להכין ולאכול` }, 'h1', 'desk-hello')}
+    ${pairBlock(TAGLINE, null, 'h1', 'desk-hello tag-only')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
     <div class="desk-grid">${recipes.map(card).join('\n')}</div>
     <div class="desk-empty" data-f-empty hidden>
@@ -206,7 +206,7 @@ function home() {
   const body = desk + `
 <div class="wrap home home-mobile">
   <section class="hello">
-    ${pairBlock({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' }, TAGLINE, 'h1')}
+    ${pairBlock(TAGLINE, null, 'h1', 'tag-only')}
   </section>
 
   <div class="home-grid">
