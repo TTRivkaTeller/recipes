@@ -183,17 +183,16 @@ function home() {
   const desk = `
 <div class="wrap home-desk">
   <aside class="filters" aria-label="${'Filters'}">
-    <div class="f-group">
-      <h2>${bi({ en: 'Category', he: 'קטגוריה' })}</h2>
-      ${catBtn('all', { en: 'All recipes', he: 'כל המתכונים' }, recipes.length, true)}
-      ${Object.entries(CATS).map(([k, c]) => catBtn(k, c, counts[k], false)).join('\n      ')}
-    </div>
     <button type="button" class="f-fav" data-f-fav hidden aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
   </aside>
   <div class="desk-main">
     ${pairBlock(TAGLINE, null, 'h1', 'desk-hello tag-only')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
     <div class="desk-tools">
+      <div class="f-cats" role="group" aria-label="Categories">
+        ${catBtn('all', { en: 'All recipes', he: 'כל המתכונים' }, recipes.length, true)}
+        ${Object.entries(CATS).map(([k, c]) => catBtn(k, c, counts[k], false)).join('\n        ')}
+      </div>
       ${VIEW_TOGGLE}
     </div>
     <div class="desk-grid" data-view="list">${recipes.map(card).join('\n')}</div>
