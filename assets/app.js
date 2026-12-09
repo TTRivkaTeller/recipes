@@ -184,6 +184,19 @@
     fromHash(); window.addEventListener('hashchange', fromHash);
   }
 
+
+  /* ---------- view toggle: list (default) or big tiles ---------- */
+  (function () {
+    var btns = document.querySelectorAll('[data-view-btn]'); if (!btns.length) return;
+    var set = function (v) {
+      document.querySelectorAll('[data-view]').forEach(function (g) { g.setAttribute('data-view', v); });
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.viewBtn === v ? 'true' : 'false'); });
+    };
+    var saved = store.get('view', 'list'); if (saved !== 'grid') saved = 'list';
+    set(saved);
+    btns.forEach(function (b) { b.addEventListener('click', function () { store.set('view', b.dataset.viewBtn); set(b.dataset.viewBtn); }); });
+  })();
+
   /* ---------- scaling amounts ---------- */
   var FR = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 0.125 };
   var NUM = '(?:\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:\\.\\d+)?(?:\\s*[½¼¾⅓⅔])?|[½¼¾⅓⅔⅛])';

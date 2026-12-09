@@ -149,6 +149,11 @@ function meta(r) {
   if (!bits.length) return '';
   return `<span class="card-meta bi"><span class="t-en" lang="en">${bits.map((b) => esc(b.en)).join(' · ')}</span><span class="t-he" lang="he" dir="rtl">${bits.map((b) => esc(b.he || b.en)).join(' · ')}</span></span>`;
 }
+const VIEW_TOGGLE = `<div class="view-toggle" role="group" aria-label="View · תצוגה">
+  <button type="button" data-view-btn="list" aria-pressed="true" aria-label="List view · תצוגת רשימה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <button type="button" data-view-btn="grid" aria-pressed="false" aria-label="Big tiles · אריחים גדולים"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></button>
+</div>`;
+
 function card(r) {
   return `<a class="card" href="${r.id}" data-id="${r.id}" data-cat="${r.category}" data-level="${esc((r.level?.en || '').toLowerCase())}" data-time="${timeBucket(r)}">
   ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}
@@ -196,7 +201,8 @@ function home() {
   <div class="desk-main">
     ${pairBlock(TAGLINE, null, 'h1', 'desk-hello tag-only')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
-    <div class="desk-grid">${recipes.map(card).join('\n')}</div>
+    ${VIEW_TOGGLE}
+    <div class="desk-grid" data-view="list">${recipes.map(card).join('\n')}</div>
     <div class="desk-empty" data-f-empty hidden>
       <div class="de-card" data-empty-filter><div class="de-en" lang="en" dir="ltr"><b>No recipes match</b><span>Try fewer filters.</span></div><div class="de-he" lang="he" dir="rtl"><b>אין מתכונים מתאימים</b><span>נסו פחות סינונים.</span></div></div>
       <div class="de-card" data-empty-fav hidden>${ICON.heart}<div class="de-en" lang="en" dir="ltr"><b>No favourites yet</b><span>Tap the heart on any recipe to save it here.</span></div><div class="de-he" lang="he" dir="rtl"><b>עדיין אין מועדפים</b><span>לחצו על הלב במתכון כדי לשמור אותו כאן.</span></div></div>
@@ -250,7 +256,8 @@ function list(active) {
       return `<a class="chip${on ? ' on' : ''}" href="${href}"${on ? ' aria-current="page"' : ''}>${bi(c)} <span class="n">${n}</span></a>`;
     }).join('\n    ')}
   </nav>
-  <div class="grid">${recipes.filter((r) => !active || r.category === active).map(card).join('\n')}</div>
+  ${VIEW_TOGGLE}
+  <div class="grid" data-view="list">${recipes.filter((r) => !active || r.category === active).map(card).join('\n')}</div>
 </div>`;
   return page({ title: `${heading.en} | ${heading.he} — ${SITE_NAME.en}`, description: `${heading.en} — ${TAGLINE.en}`, body });
 }
