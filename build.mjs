@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OUT = '_site';
-const SITE_NAME = { en: 'My Recipe Collection', he: 'אוסף המתכונים שלי' };
+const SITE_NAME = { en: 'My Cooking Collection', he: 'אוסף הבישולים שלי' };
 const TAGLINE = { en: 'Recipes kids love to make and eat', he: 'מתכונים שילדים אוהבים להכין ולאכול' };
 const CATS = {
   baking: { en: 'Baking', he: 'אפייה', tint: 'pink' },
@@ -294,7 +294,7 @@ if (fs.existsSync('CNAME')) fs.copyFileSync('CNAME', path.join(OUT, 'CNAME'));
 fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
   id: './',
   name: SITE_NAME.en,
-  short_name: 'Recipes',
+  short_name: 'My Cooking',
   description: `${TAGLINE.en} | ${TAGLINE.he}`,
   lang: 'en',
   start_url: './',

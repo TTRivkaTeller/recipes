@@ -1,4 +1,4 @@
-# My Recipe Collection · אוסף המתכונים שלי
+# My Cooking Collection · אוסף הבישולים שלי
 
 Recipes kids love to make and eat — in English and Hebrew.
 

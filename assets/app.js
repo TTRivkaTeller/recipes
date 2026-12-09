@@ -1,4 +1,4 @@
-/* My Recipe Collection — small helpers: language, search, favourites, scaling, print, share */
+/* My Cooking Collection — small helpers: language, search, favourites, scaling, print, share */
 (function () {
   'use strict';
   var root = document.documentElement;
