@@ -608,3 +608,16 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .lp-recipe { flex-direction: row; justify-content: space-between; gap: 24px; }
   .lp-recipe .lp-en, .lp-recipe .lp-he { flex: 1 1 0; }
 }
+/* ---------- footer: English block left, Hebrew block right ---------- */
+.foot { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.foot p { margin: 0; }
+.foot-en, .foot-he { display: flex; flex-direction: column; gap: 4px; }
+.foot-he { text-align: right; }
+.foot-name { font-size: 18px; font-weight: 700; }
+.foot-tag { color: var(--muted); margin-bottom: 6px !important; }
+.site-footer .small { max-width: none; line-height: 1.5; }
+.foot-copy { text-align: center; padding-top: 16px; border-top: 1px solid #E3DEEE; }
+@media (min-width: 760px) {
+  .foot { grid-template-columns: 1fr 1fr; column-gap: 56px; }
+  .foot-copy { grid-column: 1 / -1; }
+}
