@@ -78,7 +78,7 @@
         box.innerHTML = hits.map(function (h) {
           var r = h.r, c = CAT[r.c];
           var sub = h.inIng ? (L === 'he' ? 'מכיל: ' : 'Has: ') + highlight(snippet(r.i[L], h.inIng) || snippet(r.i[L === 'he' ? 'en' : 'he'], h.inIng), words) : esc(c[L]);
-          return '<a href="' + r.id + '.html"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t[L], words) + '</b><small>' + sub + '</small></span></a>';
+          return '<a href="' + r.id + '"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t[L], words) + '</b><small>' + sub + '</small></span></a>';
         }).join('');
       }
       active = -1;
@@ -130,7 +130,7 @@
       if (!items.length) { section.hidden = true; return; }
       shelf.innerHTML = items.map(function (r) {
         var c = CAT[r.c];
-        return '<a class="card" href="' + r.id + '.html"><div class="tile tint-' + c.tint + '">' + SVG[r.c] + '</div><span class="card-title">' + esc(r.t[L]) + '</span><span class="card-sub">' + esc(r.t[O]) + '</span></a>';
+        return '<a class="card" href="' + r.id + '"><div class="tile tint-' + c.tint + '">' + SVG[r.c] + '</div><span class="card-title">' + esc(r.t[L]) + '</span><span class="card-sub">' + esc(r.t[O]) + '</span></a>';
       }).join('');
       section.hidden = false;
       if (location.hash === '#favourites') section.scrollIntoView();
