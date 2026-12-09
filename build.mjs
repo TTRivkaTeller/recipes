@@ -345,7 +345,7 @@ function recipePage(r) {
     </section>
     </div>
     <div class="recipe-body">${biBody}</div>
-    <p class="print-foot">${esc(SITE_NAME.en)} · ${esc(SITE_NAME.he)}</p>
+    <p class="print-foot"><span lang="en" dir="ltr">${esc(SITE_NAME.en)}</span><span lang="he" dir="rtl">${esc(SITE_NAME.he)}</span></p>
   </div>
 </article>`;
   return page({ title: `${r.title.en} | ${r.title.he} — ${SITE_NAME.en}`, description: r.description?.en || '', body, bodyClass: 'is-recipe' });
