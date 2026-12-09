@@ -74,6 +74,14 @@ function page({ title, description, body, bodyClass = '' }) {
       <span class="brand-mark">${ICON.logo}</span>
       <span class="brand-text"><b>${bi(SITE_NAME)}</b><small>${biAlt(SITE_NAME)}</small></span>
     </a>
+    <div class="bar-search">
+    <div class="search" role="search">
+        ${ICON.search}
+        <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
+          data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+    </div>
     <nav class="top-nav" aria-label="Main">
       <a href="baking">${bi(CATS.baking)}</a>
       <a href="mains">${bi(CATS.mains)}</a>
@@ -83,14 +91,6 @@ function page({ title, description, body, bodyClass = '' }) {
     <div class="bar-buttons">
       <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
-    </div>
-  </div>
-  <div class="wrap search-wrap">
-    <div class="search" role="search">
-      ${ICON.search}
-      <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-        data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
-      <div class="search-results" id="search-results" hidden></div>
     </div>
   </div>
 </header>
@@ -118,11 +118,23 @@ function tile(r, cls = '') {
   return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
 }
 
+function minutes(r) {
+  const t = r.time?.en || '';
+  const h = t.match(/([\d.]+)\s*hour/), m = t.match(/(\d+)\s*min/);
+  return Math.round((h ? parseFloat(h[1]) * 60 : 0) + (m ? parseInt(m[1], 10) : 0));
+}
+function timeBucket(r) { const n = minutes(r); return !n ? '' : n <= 30 ? 'short' : n <= 60 ? 'mid' : 'long'; }
+function meta(r) {
+  const bits = [r.time, r.level].filter((x) => x?.en);
+  if (!bits.length) return '';
+  return `<span class="card-meta"><span class="t-en">${bits.map((b) => esc(b.en)).join(' · ')}</span><span class="t-he">${bits.map((b) => esc(b.he || b.en)).join(' · ')}</span></span>`;
+}
 function card(r) {
-  return `<a class="card" href="${r.id}" data-cat="${r.category}">
+  return `<a class="card" href="${r.id}" data-id="${r.id}" data-cat="${r.category}" data-level="${esc((r.level?.en || '').toLowerCase())}" data-time="${timeBucket(r)}">
   ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}
   <span class="card-title">${bi(r.title)}</span>
   <span class="card-sub">${biAlt(r.title)}</span>
+  ${meta(r)}
 </a>`;
 }
 
@@ -139,8 +151,48 @@ function home() {
   const newest = recipes[0];
   const easy = recipes.filter((r) => /easy/i.test(r.level?.en || '')).slice(0, 8);
   const counts = Object.fromEntries(Object.keys(CATS).map((k) => [k, recipes.filter((r) => r.category === k).length]));
-  const body = `
-<div class="wrap home">
+  const levels = [['very easy', { en: 'Very easy', he: 'קל מאוד' }], ['easy', { en: 'Easy', he: 'קל' }], ['medium', { en: 'Medium', he: 'בינוני' }]]
+    .filter(([k]) => recipes.some((r) => (r.level?.en || '').toLowerCase() === k));
+  const times = [['short', { en: 'Under 30 min', he: 'עד חצי שעה' }], ['mid', { en: 'Under an hour', he: 'עד שעה' }], ['long', { en: 'Longer', he: 'יותר משעה' }]];
+  const catBtn = (k, label, n, on) => `<button type="button" class="f-cat${on ? ' on' : ''}${k !== 'all' ? ' tint-' + CATS[k].tint + '-on' : ''}" data-f-cat="${k}" aria-pressed="${on}"><span class="f-name">${bi(label)}</span><span class="n">${n}</span></button>`;
+  const desk = `
+<div class="wrap home-desk">
+  <aside class="filters" aria-label="${'Filters'}">
+    <div class="f-group">
+      <h2>${bi({ en: 'Category', he: 'קטגוריה' })}</h2>
+      ${catBtn('all', { en: 'All recipes', he: 'כל המתכונים' }, recipes.length, true)}
+      ${Object.entries(CATS).map(([k, c]) => catBtn(k, c, counts[k], false)).join('\n      ')}
+    </div>
+    <div class="f-group">
+      <h2>${bi({ en: 'How hard?', he: 'כמה קשה?' })}</h2>
+      ${levels.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-level="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('\n      ')}
+    </div>
+    <div class="f-group">
+      <h2>${bi({ en: 'How long?', he: 'כמה זמן?' })}</h2>
+      ${times.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-time="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('\n      ')}
+    </div>
+    <button type="button" class="f-fav" data-f-fav aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
+  </aside>
+  <div class="desk-main">
+    <div class="desk-hello">
+      <h1>${bi({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' })}</h1>
+      <p>${bi({ en: `${recipes.length} recipes kids love to make and eat`, he: `${recipes.length} מתכונים שילדים אוהבים להכין ולאכול` })}</p>
+    </div>
+    <a class="feature-row" href="${newest.id}">
+      ${tile(newest)}
+      <div class="feature-row-text">
+        <span class="pill-dark">${bi({ en: 'Newest', he: 'הכי חדש' })}</span>
+        <span class="feature-title">${bi(newest.title)}</span>
+        <span class="feature-desc">${bi(newest.description)}</span>
+      </div>
+    </a>
+    <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count"><span class="t-en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
+    <div class="desk-grid">${recipes.map(card).join('\n')}</div>
+    <p class="desk-empty" data-f-empty hidden>${bi({ en: 'No recipes match. Try fewer filters.', he: 'אין מתכונים מתאימים. נסו פחות סינונים.' })}</p>
+  </div>
+</div>`;
+  const body = desk + `
+<div class="wrap home home-mobile">
   <section class="hello">
     <h1>${bi({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' })}</h1>
     <p>${bi(TAGLINE)}</p>
@@ -248,6 +300,9 @@ function recipePage(r) {
     <a class="back-btn no-print" href="${r.category}" aria-label="Back">${ICON.back}</a>
   </div>
   <div class="wrap recipe-wrap">
+    <nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span><a href="${r.category}">${bi(c)}</a></nav>
+    <div class="recipe-top">
+    <div class="side-tile no-print">${tile(r, 'side')}</div>
     <section class="intro">
       <a class="eyebrow" href="${r.category}">${bi(c)}</a>
       <h1>${bi(r.title)}</h1>
@@ -264,6 +319,7 @@ function recipePage(r) {
         <button type="button" class="btn fav" data-fav="${r.id}" aria-pressed="false">${ICON.heart}${bi({ en: 'Favourite', he: 'מועדף' })}</button>
       </div>
     </section>
+    </div>
     <div class="recipe-body">${langBlock('en')}${langBlock('he')}</div>
     <p class="print-foot">${esc(SITE_NAME.en)} · ${esc(SITE_NAME.he)}</p>
   </div>
