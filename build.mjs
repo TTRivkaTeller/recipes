@@ -33,9 +33,11 @@ const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').r
 // every label shows both languages together: English, then Hebrew
 const bi = (o) => `<span class="bi"><span class="t-en" lang="en">${esc(o.en)}</span><span class="t-he" lang="he" dir="rtl">${esc(o.he)}</span></span>`;
 // a title with its description: English block, then the Hebrew block under it (right to left), titles equally bold
-const pairBlock = (title, desc, tag = 'h1', cls = '') => `<div class="lp ${cls}">
-  <div class="lp-en" lang="en" dir="ltr"><${tag} class="lp-title">${esc(title.en)}</${tag}>${desc?.en ? `<p class="lp-desc">${esc(desc.en)}</p>` : ''}</div>
-  <div class="lp-he" lang="he" dir="rtl"><p class="lp-title">${esc(title.he)}</p>${desc?.he ? `<p class="lp-desc">${esc(desc.he)}</p>` : ''}</div>
+const pairBlock = (title, desc, tag = 'h1', cls = '') => `<div class="lp ${cls}${desc ? ' has-desc' : ''}">
+  <${tag} class="lp-title lp-t-en" lang="en" dir="ltr">${esc(title.en)}</${tag}>
+  <p class="lp-title lp-t-he" lang="he" dir="rtl">${esc(title.he)}</p>${desc ? `
+  <p class="lp-desc lp-d-en" lang="en" dir="ltr">${esc(desc.en || '')}</p>
+  <p class="lp-desc lp-d-he" lang="he" dir="rtl">${esc(desc.he || '')}</p>` : ''}
 </div>`;
 const enT = (o) => `<span class="t-en" lang="en">${esc(o.en)}</span>`;
 // The opposite pairing: shows the other language (used for small subtitles).
