@@ -272,7 +272,7 @@
   function applyScale(k) {
     document.querySelectorAll('[data-scale]').forEach(function (b) { b.classList.toggle('on', +b.dataset.scale === k); b.setAttribute('aria-pressed', +b.dataset.scale === k ? 'true' : 'false'); });
     document.querySelectorAll('.ing').forEach(function (el) {
-      var he = !!el.closest('.only-he');
+      var he = el.lang === 'he' || !!el.closest('.only-he');
       el.innerHTML = scaleText(el.dataset.orig, k, he);
     });
     makes.forEach(function (s) { s.textContent = scaleAll(s.dataset.orig, k); });
