@@ -1,4 +1,4 @@
-/* My Recipe Collection — small helpers: language, search, rares, scaling, print, share */
+/* My Recipe Collection — small helpers: language, search, favourites, scaling, print, share */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -22,14 +22,14 @@
     var s = document.getElementById('search');
     if (s) s.placeholder = s.dataset['ph' + (l === 'he' ? 'He' : 'En')];
     if (lastQuery) runSearch(lastQuery);
-    renderRares();
+    renderFavourites();
   }
   document.querySelectorAll('[data-lang-toggle]').forEach(function (b) {
     b.addEventListener('click', function () { setLang(lang() === 'he' ? 'en' : 'he'); });
   });
   (function () { var s = document.getElementById('search'); if (s) s.placeholder = s.dataset['ph' + (lang() === 'he' ? 'He' : 'En')]; })();
 
-  /* ---------- recipe index (for search and rares) ---------- */
+  /* ---------- recipe index (for search and favourites) ---------- */
   var indexPromise = null;
   function getIndex() {
     if (!indexPromise) indexPromise = fetch('search.json').then(function (r) { return r.json(); }).catch(function () { return []; });
@@ -78,7 +78,7 @@
         box.innerHTML = hits.map(function (h) {
           var r = h.r, c = CAT[r.c];
           var sub = h.inIng ? (L === 'he' ? 'מכיל: ' : 'Has: ') + highlight(snippet(r.i[L], h.inIng) || snippet(r.i[L === 'he' ? 'en' : 'he'], h.inIng), words) : esc(c[L]);
-          return '<a href="' + r.id + '.html"><span class="sq tint-' + c.tint + '"><span class="marble m-' + r.c + (isRare(r.id) ? ' is-rare' : '') + '">' + SVG[r.c] + '</span></span><span style="min-width:0"><b>' + highlight(r.t[L], words) + '</b><small>' + sub + '</small></span></a>';
+          return '<a href="' + r.id + '.html"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t[L], words) + '</b><small>' + sub + '</small></span></a>';
         }).join('');
       }
       active = -1;
@@ -105,34 +105,24 @@
     input.addEventListener('focus', function () { if (input.value) runSearch(input.value); });
   }
 
-  /* ---------- rares (your favourites, kept on this device) ---------- */
-  function rares() {
-    var r = store.get('rares', null);
-    return r === null ? store.get('favourites', []) : r; // 'favourites' was the old name
-  }
-  function isRare(id) { return rares().indexOf(id) > -1; }
-  function markRares() {
-    document.querySelectorAll('[data-id]').forEach(function (el) {
-      var m = el.querySelector('.marble');
-      if (m) m.classList.toggle('is-rare', isRare(el.dataset.id));
-    });
-  }
-  document.querySelectorAll('[data-rare]').forEach(function (b) {
-    var id = b.dataset.rare;
-    var sync = function () { b.setAttribute('aria-pressed', isRare(id) ? 'true' : 'false'); markRares(); };
+  /* ---------- favourites ---------- */
+  function favs() { return store.get('favourites', []); }
+  document.querySelectorAll('[data-fav]').forEach(function (b) {
+    var id = b.dataset.fav;
+    var sync = function () { b.setAttribute('aria-pressed', favs().indexOf(id) > -1 ? 'true' : 'false'); };
     sync();
     b.addEventListener('click', function () {
-      var f = rares().slice(), i = f.indexOf(id), he = lang() === 'he';
-      if (i > -1) { f.splice(i, 1); toast(he ? 'הוסר מהנדירים שלי' : 'Removed from your rares'); }
-      else { f.unshift(id); toast(he ? 'נוסף לנדירים שלי ✦' : 'Added to your rares ✦'); }
-      store.set('rares', f); sync(); renderRares();
+      var f = favs(), i = f.indexOf(id), he = lang() === 'he';
+      if (i > -1) { f.splice(i, 1); toast(he ? 'הוסר מהמועדפים' : 'Removed from favourites'); }
+      else { f.unshift(id); toast(he ? 'נשמר במועדפים ♥' : 'Saved to your favourites ♥'); }
+      store.set('favourites', f); sync();
     });
   });
-  function renderRares() {
-    var shelf = document.querySelector('[data-rares]');
+  function renderFavourites() {
+    var shelf = document.querySelector('[data-favourites]');
     if (!shelf) return;
-    var f = rares();
-    var section = document.getElementById('rares');
+    var f = favs();
+    var section = document.getElementById('favourites');
     if (!f.length) { section.hidden = true; return; }
     getIndex().then(function (idx) {
       var L = lang(), O = L === 'he' ? 'en' : 'he';
@@ -140,16 +130,15 @@
       if (!items.length) { section.hidden = true; return; }
       shelf.innerHTML = items.map(function (r) {
         var c = CAT[r.c];
-        return '<a class="card" href="' + r.id + '.html" data-id="' + r.id + '"><div class="tile tint-' + c.tint + '"><span class="marble m-' + r.c + ' is-rare">' + SVG[r.c] + '</span></div><span class="card-title">' + esc(r.t[L]) + '</span><span class="card-sub">' + esc(r.t[O]) + '</span></a>';
+        return '<a class="card" href="' + r.id + '.html"><div class="tile tint-' + c.tint + '">' + SVG[r.c] + '</div><span class="card-title">' + esc(r.t[L]) + '</span><span class="card-sub">' + esc(r.t[O]) + '</span></a>';
       }).join('');
       section.hidden = false;
-      if (location.hash === '#rares') section.scrollIntoView();
+      if (location.hash === '#favourites') section.scrollIntoView();
     });
   }
-  renderRares();
-  markRares();
-  if (location.hash === '#rares' && !rares().length && document.body.classList.contains('is-home')) {
-    toast(lang() === 'he' ? 'עדיין אין נדירים — לחצו על הכוכב במתכון' : 'No rares yet — tap the star on a recipe');
+  renderFavourites();
+  if (location.hash === '#favourites' && !favs().length && document.body.classList.contains('is-home')) {
+    toast(lang() === 'he' ? 'עדיין אין מועדפים — לחצו על ♥ במתכון' : 'No favourites yet — tap ♥ on a recipe');
   }
 
   /* ---------- scaling amounts ---------- */

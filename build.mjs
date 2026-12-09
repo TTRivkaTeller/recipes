@@ -16,9 +16,9 @@ const ICON = {
   baking: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg>',
   mains: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg>',
   sides: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg>',
-  logo: '<svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="3.5" width="20" height="7" rx="2.5" fill="#FF9FBC" stroke="#2B2140" stroke-width="2.4"/><path d="M16 10.5v3C16 17 8 18 8 25v14c0 3 2 5.5 5 5.5h22c3 0 5-2.5 5-5.5V25c0-7-8-8-8-11.5v-3z" fill="#F4F0FF" stroke="#2B2140" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="38" r="4.6" fill="#FF5C8A"/><circle cx="25" cy="38" r="4.6" fill="#FFC93C"/><circle cx="34" cy="38" r="4.6" fill="#2EC4B6"/><circle cx="20.5" cy="30.3" r="4.6" fill="#2EC4B6"/><circle cx="29.5" cy="30.3" r="4.6" fill="#FF5C8A"/><circle cx="25" cy="22.6" r="4.6" fill="#FFC93C"/><g fill="#FFFFFF" fill-opacity="0.85"><circle cx="14.4" cy="36.4" r="1.1"/><circle cx="23.4" cy="36.4" r="1.1"/><circle cx="32.4" cy="36.4" r="1.1"/><circle cx="18.9" cy="28.7" r="1.1"/><circle cx="27.9" cy="28.7" r="1.1"/><circle cx="23.4" cy="21" r="1.1"/></g></svg>',
+  logo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
-  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
   level: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V13M12 19V9M19 19V5"/></svg>',
   makes: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><circle cx="12" cy="16" r="3"/></svg>',
@@ -42,12 +42,6 @@ const recipes = fs.readdirSync('recipes').filter((f) => f.endsWith('.json')).map
   return r;
 }).sort((a, b) => (b.dateAdded || '').localeCompare(a.dateAdded || '') || a.id.localeCompare(b.id));
 
-// Collector numbers: oldest recipe is No. 01, so a number never changes when new recipes are added.
-const chrono = [...recipes].sort((a, b) => (a.dateAdded || '').localeCompare(b.dateAdded || '') || a.id.localeCompare(b.id));
-const NO = Object.fromEntries(chrono.map((r, i) => [r.id, i + 1]));
-const pad = (n) => String(n).padStart(2, '0');
-const noLabel = (r) => ({ en: `No. ${pad(NO[r.id])}`, he: `מס׳ ${pad(NO[r.id])}` });
-
 const isNew = (r) => r.dateAdded && (Date.now() - new Date(r.dateAdded)) / 864e5 < 60;
 
 // ---------- page shell ----------
@@ -63,8 +57,7 @@ function page({ title, description, body, bodyClass = '' }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta name="theme-color" content="#FF5C8A">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
@@ -86,7 +79,7 @@ function page({ title, description, body, bodyClass = '' }) {
       <a href="all-recipes.html">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
     </nav>
     <div class="bar-buttons">
-      <a class="icon-btn" href="index.html#rares" aria-label="My rares">${ICON.star}</a>
+      <a class="icon-btn" href="index.html#favourites" aria-label="My favourites">${ICON.heart}</a>
       <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
     </div>
   </div>
@@ -117,28 +110,23 @@ ${body}
 }
 
 // ---------- pieces ----------
-// A glossy marble in the recipe's category colour, with the category icon inside.
-function marble(cat, extra = '') {
-  return `<span class="marble m-${cat}${extra ? ' ' + extra : ''}">${ICON[cat]}</span>`;
-}
-
 function tile(r, cls = '') {
   const c = CATS[r.category];
   if (r.image) return `<div class="tile ${cls} tint-${c.tint}"><img src="${esc(r.image)}" alt="" loading="lazy"></div>`;
-  return `<div class="tile ${cls} tint-${c.tint}">${marble(r.category)}</div>`;
+  return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
 }
 
 function card(r) {
-  return `<a class="card" href="${r.id}.html" data-cat="${r.category}" data-id="${r.id}">
-  ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}<span class="no">${bi(noLabel(r))}</span>
+  return `<a class="card" href="${r.id}.html" data-cat="${r.category}">
+  ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}
   <span class="card-title">${bi(r.title)}</span>
   <span class="card-sub">${biAlt(r.title)}</span>
 </a>`;
 }
 
 function row(r) {
-  return `<a class="row" href="${r.id}.html" data-id="${r.id}">
-  <span class="row-sq tint-${CATS[r.category].tint}">${marble(r.category)}</span>
+  return `<a class="row" href="${r.id}.html">
+  <span class="row-sq tint-${CATS[r.category].tint}">${ICON[r.category]}</span>
   <span class="row-text"><b>${bi(r.title)}</b><small>${biAlt(r.title)}</small></span>
   <span class="row-go">${ICON.chevron}</span>
 </a>`;
@@ -154,7 +142,6 @@ function home() {
   <section class="hello">
     <h1>${bi({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' })}</h1>
     <p>${bi(TAGLINE)}</p>
-    <p class="count">${bi({ en: `${recipes.length} treasures and counting`, he: `${recipes.length} אוצרות ועוד בדרך` })}</p>
   </section>
 
   <div class="home-grid">
@@ -168,14 +155,14 @@ function home() {
     </a>
     <div class="side-col">
       <div class="cats">
-        ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}.html">${marble(k)}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
+        ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}.html">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
       </div>
     </div>
   </div>
 
-  <section class="shelf" id="rares" hidden>
-    <div class="shelf-head"><h2>${bi({ en: 'My rares', he: 'הנדירים שלי' })}</h2></div>
-    <div class="scroller" data-rares></div>
+  <section class="shelf" id="favourites" hidden>
+    <div class="shelf-head"><h2>${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</h2></div>
+    <div class="scroller" data-favourites></div>
   </section>
 
   <section class="shelf">
@@ -260,7 +247,7 @@ function recipePage(r) {
   </div>
   <div class="wrap recipe-wrap">
     <section class="intro">
-      <a class="eyebrow" href="${r.category}.html">${bi(c)}</a><span class="no-line"> · ${bi(noLabel(r))}</span>
+      <a class="eyebrow" href="${r.category}.html">${bi(c)}</a>
       <h1>${bi(r.title)}</h1>
       <p class="sub-title">${biAlt(r.title)}</p>
       <p class="desc">${bi(r.description)}</p>
@@ -272,7 +259,7 @@ function recipePage(r) {
       <div class="actions no-print">
         <button type="button" class="btn-primary" data-print>${ICON.print}${bi({ en: 'Print', he: 'הדפסה' })}</button>
         <button type="button" class="btn" data-share>${ICON.share}${bi({ en: 'Share', he: 'שיתוף' })}</button>
-        <button type="button" class="btn rare-btn" data-rare="${r.id}" aria-pressed="false">${ICON.star}${bi({ en: 'Rare', he: 'נדיר' })}</button>
+        <button type="button" class="btn fav" data-fav="${r.id}" aria-pressed="false">${ICON.heart}${bi({ en: 'Favourite', he: 'מועדף' })}</button>
       </div>
     </section>
     <div class="recipe-body">${langBlock('en')}${langBlock('he')}</div>
