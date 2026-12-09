@@ -786,3 +786,32 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 .f-cats .f-cat .bi { display: flex; flex-direction: row; gap: 8px; width: auto; }
 .f-cats .f-cat .bi .t-he { margin-left: 0; }
 .desk-tools { align-items: flex-start; }
+
+/* ============ one listing page for every screen size ============ */
+.home-mobile { display: none !important; }
+.home-desk { display: block !important; padding-top: 22px; padding-bottom: 44px; }
+.filters { display: none !important; }
+.desk-main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.desk-hello h1 { font-size: inherit; margin: 0; line-height: 1.3; }
+.home-desk:not(.is-fav) .desk-head { display: none; }
+.f-cats .f-cat { display: flex; align-items: center; font-size: 16px; font-weight: 600; color: var(--ink); font-family: inherit; }
+.f-cats .f-cat .f-name { flex: none; }
+.desk-grid[data-view="grid"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
+@media (min-width: 640px) { .desk-grid[data-view="grid"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .desk-grid[data-view="grid"] { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 22px; } }
+@media (max-width: 639px) {
+  .desk-tools { flex-direction: column; align-items: stretch; }
+  .desk-tools .view-toggle { margin: 0 0 0 auto; }
+  .f-cats .f-cat { height: 46px; padding: 0 14px; }
+  .f-cats .f-cat .n { display: none; }
+}
+@media (max-width: 639px) {
+  .f-cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .f-cats .f-cat { height: 54px; padding: 0 4px; border-radius: 16px; justify-content: center; text-align: center; }
+  .f-cats .f-cat .f-name { width: 100%; }
+  .f-cats .f-cat .bi { flex-direction: column; align-items: center; gap: 0; width: 100%; line-height: 1.2; }
+  .f-cats .f-cat .bi .t-en { font-size: 13px; }
+  .f-cats .f-cat .bi .t-he { font-size: 12.5px; font-weight: 600; opacity: .9; text-align: center; }
+  .desk-tools { gap: 10px; }
+}
+.desk-grid[data-view="grid"] .tile { aspect-ratio: 4 / 3; }

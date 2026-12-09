@@ -97,10 +97,10 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
       </div>
     </div>
     <nav class="top-nav" aria-label="Main">
-      <a href="baking">${bi(CATS.baking)}</a>
-      <a href="mains">${bi(CATS.mains)}</a>
-      <a href="sides">${bi(CATS.sides)}</a>
-      <a href="all-recipes">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
+      <a href="./?cat=baking">${bi(CATS.baking)}</a>
+      <a href="./?cat=mains">${bi(CATS.mains)}</a>
+      <a href="./?cat=sides">${bi(CATS.sides)}</a>
+      <a href="./">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
     </nav>
     <div class="bar-buttons">
       <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
@@ -202,57 +202,14 @@ function home() {
     </div>
   </div>
 </div>`;
-  const body = desk + `
-<div class="wrap home home-mobile">
-  <section class="hello">
-    ${pairBlock(TAGLINE, null, 'h1', 'tag-only')}
-  </section>
-
-  <div class="home-grid">
-    <div class="side-col">
-      <div class="cats">
-        ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
-      </div>
-    </div>
-  </div>
-
-  <section class="shelf" id="favourites" hidden>
-    <div class="shelf-head"><h2>${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</h2></div>
-    <div class="scroller" data-favourites></div>
-  </section>
-
-  <section class="shelf">
-    <div class="shelf-head"><h2>${bi({ en: 'Easy for little chefs', he: 'קל לשפים קטנים' })}</h2><a href="all-recipes">${bi({ en: 'All', he: 'הכל' })}</a></div>
-    <div class="scroller">${easy.map(card).join('\n')}</div>
-  </section>
-
-  <section class="recent">
-    <h2>${bi({ en: 'Recently added', he: 'נוספו לאחרונה' })}</h2>
-    <div class="rows">${recipes.slice(0, 8).map(row).join('\n')}</div>
-    <a class="more" href="all-recipes">${bi({ en: `See all ${recipes.length} recipes`, he: `לכל ${recipes.length} המתכונים` })}</a>
-  </section>
-</div>`;
+  const body = desk;
   return page({ title: `${SITE_NAME.en} | ${SITE_NAME.he}`, description: `${TAGLINE.en}. ${TAGLINE.he}.`, body, bodyClass: 'is-home' });
 }
 
 // ---------- list pages ----------
-function list(active) {
-  const heading = active ? CATS[active] : { en: 'All recipes', he: 'כל המתכונים' };
-  const chips = [['all', { en: 'All', he: 'הכל' }, 'all-recipes'], ...Object.entries(CATS).map(([k, c]) => [k, c, `${k}`])];
-  const body = `
-<div class="wrap list">
-  ${pairBlock(heading, null, 'h1', 'lp-list')}
-  <nav class="chips" aria-label="Categories">
-    ${chips.map(([k, c, href]) => {
-      const n = k === 'all' ? recipes.length : recipes.filter((r) => r.category === k).length;
-      const on = (active || 'all') === k;
-      return `<a class="chip${on ? ' on' : ''}" href="${href}"${on ? ' aria-current="page"' : ''}>${bi(c)} <span class="n">${n}</span></a>`;
-    }).join('\n    ')}
-  </nav>
-  ${VIEW_TOGGLE}
-  <div class="grid" data-view="list">${recipes.filter((r) => !active || r.category === active).map(card).join('\n')}</div>
-</div>`;
-  return page({ title: `${heading.en} | ${heading.he} — ${SITE_NAME.en}`, description: `${heading.en} — ${TAGLINE.en}`, body });
+function redirectPage(cat) {
+  const to = cat ? `./?cat=${cat}` : './';
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(SITE_NAME.en)}</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${to}"><script>location.replace(${JSON.stringify(to)});</script></head><body><p><a href="${to}">${esc(SITE_NAME.en)} · ${esc(SITE_NAME.he)}</a></p></body></html>`;
 }
 
 // ---------- recipe page ----------
@@ -319,7 +276,7 @@ function recipePage(r) {
 <article class="recipe" data-id="${r.id}">
   <div class="recipe-hero">
     ${tile(r, 'hero')}
-    <a class="back-btn no-print" href="${r.category}" aria-label="Back">${ICON.back}</a>
+    <a class="back-btn no-print" href="./?cat=${r.category}" aria-label="Back">${ICON.back}</a>
     <div class="hero-tools no-print">
       <button type="button" class="tool tool-print" data-print aria-label="Print · הדפסה">${ICON.print}</button>
       <button type="button" class="tool" data-share aria-label="Share · שיתוף">${ICON.share}</button>
@@ -328,7 +285,7 @@ function recipePage(r) {
   </div>
   <div class="wrap recipe-wrap">
     <div class="crumb-row no-print">
-  <nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span><a href="${r.category}">${bi(c)}</a></nav>
+  <nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span><a href="./?cat=${r.category}">${bi(c)}</a></nav>
       <div class="actions">
         <button type="button" class="btn-primary" data-print>${ICON.print}${bi({ en: 'Print', he: 'הדפסה' })}</button>
         <button type="button" class="btn" data-share>${ICON.share}${bi({ en: 'Share', he: 'שיתוף' })}</button>
@@ -338,7 +295,7 @@ function recipePage(r) {
     <div class="recipe-top">
     <div class="side-tile no-print">${tile(r, 'side')}</div>
     <section class="intro">
-      <a class="eyebrow" href="${r.category}">${bi(c)}</a>
+      <a class="eyebrow" href="./?cat=${r.category}">${bi(c)}</a>
       ${pairBlock(r.title, r.description, 'h1', 'lp-recipe')}
       <div class="facts">
         ${r.time?.en ? `<div class="fact tint-yellow">${ICON.clock}<span>${bi(r.time)}</span></div>` : ''}
@@ -375,8 +332,8 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 for (const f of fs.readdirSync('assets')) fs.copyFileSync(path.join('assets', f), path.join(OUT, 'assets', f));
 const write = (name, html) => fs.writeFileSync(path.join(OUT, name), html);
 write('index.html', home());
-write('all-recipes.html', list(null));
-for (const k of Object.keys(CATS)) write(`${k}.html`, list(k));
+write('all-recipes.html', redirectPage(null));
+for (const k of Object.keys(CATS)) write(`${k}.html`, redirectPage(k));
 for (const r of recipes) write(`${r.id}.html`, recipePage(r));
 write('search.json', JSON.stringify(searchIndex()));
 // a missing page can be at any depth, so it resolves its links from the site root
