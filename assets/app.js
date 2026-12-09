@@ -174,6 +174,12 @@
       });
     };
     boxes('data-f-level', 'lv'); boxes('data-f-time', 'tm');
+    desk.querySelectorAll('.f-menu').forEach(function (m) {
+      var upd = function () { var n = m.querySelectorAll('input:checked').length, c = m.querySelector('[data-menu-count]'); c.textContent = n; c.hidden = !n; };
+      m.addEventListener('change', upd); upd();
+      m.addEventListener('toggle', function () { if (m.open) desk.querySelectorAll('.f-menu').forEach(function (o) { if (o !== m) o.open = false; }); });
+    });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.f-menu')) desk.querySelectorAll('.f-menu').forEach(function (o) { o.open = false; }); });
     var setFav = function (on) {
       st.fav = on; favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
       if (on) { st.cat = 'all'; desk.querySelectorAll('[data-f-cat]').forEach(function (x) { var a = x.dataset.fCat === 'all'; x.classList.toggle('on', a); x.setAttribute('aria-pressed', a ? 'true' : 'false'); }); }

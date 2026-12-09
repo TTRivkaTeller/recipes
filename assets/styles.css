@@ -754,3 +754,20 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 .desk-main > .view-toggle { display: flex; width: max-content; margin: 0 0 14px auto; }
 [data-view="list"] .card { min-height: 84px; }
 .f-fav[hidden] { display: none !important; }
+
+/* toolbar above the recipes: filter menus on the left, view toggle on the right */
+.desk-tools { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+.desk-tools .view-toggle { margin-inline-start: auto; }
+.desk-main > .view-toggle { display: none; }
+.f-menu { position: relative; }
+.f-menu summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 14px; border: 2px solid var(--line); border-radius: 16px; background: #fff; color: var(--ink); }
+.f-menu summary::-webkit-details-marker { display: none; }
+.f-menu summary:hover { border-color: #D9D1EA; }
+.f-menu[open] summary { border-color: var(--ink); }
+.f-menu summary:focus-visible { outline: 3px solid #7B5CFF; outline-offset: 2px; }
+.f-menu summary svg { width: 18px; height: 18px; color: var(--muted); }
+.bi-sum { display: flex; gap: 8px; align-items: baseline; font-size: 15px; }
+.bi-sum b:last-child { font-size: 14px; color: var(--muted); font-weight: 600; }
+.f-count { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: #7B5CFF; color: #fff; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.f-count[hidden] { display: none; }
+.f-pop { position: absolute; z-index: 20; top: calc(100% + 8px); inset-inline-start: 0; min-width: 260px; padding: 10px; background: #fff; border-radius: 18px; box-shadow: 0 14px 36px rgba(43,33,64,.18); display: flex; flex-direction: column; gap: 2px; }
