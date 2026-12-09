@@ -6,7 +6,7 @@
     get: function (k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   };
-  var lang = function () { return root.dataset.lang === 'he' ? 'he' : 'en'; };
+  var lang = function () { return 'en'; };
   var CAT = { baking: { en: 'Baking', he: 'אפייה', tint: 'pink' }, mains: { en: 'Main dishes', he: 'מנות עיקריות', tint: 'yellow' }, sides: { en: 'Side dishes', he: 'תוספות', tint: 'teal' } };
   var SVG = {"baking": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 20h16\"/><path d=\"M5 20v-7h14v7\"/><path d=\"M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0\"/><path d=\"M12 13V9\"/><path d=\"M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z\"/></svg>", "mains": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z\"/><path d=\"M2 11h2M20 11h2\"/><path d=\"M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4\"/></svg>", "sides": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z\"/><path d=\"M5 19l7-7\"/></svg>"};
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -15,19 +15,7 @@
     document.body.appendChild(t); setTimeout(function () { t.remove(); }, 2200);
   }
 
-  /* ---------- language ---------- */
-  function setLang(l) {
-    root.dataset.lang = l; root.lang = l; root.dir = l === 'he' ? 'rtl' : 'ltr';
-    try { localStorage.setItem('lang', l); } catch (e) {}
-    var s = document.getElementById('search');
-    if (s) s.placeholder = s.dataset['ph' + (l === 'he' ? 'He' : 'En')];
-    if (lastQuery) runSearch(lastQuery);
-    renderFavourites();
-  }
-  document.querySelectorAll('[data-lang-toggle]').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(lang() === 'he' ? 'en' : 'he'); });
-  });
-  (function () { var s = document.getElementById('search'); if (s) s.placeholder = s.dataset['ph' + (lang() === 'he' ? 'He' : 'En')]; })();
+  /* the whole site shows English and Hebrew together */
 
   /* ---------- recipe index (for search and favourites) ---------- */
   var indexPromise = null;
@@ -73,12 +61,12 @@
         return { r: r, score: score, inIng: inIng };
       }).filter(Boolean).sort(function (a, b) { return b.score - a.score; }).slice(0, 8);
       if (!hits.length) {
-        box.innerHTML = '<p class="empty">' + (L === 'he' ? 'לא מצאנו — נסו "עוף" או "עוגיות"' : 'Nothing found — try “chicken” or “cookies”') + '</p>';
+        box.innerHTML = '<p class="empty">Nothing found — try “chicken” or “cookies”<br><span dir="rtl">לא מצאנו — נסו "עוף" או "עוגיות"</span></p>';
       } else {
         box.innerHTML = hits.map(function (h) {
           var r = h.r, c = CAT[r.c];
-          var sub = h.inIng ? (L === 'he' ? 'מכיל: ' : 'Has: ') + highlight(snippet(r.i[L], h.inIng) || snippet(r.i[L === 'he' ? 'en' : 'he'], h.inIng), words) : esc(c[L]);
-          return '<a href="' + r.id + '"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t[L], words) + '</b><small>' + sub + '</small></span></a>';
+          var sub = h.inIng ? 'Has · <bdi>מכיל</bdi>: ' + highlight(snippet(r.i.en, h.inIng) || snippet(r.i.he, h.inIng), words) : esc(c.en) + ' · <span dir="rtl">' + esc(c.he) + '</span>';
+          return '<a href="' + r.id + '"><span class="sq tint-' + c.tint + '">' + SVG[r.c] + '</span><span style="min-width:0"><b>' + highlight(r.t.en, words) + ' <span class="he-t" dir="rtl">' + highlight(r.t.he, words) + '</span></b><small>' + sub + '</small></span></a>';
         }).join('');
       }
       active = -1;
@@ -113,8 +101,8 @@
     sync();
     b.addEventListener('click', function () {
       var f = favs(), i = f.indexOf(id), he = lang() === 'he';
-      if (i > -1) { f.splice(i, 1); toast(he ? 'הוסר מהמועדפים' : 'Removed from favourites'); }
-      else { f.unshift(id); toast(he ? 'נשמר במועדפים ♥' : 'Saved to your favourites ♥'); }
+      if (i > -1) { f.splice(i, 1); toast('Removed from favourites · הוסר מהמועדפים'); }
+      else { f.unshift(id); toast('Saved to your favourites ♥ · נשמר במועדפים'); }
       store.set('favourites', f); sync();
     });
   });
@@ -138,7 +126,7 @@
   }
   renderFavourites();
   if (location.hash === '#favourites' && !favs().length && document.body.classList.contains('is-home')) {
-    toast(lang() === 'he' ? 'עדיין אין מועדפים — לחצו על ♥ במתכון' : 'No favourites yet — tap ♥ on a recipe');
+    toast('No favourites yet — tap ♥ on a recipe · עדיין אין מועדפים');
   }
 
   /* ---------- desktop home: filters ---------- */
@@ -302,7 +290,7 @@
       var title = document.querySelector('.intro h1 .t-' + lang());
       var data = { title: title ? title.textContent : document.title, url: location.href };
       if (navigator.share) { navigator.share(data).catch(function () {}); return; }
-      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { toast(lang() === 'he' ? 'הקישור הועתק' : 'Link copied!'); });
+      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { toast('Link copied! · הקישור הועתק'); });
     });
   });
   /* ---------- installable app + works offline ---------- */

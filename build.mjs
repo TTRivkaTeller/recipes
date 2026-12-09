@@ -30,9 +30,11 @@ const ICON = {
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Text in both languages; CSS shows the one that matches the chosen language.
-const bi = (o) => `<span class="t-en" lang="en">${esc(o.en)}</span><span class="t-he" lang="he" dir="rtl">${esc(o.he)}</span>`;
+// every label shows both languages together: English, then Hebrew
+const bi = (o) => `<span class="bi"><span class="t-en" lang="en">${esc(o.en)}</span><span class="t-he" lang="he" dir="rtl">${esc(o.he)}</span></span>`;
+const enT = (o) => `<span class="t-en" lang="en">${esc(o.en)}</span>`;
 // The opposite pairing: shows the other language (used for small subtitles).
-const biAlt = (o) => `<span class="x-en" lang="he" dir="rtl">${esc(o.he)}</span><span class="x-he" lang="en" dir="ltr">${esc(o.en)}</span>`;
+const biAlt = (o) => `<span lang="he" dir="rtl">${esc(o.he)}</span>`;
 
 // ---------- load recipes ----------
 const recipes = fs.readdirSync('recipes').filter((f) => f.endsWith('.json')).map((f) => {
@@ -47,7 +49,7 @@ const isNew = (r) => r.dateAdded && (Date.now() - new Date(r.dateAdded)) / 864e5
 // ---------- page shell ----------
 function page({ title, description, body, bodyClass = '' }) {
   return `<!doctype html>
-<html lang="en" dir="ltr" data-lang="en">
+<html lang="en" dir="ltr" data-lang="bi">
 <head>
 <meta charset="utf-8">
 <script>var p=location.pathname;if(location.hostname.slice(-10)==='github.io'&&p.slice(-1)!=='/'&&p.split('/').length===2)location.replace(p+'/'+location.search+location.hash)</script>
@@ -70,7 +72,6 @@ window.ml=window.ml||function(){(ml.q=ml.q||[]).push(arguments)};ml('account','1
 addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://assets.mailerlite.com/js/universal.js';document.head.appendChild(s)},1500)});
 </script>
 <!-- End MailerLite Universal -->
-<script>try{var l=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='he'?'he':'en');document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr'}catch(e){}</script>
 </head>
 <body class="${bodyClass}">
 <a class="skip" href="#main">Skip to content</a>
@@ -78,13 +79,13 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
   <div class="bar wrap">
     <a class="brand" href="./">
       <span class="brand-mark">${ICON.logo}</span>
-      <span class="brand-text"><b>${bi(SITE_NAME)}</b><small>${biAlt(SITE_NAME)}</small></span>
+      <span class="brand-text"><b>${enT(SITE_NAME)}</b><small>${biAlt(SITE_NAME)}</small></span>
     </a>
     <div class="bar-search">
     <div class="search" role="search">
         ${ICON.search}
         <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-          data-ph-en="Search recipes or ingredients…" data-ph-he="חיפוש מתכון או מצרך…" placeholder="Search recipes or ingredients…">
+          placeholder="Search recipes or ingredients · חיפוש מתכון או מצרך">
         <div class="search-results" id="search-results" hidden></div>
       </div>
     </div>
@@ -96,7 +97,6 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
     </nav>
     <div class="bar-buttons">
       <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
-      <button class="lang-btn" type="button" data-lang-toggle><span class="t-en">עברית</span><span class="t-he">English</span></button>
     </div>
   </div>
 </header>
@@ -133,12 +133,12 @@ function timeBucket(r) { const n = minutes(r); return !n ? '' : n <= 30 ? 'short
 function meta(r) {
   const bits = [r.time, r.level].filter((x) => x?.en);
   if (!bits.length) return '';
-  return `<span class="card-meta"><span class="t-en">${bits.map((b) => esc(b.en)).join(' · ')}</span><span class="t-he">${bits.map((b) => esc(b.he || b.en)).join(' · ')}</span></span>`;
+  return `<span class="card-meta bi"><span class="t-en" lang="en">${bits.map((b) => esc(b.en)).join(' · ')}</span><span class="t-he" lang="he" dir="rtl">${bits.map((b) => esc(b.he || b.en)).join(' · ')}</span></span>`;
 }
 function card(r) {
   return `<a class="card" href="${r.id}" data-id="${r.id}" data-cat="${r.category}" data-level="${esc((r.level?.en || '').toLowerCase())}" data-time="${timeBucket(r)}">
   ${tile(r)}${isNew(r) ? `<span class="badge">${bi({ en: 'New', he: 'חדש' })}</span>` : ''}
-  <span class="card-title">${bi(r.title)}</span>
+  <span class="card-title">${enT(r.title)}</span>
   <span class="card-sub">${biAlt(r.title)}</span>
   ${meta(r)}
 </a>`;
@@ -147,7 +147,7 @@ function card(r) {
 function row(r) {
   return `<a class="row" href="${r.id}">
   <span class="row-sq tint-${CATS[r.category].tint}">${ICON[r.category]}</span>
-  <span class="row-text"><b>${bi(r.title)}</b><small>${biAlt(r.title)}</small></span>
+  <span class="row-text"><b>${enT(r.title)}</b><small>${biAlt(r.title)}</small></span>
   <span class="row-go">${ICON.chevron}</span>
 </a>`;
 }
@@ -192,7 +192,7 @@ function home() {
         <span class="feature-desc">${bi(newest.description)}</span>
       </div>
     </a>
-    <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count"><span class="t-en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
+    <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
     <div class="desk-grid">${recipes.map(card).join('\n')}</div>
     <p class="desk-empty" data-f-empty hidden>${bi({ en: 'No recipes match. Try fewer filters.', he: 'אין מתכונים מתאימים. נסו פחות סינונים.' })}</p>
   </div>
@@ -330,7 +330,7 @@ function recipePage(r) {
     <div class="side-tile no-print">${tile(r, 'side')}</div>
     <section class="intro">
       <a class="eyebrow" href="${r.category}">${bi(c)}</a>
-      <h1>${bi(r.title)}</h1>
+      <h1>${enT(r.title)}</h1>
       <p class="sub-title">${biAlt(r.title)}</p>
       <p class="desc" lang="en" dir="ltr">${esc(r.description?.en || '')}</p>
       ${r.description?.he ? `<p class="desc desc-he" lang="he" dir="rtl">${esc(r.description.he)}</p>` : ''}

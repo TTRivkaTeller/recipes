@@ -441,3 +441,36 @@ html[dir="rtl"] .desc[lang="en"] { text-align: right; }
   .bi-ings label { padding: 1px 6px; border-radius: 4px; }
   .bi-ings li:nth-child(odd) label { background: #F3F0F8; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- whole site bilingual: English with Hebrew beside or under it ---------- */
+.bi .t-he { margin-left: 0.45em; }
+/* stacked: headings, big titles, descriptions, buttons with icons, small chips */
+h1 .bi, h2 .bi, .feature-title .bi, .feature-desc .bi, .desk-hello p .bi, .hello p .bi,
+.cat b .bi, .actions .bi, .fact .bi, .card-meta.bi, .hint .bi, .pill-dark .bi { display: inline-flex; flex-direction: column; }
+h1 .bi .t-he, h2 .bi .t-he, .feature-title .bi .t-he, .feature-desc .bi .t-he, .desk-hello p .bi .t-he, .hello p .bi .t-he,
+.cat b .bi .t-he, .actions .bi .t-he, .fact .bi .t-he, .card-meta.bi .t-he, .hint .bi .t-he { margin-left: 0; text-align: left; }
+.actions .bi, .fact .bi { align-items: center; }
+.actions .bi .t-he, .fact .bi .t-he { text-align: center; }
+h1 .bi .t-he { font-size: 0.62em; color: var(--muted); font-weight: 600; margin-top: 2px; }
+h2 .bi .t-he { font-size: 0.75em; color: var(--muted); font-weight: 600; }
+.feature-title .bi .t-he { font-size: 0.72em; color: var(--muted); font-weight: 600; }
+.actions .bi { line-height: 1.1; }
+.actions .bi .t-he { font-size: 0.8em; font-weight: 500; }
+.fact .bi { line-height: 1.15; }
+.fact .bi .t-he { font-size: 0.88em; font-weight: 500; }
+.cat b .bi .t-he { font-size: 0.85em; font-weight: 600; }
+.pill-dark .bi { flex-direction: row; }
+.pill-dark .bi .t-he { margin-left: 0.45em; }
+.f-group h2 .bi { flex-direction: row; align-items: baseline; }
+.f-group h2 .bi .t-he { margin-left: 0.6em; font-size: 1em; letter-spacing: 0; }
+.top-nav a .bi .t-he, .crumbs .bi .t-he, .chip .bi .t-he, .f-cat .bi .t-he, .f-check .bi .t-he, .f-fav .bi .t-he,
+.eyebrow .bi .t-he, .shelf-head a .bi .t-he, .more .bi .t-he { opacity: 0.8; }
+.search-results .he-t { font-weight: 500; color: var(--muted); }
+/* the Hebrew under a heading or title still reads right-to-left */
+.bi .t-he { unicode-bidi: isolate; }
+@media print {
+  h1 .bi .t-he { font-size: 0.6em; }
+}
+.search-results .he-t { display: block; }
+.f-fav .bi { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+.f-fav .bi .t-he { margin-left: 0; font-size: 0.9em; }
