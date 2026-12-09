@@ -197,7 +197,10 @@ function home() {
     ${pairBlock({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' }, { en: `${recipes.length} recipes kids love to make and eat`, he: `${recipes.length} מתכונים שילדים אוהבים להכין ולאכול` }, 'h1', 'desk-hello')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
     <div class="desk-grid">${recipes.map(card).join('\n')}</div>
-    <p class="desk-empty" data-f-empty hidden>${bi({ en: 'No recipes match. Try fewer filters.', he: 'אין מתכונים מתאימים. נסו פחות סינונים.' })}</p>
+    <div class="desk-empty" data-f-empty hidden>
+      <div class="de-card" data-empty-filter><div class="de-en" lang="en" dir="ltr"><b>No recipes match</b><span>Try fewer filters.</span></div><div class="de-he" lang="he" dir="rtl"><b>אין מתכונים מתאימים</b><span>נסו פחות סינונים.</span></div></div>
+      <div class="de-card" data-empty-fav hidden>${ICON.heart}<div class="de-en" lang="en" dir="ltr"><b>No favourites yet</b><span>Tap the heart on any recipe to save it here.</span></div><div class="de-he" lang="he" dir="rtl"><b>עדיין אין מועדפים</b><span>לחצו על הלב במתכון כדי לשמור אותו כאן.</span></div></div>
+    </div>
   </div>
 </div>`;
   const body = desk + `

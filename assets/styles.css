@@ -697,3 +697,27 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 }
 /* printed footer: English at the left edge, Hebrew at the right edge */
 @media print { .print-foot { display: flex !important; justify-content: space-between; align-items: baseline; } }
+
+/* empty states on the desktop list: EN left, HE right, same as everything else */
+.desk-empty { margin-top: 8px; }
+.desk-empty .de-card { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; padding: 28px 32px; background: var(--soft); border-radius: 24px; position: relative; }
+.desk-empty .de-card[hidden] { display: none; }
+.desk-empty .de-card > svg { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; color: var(--pink, #FF5C8A); opacity: .85; }
+.desk-empty .de-en, .desk-empty .de-he { display: flex; flex-direction: column; gap: 6px; }
+.desk-empty .de-he { text-align: right; }
+.desk-empty b { font-size: 20px; color: var(--ink, #2A2146); }
+.desk-empty span { font-size: 16px; color: var(--muted); }
+@media (max-width: 639px) { .desk-empty .de-card { grid-template-columns: 1fr; row-gap: 14px; } .desk-empty .de-card > svg { display: none; } }
+
+/* search results: English column left, Hebrew column right, rows line up */
+.search-results .sr-text { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 16px; row-gap: 2px; align-items: baseline; }
+.search-results .sr-text b { display: block; font-weight: 600; line-height: 1.25; }
+.search-results .sr-t-he { text-align: right; font-weight: 600; color: var(--ink); }
+.search-results .sr-text small { white-space: normal; overflow: visible; line-height: 1.3; }
+.search-results .sr-s-he { text-align: right; }
+@media (max-width: 639px) {
+  .search-results .sr-text { grid-template-columns: minmax(0, 1fr); }
+  .search-results .sr-t-he { text-align: right; }
+  .search-results .sr-s-en { order: 2; } .search-results .sr-t-he { order: 3; } .search-results .sr-s-he { order: 4; }
+}
+@media (min-width: 900px) { .search-results { right: auto; width: min(640px, 92vw); } .search-results .sr-text { align-items: start; } }
