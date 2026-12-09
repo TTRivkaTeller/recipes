@@ -42,8 +42,7 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
 .bar { display: flex; align-items: center; gap: 16px; padding-top: 12px; padding-bottom: 10px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); min-width: 0; }
 .brand:hover { color: var(--ink); }
-.brand-mark { width: 44px; height: 44px; flex: none; display: flex; align-items: center; justify-content: center; }
-.logo-svg { width: 44px; height: 44px; stroke: none; fill: none; }
+.brand-mark { width: 40px; height: 40px; border-radius: 13px; background: var(--pink); color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
 .brand-text b { font-size: 17px; font-weight: 700; white-space: nowrap; }
 .brand-text small { font-size: 13px; color: var(--muted); white-space: nowrap; }
@@ -53,7 +52,7 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
 .bar-buttons { display: flex; gap: 6px; margin-inline-start: auto; }
 .top-nav + .bar-buttons { margin-inline-start: 0; }
 .icon-btn, .lang-btn { height: 44px; min-width: 44px; padding: 0 12px; border-radius: 14px; border: 2px solid var(--line); background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; }
-.icon-btn { padding: 0; color: #9A6A00; }
+.icon-btn { padding: 0; color: var(--pink-dark); }
 .icon-btn:hover, .lang-btn:hover { border-color: #D9D1EA; color: var(--ink); }
 .search-wrap { padding-bottom: 12px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 16px; border-radius: 25px; background: var(--soft); border: 2px solid var(--soft); }
@@ -75,15 +74,6 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
   .site-header { display: block; }
 }
 
-@media (max-width: 420px) {
-  .bar { gap: 8px; }
-  .brand { gap: 8px; }
-  .brand-mark, .logo-svg { width: 40px; height: 40px; }
-  .brand-text b { font-size: 15.5px; }
-  .brand-text small { font-size: 12.5px; }
-  .lang-btn { padding: 0 10px; }
-}
-
 /* ---------- home ---------- */
 .hello { padding: 22px 0 4px; }
 .hello h1 { font-size: clamp(30px, 6vw, 46px); }
@@ -92,7 +82,7 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
 @media (min-width: 760px) { .home-grid { grid-template-columns: 1.4fr 1fr; align-items: stretch; } }
 .feature { display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: var(--tint-pink); text-decoration: none; color: var(--ink); }
 .feature:hover { color: var(--ink); }
-.feature:hover .marble { transform: translateY(-4px) rotate(-6deg); }
+.feature:hover .tile svg { transform: rotate(-6deg) scale(1.05); }
 .feature .tile.big { aspect-ratio: 16 / 9; border-radius: 0; background: #FFC7D6; }
 .feature-text { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 4px; }
 .pill-dark { align-self: flex-start; padding: 3px 10px; border-radius: 12px; background: var(--ink); color: #FFFFFF; font-size: 13px; font-weight: 600; }
@@ -103,7 +93,7 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
 @media (min-width: 760px) { .cats { grid-template-columns: 1fr; } .cat { flex-direction: row !important; align-items: center; } .cat small { margin-inline-start: auto; } }
 .cat { border-radius: 22px; padding: 14px 12px; display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); transition: transform .15s; }
 .cat:hover { color: var(--ink); transform: translateY(-2px); }
-.cat .marble { width: 48px; }
+.cat svg { width: 30px; height: 30px; stroke-width: 1.8; }
 .cat b { font-size: 17px; font-weight: 700; line-height: 1.15; }
 .cat small { font-size: 13px; color: var(--muted); }
 .shelf { margin-top: 30px; }
@@ -129,24 +119,9 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .card { position: relative; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--ink); }
 .card:hover { color: var(--ink); }
 .tile { border-radius: var(--radius); display: flex; align-items: center; justify-content: center; overflow: hidden; aspect-ratio: 1 / 1; }
-/* marbles: glossy glass balls in the category colour, with the icon inside */
-.marble { position: relative; flex: none; display: flex; align-items: center; justify-content: center; width: 62%; aspect-ratio: 1 / 1; border-radius: 50%; color: #FFFFFF; --m1: #FF5C8A; --m2: #B8264F;
-  background: radial-gradient(circle at 30% 26%, rgba(255,255,255,0.55) 0, rgba(255,255,255,0) 24%), radial-gradient(circle at 62% 72%, var(--m1) 0, var(--m2) 100%);
-  box-shadow: inset -4px -6px 10px rgba(0,0,0,0.18), 0 6px 10px rgba(43,33,64,0.22); transition: transform .2s; }
-.marble svg { width: 46%; height: 46%; stroke-width: 1.8; }
-.m-mains { --m1: #FFC93C; --m2: #C98A00; color: var(--ink); }
-.m-sides { --m1: #2EC4B6; --m2: #12857A; }
-.marble.is-rare { box-shadow: inset -4px -6px 10px rgba(0,0,0,0.18), 0 0 0 3px #FFD76A, 0 0 16px 4px rgba(255,201,60,0.7); }
-.marble.is-rare::after { content: ''; position: absolute; top: -7px; inset-inline-end: -7px; width: 24px; height: 24px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z' fill='%23fff' stroke='%23C98A00' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
-.row-sq .marble { width: 72%; }
-.sq .marble { width: 78%; }
-.row-sq .marble.is-rare::after, .sq .marble.is-rare::after { width: 16px; height: 16px; top: -5px; inset-inline-end: -5px; }
-.row-sq .marble.is-rare, .sq .marble.is-rare { box-shadow: inset -2px -3px 5px rgba(0,0,0,0.18), 0 0 0 2px #FFD76A, 0 0 8px 2px rgba(255,201,60,0.7); }
-.no { position: absolute; top: 10px; inset-inline-end: 10px; font-size: 12px; font-weight: 600; color: var(--muted); }
-.no-line { font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: 0.5px; }
-.count { margin: 2px 0 0 !important; font-size: 16px !important; font-weight: 600; color: var(--pink-dark) !important; }
+.tile svg { width: 38%; height: 38%; stroke-width: 1.5; transition: transform .2s; }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
-.card:hover .marble { transform: translateY(-4px) rotate(-6deg); }
+.card:hover .tile svg { transform: rotate(-6deg) scale(1.08); }
 .card-title { font-weight: 600; line-height: 1.2; }
 .card-sub { font-size: 14px; color: var(--muted); margin-top: -3px; }
 .badge { position: absolute; top: 10px; inset-inline-start: 10px; padding: 3px 10px; border-radius: 12px; background: var(--ink); color: #FFFFFF; font-size: 12px; font-weight: 600; }
@@ -167,8 +142,7 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .recipe-hero { position: relative; max-width: 1120px; margin: 0 auto; }
 .tile.hero { aspect-ratio: 16 / 7; border-radius: 0; }
 @media (min-width: 760px) { .recipe-hero { padding: 20px 20px 0; } .tile.hero { border-radius: 28px; aspect-ratio: 16 / 5; } }
-.tile.hero .marble { width: 120px; }
-.tile.big .marble { width: 132px; }
+.tile.hero svg { width: 90px; height: 90px; }
 .back-btn { position: absolute; top: 14px; inset-inline-start: 16px; width: 44px; height: 44px; border-radius: 22px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: var(--ink); box-shadow: 0 2px 10px rgba(43,33,64,0.12); }
 @media (min-width: 760px) { .back-btn { top: 34px; inset-inline-start: 36px; } }
 .recipe-wrap { padding-bottom: 40px; }
@@ -186,9 +160,9 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
 .btn-primary:hover { background: #F2477A; }
 .btn { border: 2px solid var(--line); background: #FFFFFF; }
 .btn:hover { border-color: #D9D1EA; }
-.rare-btn[aria-pressed="true"] { background: #FFF4D6; border-color: #FFC93C; }
-.rare-btn svg { color: #C98A00; }
-.rare-btn[aria-pressed="true"] svg { fill: #FFC93C; stroke: #9A6A00; }
+.fav[aria-pressed="true"] { background: var(--tint-pink); border-color: var(--pink); }
+.fav svg { color: var(--pink-dark); }
+.fav[aria-pressed="true"] svg { fill: var(--pink); stroke: var(--pink-dark); }
 .recipe-body { margin-top: 26px; }
 .lang-block { display: grid; gap: 26px; }
 @media (min-width: 860px) {
