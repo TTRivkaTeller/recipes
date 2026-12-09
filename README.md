@@ -8,7 +8,7 @@ Recipes kids love to make and eat — in English and Hebrew.
 
 - Every recipe is one file in the [`recipes/`](recipes) folder, e.g. `recipes/sprinkle-cookies.json`.
 - When anything changes on `main`, GitHub builds the website automatically (see the **Actions** tab) and publishes it a minute or two later.
-- The site itself is made by `build.mjs` from those files, plus `assets/styles.css` (the look) and `assets/app.js` (search, language switch, ×½/×2/×3 amounts, favourites, print and share).
+- The site itself is made by `build.mjs` from those files, plus `assets/styles.css` (the look) and `assets/app.js` (search, language switch, ×½/×2/×3 amounts, rares, print and share).
 
 ## Add a new recipe
 
