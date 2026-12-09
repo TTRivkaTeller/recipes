@@ -1,0 +1,72 @@
+{
+  "id": "resek-tomato-dip",
+  "category": "sides",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Resek (Tomato Dip)",
+    "he": "רסק עגבניות ביתי"
+  },
+  "description": {
+    "en": "Homemade tomato dip - perfect for eating with challah!",
+    "he": "ממרח עגבניות ביתי - מצוין עם חלה!"
+  },
+  "time": {
+    "en": "2.5 hours",
+    "he": "שעתיים וחצי"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 2 cups",
+    "he": "2 כוסות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "8-9 soft red tomatoes or cherry tomatoes",
+          "1 medium onion",
+          "2 cloves fresh garlic",
+          "1 tablespoon olive oil",
+          "1 teaspoon salt",
+          "1/4 teaspoon black pepper"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "8-9 עגבניות אדומות רכות או עגבניות שרי",
+          "1 בצל בינוני",
+          "2 שיני שום טריות",
+          "1 כף שמן זית",
+          "1 כפית מלח",
+          "1/4 כפית פלפל שחור"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Blend onion and garlic with the S blade of a food processor.",
+      "Remove the tops of all tomatoes, add to the food processor.",
+      "Add in salt, pepper, olive oil and puree until smooth.",
+      "Cook in a pot with a lid, simmering for about 2 hours until it is thick and dark red."
+    ],
+    "he": [
+      "טחנו במעבד מזון את הבצל והשום.",
+      "הסירו את החלק העליון של העגבניות והוסיפו למעבד המזון.",
+      "הוסיפו מלח, פלפל ושמן זית וטחנו עד לקבלת מרקם חלק.",
+      "בשלו בסיר עם מכסה על אש נמוכה כשעתיים עד שמסמיך ומקבל צבע אדום כהה."
+    ]
+  },
+  "tips": {
+    "en": "Use ripe, soft tomatoes for best results. The longer you cook it, the thicker and more concentrated it becomes. Store in an airtight container in the refrigerator for up to a week, or freeze for up to 3 months.",
+    "he": "השתמשו בעגבניות בשלות ורכות לתוצאות הטובות ביותר. ככל שמבשלים יותר זמן, הרסק נהיה סמיך ומרוכז יותר. שמרו בכלי אטום במקרר עד שבוע, או בהקפאה עד 3 חודשים."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "chocolate-babka",
+  "category": "baking",
+  "dateAdded": "2025-01-09",
+  "title": {
+    "en": "Chocolate Babka with Crumble",
+    "he": "בבקה שוקולד עם שטרויזל"
+  },
+  "description": {
+    "en": "Rich chocolate-filled babka topped with a delicious crumble - perfect for any occasion!",
+    "he": "בבקה עשירה במלית שוקולד ושטרויזל מפנק - מושלמת לכל אירוע!"
+  },
+  "time": {
+    "en": "75 min",
+    "he": "75 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Makes 3 loaves",
+    "he": "3 יחידות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Dough",
+        "items": [
+          "7 cups (1 kg) all-purpose flour",
+          "2 Tbsp dry yeast",
+          "3 eggs",
+          "3/4 cup sugar",
+          "2 Tbsp vanilla pudding mix",
+          "1 cup oil",
+          "1 tsp salt",
+          "1 1/4 cup water"
+        ]
+      },
+      {
+        "heading": "For the Chocolate Filling",
+        "items": [
+          "2 cups Dutch cocoa",
+          "4 cups sugar",
+          "2 cups confectioners sugar",
+          "4 Tbsp vanilla sugar",
+          "1 pkg instant chocolate pudding mix",
+          "1/4 cup canola oil",
+          "6 Tbsp hot water"
+        ]
+      },
+      {
+        "heading": "For the Crumble",
+        "items": [
+          "1 cup flour",
+          "1 cup confectioners sugar",
+          "1 Tbsp vanilla sugar",
+          "1/3 cup oil"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לבצק",
+        "items": [
+          "7 כוסות (1 ק\"ג) קמח",
+          "2 כפות שמרים יבשים",
+          "3 ביצים",
+          "3/4 כוס סוכר",
+          "2 כפות פודינג וניל",
+          "1 כוס שמן",
+          "1 כפית מלח",
+          "1 1/4 כוס מים"
+        ]
+      },
+      {
+        "heading": "למלית השוקולד",
+        "items": [
+          "2 כוסות קקאו הולנדי",
+          "4 כוסות סוכר",
+          "2 כוסות אבקת סוכר",
+          "4 כפות סוכר וניל",
+          "1 חבילת פודינג שוקולד אינסטנט",
+          "1/4 כוס שמן קנולה",
+          "6 כפות מים חמים"
+        ]
+      },
+      {
+        "heading": "לפירורים",
+        "items": [
+          "1 כוס קמח",
+          "1 כוס אבקת סוכר",
+          "1 כף סוכר וניל",
+          "1/3 כוס שמן"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix all dough ingredients in a mixer with dough hook for 10 minutes.",
+      "Let rest for 5 minutes, then knead again for 5 minutes.",
+      "Let dough rise for about 10 minutes.",
+      "Divide dough into 3 parts.",
+      "For the chocolate filling, mix all dry ingredients together. Remove 2 cups and leave aside for later. Mix with additional oil and hot water until spreadable.",
+      "For the crumble, mix all ingredients until crumbly. Add more oil if needed.",
+      "Roll each piece very thin until you can see through it.",
+      "Spread with wet then dry chocolate filling and roll up tightly.",
+      "Twist into babka shape and place in greased pan.",
+      "Brush with beaten egg and sprinkle crumble on top.",
+      "Bake at 350°F (180°C) for 45 minutes."
+    ],
+    "he": [
+      "לערבב את כל חומרי הבצק במיקסר עם וו לישה למשך 10 דקות.",
+      "לתת למנוחה 5 דקות, ללוש שוב 5 דקות.",
+      "להניח לתפיחה כ-10 דקות.",
+      "לחלק את הבצק ל-3 חלקים.",
+      "למלית השוקולד, לערבב את כל החומרים היבשים. להוציא 2 כוסות ליותר מאוחר. לערבב עם שמן ומים חמים נוספים עד למרקם נוח למריחה.",
+      "לפירורים, לערבב את כל החומרים עד לקבלת פירורים. להוסיף שמן במידת הצורך.",
+      "לרדד כל חלק דק מאוד עד שניתן לראות דרכו.",
+      "למרוח במלית השוקולד (יבש ואחר כך רטוב) ולגלגל בצורה הדוקה.",
+      "לסובב לצורת בבקה ולהניח בתבנית משומנת.",
+      "למרוח בביצה טרופה ולפזר פירורים מעל.",
+      "לאפות ב-350 מעלות (180 צלזיוס) למשך 45 דקות."
+    ]
+  },
+  "tips": {
+    "en": "The key to a perfect babka is rolling the dough very thin - you should be able to see through it. Spray the pan with non-stick spray before placing the babka to prevent sticking. Let cool slightly before slicing.",
+    "he": "הסוד לבבקה מושלמת הוא רידוד הבצק דק מאוד - צריך להיות שקוף. מומלץ לרסס את התבנית בתרסיס נגד הידבקות לפני הנחת הבבקה. לתת להתקרר מעט לפני הפריסה."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "simple-cheesecake",
+  "category": "baking",
+  "dateAdded": "2024-12-22",
+  "title": {
+    "en": "Cheesecake with Fruit Topping",
+    "he": "עוגת גבינה עם ציפוי פירות"
+  },
+  "description": {
+    "en": "Creamy cheesecake topped with fresh berry compote - perfect for any occasion!",
+    "he": "עוגת גבינה קרמית עם ציפוי פירות יער - מושלמת לכל אירוע!"
+  },
+  "time": {
+    "en": "4 hours",
+    "he": "4 שעות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 12",
+    "he": "12 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Base",
+        "items": [
+          "125g Petit Beurre biscuits",
+          "2 tablespoons melted butter"
+        ]
+      },
+      {
+        "heading": "For the Filling",
+        "items": [
+          "900g (4x 225g packages) cream cheese",
+          "1½ cups sugar",
+          "¾ cup full-fat milk",
+          "1 cup sour cream",
+          "4 eggs",
+          "1 tablespoon vanilla extract",
+          "¼ cup flour"
+        ]
+      },
+      {
+        "heading": "For the Fruit Topping",
+        "items": [
+          "2 cups frozen berries",
+          "2 tablespoons sugar",
+          "Splash of water",
+          "Cornstarch dissolved in water"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לבסיס",
+        "items": [
+          "125 גרם ביסקוויטים פתי בר",
+          "2 כפות חמאה מומסת"
+        ]
+      },
+      {
+        "heading": "למלית",
+        "items": [
+          "900 גרם (4 חבילות של 225 גרם) גבינת שמנת",
+          "כוס וחצי סוכר",
+          "3/4 כוס חלב מלא",
+          "כוס שמנת חמוצה",
+          "4 ביצים",
+          "כפית תמצית וניל",
+          "1/4 כוס קמח"
+        ]
+      },
+      {
+        "heading": "לציפוי פירות",
+        "items": [
+          "2 כוסות פירות קפואים",
+          "2 כפות סוכר",
+          "מעט מים",
+          "קורנפלור מומס במים"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F). Grease a 9-inch springform pan.",
+      "Crush biscuits finely and mix with melted butter. Press firmly into the base of the pan.",
+      "Mix cream cheese and sugar until just smooth. Don't overmix.",
+      "Gradually stir in milk, eggs, sour cream, and vanilla until combined.",
+      "Add flour and mix until just smooth. Pour over the crust.",
+      "Optional: Wrap pan in foil and place in a water bath to prevent cracking.",
+      "Bake for 1 hour. Center should still be slightly wobbly.",
+      "Turn off oven and leave cheesecake inside for 2 hours.",
+      "For topping: Heat berries with sugar and water. When bubbling, add cornstarch solution and cook until thickened.",
+      "Cool topping slightly before spreading over cheesecake. Chill until serving."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות. שמנו תבנית קפיצית בקוטר 23 ס\"מ.",
+      "מרסקים את הביסקוויטים ומערבבים עם החמאה המומסת. מהדקים לתחתית התבנית.",
+      "מערבבים גבינת שמנת וסוכר עד לקבלת תערובת חלקה. לא לערבב יותר מדי.",
+      "מוסיפים בהדרגה חלב, ביצים, שמנת חמוצה ווניל ומערבבים.",
+      "מוסיפים קמח ומערבבים עד לקבלת תערובת חלקה. יוצקים על הבסיס.",
+      "אופציונלי: עוטפים את התבנית ברדיד אלומיניום ואופים באמבט מים למניעת סדקים.",
+      "אופים שעה. המרכז צריך להישאר מעט רועד.",
+      "מכבים את התנור ומשאירים את העוגה בפנים לשעתיים.",
+      "להכנת הציפוי: מחממים פירות עם סוכר ומים. כשמבעבע, מוסיפים תמיסת קורנפלור ומבשלים עד שמסמיך.",
+      "מקררים מעט את הציפוי לפני שמורחים על העוגה. מקררים עד להגשה."
+    ]
+  },
+  "tips": {
+    "en": "For best results, all ingredients should be at room temperature before starting. If you get lumps in the filling, pass the mixture through a sieve for perfect smoothness. The water bath method helps prevent cracking, but the cheesecake will taste delicious either way!",
+    "he": "לתוצאות מיטביות, כל המרכיבים צריכים להיות בטמפרטורת החדר לפני ההכנה. אם יש גושים במלית, העבירו את התערובת דרך מסננת לקבלת מרקם חלק במיוחד. אפייה באמבט מים עוזרת למנוע סדקים, אבל העוגה תהיה טעימה בכל מקרה!"
+  }
+}

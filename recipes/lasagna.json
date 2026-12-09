@@ -1,0 +1,116 @@
+{
+  "id": "lasagna",
+  "category": "mains",
+  "dateAdded": "2025-09-15",
+  "title": {
+    "en": "Fresh Cherry Tomato Lasagna",
+    "he": "לזניה עם עגבניות שרי טריות"
+  },
+  "description": {
+    "en": "Delicious vegetarian lasagna with fresh cherry tomatoes and red peppers!",
+    "he": "לזניה צמחונית טעימה עם עגבניות שרי טריות ופלפלים אדומים!"
+  },
+  "time": {
+    "en": "60 min",
+    "he": "60 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 8",
+    "he": "8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Tomato Sauce",
+        "items": [
+          "1 onion, diced",
+          "3-4 garlic cloves, minced",
+          "500g fresh cherry tomatoes",
+          "2 red bell peppers, sliced",
+          "1 can (400g) tomato puree",
+          "Water as needed",
+          "Italian seasoning",
+          "Salt and black pepper to taste"
+        ]
+      },
+      {
+        "heading": "For the Béchamel Sauce",
+        "items": [
+          "100g butter",
+          "100g 80% spelt flour",
+          "1 liter milk",
+          "Salt and white pepper to taste"
+        ]
+      },
+      {
+        "heading": "For Assembly",
+        "items": [
+          "500g no-cook lasagna sheets",
+          "Grated cheese for sprinkling on top"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לרוטב עגבניות",
+        "items": [
+          "בצל אחד חתוך לקוביות",
+          "3-4 שיני שום כתושות",
+          "500 גרם עגבניות שרי טריות",
+          "2 פלפלים אדומים חתוכים לרצועות",
+          "קופסת רסק עגבניות (400 גרם)",
+          "מים לפי הצורך",
+          "תיבול איטלקי",
+          "מלח ופלפל שחור לפי הטעם"
+        ]
+      },
+      {
+        "heading": "לרוטב בשמל",
+        "items": [
+          "100 גרם חמאה",
+          "100 גרם קמח כוסמין 80%",
+          "1 ליטר חלב",
+          "מלח ופלפל לבן לפי הטעם"
+        ]
+      },
+      {
+        "heading": "להרכבה",
+        "items": [
+          "500 גרם דפי לזניה (ללא בישול מוקדם)",
+          "גבינה מגורדת לפיזור מעל"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F).",
+      "Sauté onion until soft, add garlic and cook for another minute.",
+      "Add cherry tomatoes and red peppers, cook until they become soft.",
+      "Stir in tomato puree, add water to desired consistency. Season with Italian seasoning, salt, and pepper. Simmer until sauce thickens.",
+      "Make béchamel: melt butter, whisk in flour, gradually add milk while stirring, cook until thick.",
+      "Layer in baking dish: lasagna sheets, tomato sauce, béchamel sauce, and repeat layers.",
+      "Top with grated cheese.",
+      "Bake covered for 25 minutes, then uncovered for 15 minutes until golden."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות צלזיוס.",
+      "מטגנים את הבצל עד שהוא רך, מוסיפים שום ומטגנים דקה נוספת.",
+      "מוסיפים עגבניות שרי ופלפלים אדומים, מבשלים עד שהם רכים.",
+      "מערבבים רסק עגבניות, מוסיפים מים לעקמומיות הרצויה. מתבלים בתיבול איטלקי, מלח ופלפל. מבשלים עד שהרוטב מתעבה.",
+      "מכינים בשמל: ממיסים חמאה, מוסיפים קמח ומערבבים, מוסיפים חלב בהדרגה ומבשלים עד לעיבוי.",
+      "מרכיבים שכבות בתבנית אפייה: דפי לזניה, רוטב עגבניות, בשמל, וחוזרים על השכבות.",
+      "מפזרים גבינה מגורדת מעל.",
+      "אופים מכוסה 25 דקות, ואז ללא כיסוי 15 דקות עד להזהבה."
+    ]
+  },
+  "tips": {
+    "en": "This recipe is perfect for using up old tomatoes and peppers! Let the lasagna rest for 10 minutes before cutting to help it hold its shape. You can prepare this dish a day ahead and bake when ready to serve.",
+    "he": "המתכון מושלם לניצול עגבניות ופלפלים ישנים! הניחו ללזניה לנוח 10 דקות לפני החיתוך כדי שתשמור על צורתה. ניתן להכין את המנה יום מראש ולאפות כשמוכנים להגיש."
+  }
+}

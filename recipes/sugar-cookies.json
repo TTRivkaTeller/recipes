@@ -1,0 +1,78 @@
+{
+  "id": "sugar-cookies",
+  "category": "baking",
+  "dateAdded": "2024-12-26",
+  "title": {
+    "en": "Easy Sugar Cookies",
+    "he": "עוגיות סוכר קלות"
+  },
+  "description": {
+    "en": "No margarine, no chilling time needed! Perfect for Chanukah or any occasion.",
+    "he": "ללא מרגרינה, ללא צורך בקירור! מושלמות לחנוכה או לכל אירוע."
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 24-30 cookies",
+    "he": "24-30 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "¾ cup sugar",
+          "½ cup vegetable oil",
+          "2 eggs",
+          "1 tablespoon vanilla extract",
+          "1 teaspoon baking powder",
+          "1 teaspoon salt",
+          "2¾ cups all-purpose flour"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "¾ כוס סוכר",
+          "½ כוס שמן צמחי",
+          "2 ביצים",
+          "1 כף תמצית וניל",
+          "1 כפית אבקת אפייה",
+          "1 כפית מלח",
+          "2¾ כוסות קמח לבן"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 350°F (175°C). Line baking sheets with parchment paper.",
+      "Mix all ingredients in the order listed: first sugar and oil, then eggs and vanilla, followed by baking powder and salt, and finally the flour.",
+      "Roll dough on a lightly floured surface to about 1/8\" thickness.",
+      "Cut into desired shapes using cookie cutters.",
+      "Place cookies on prepared baking sheets.",
+      "Bake for 12-15 minutes or until edges are lightly golden."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות צלזיוס. רפדו תבניות אפייה בנייר אפייה.",
+      "ערבבו את כל המצרכים לפי הסדר הרשום: קודם סוכר ושמן, אחר כך ביצים ווניל, לאחר מכן אבקת אפייה ומלח, ולבסוף את הקמח.",
+      "רדדו את הבצק על משטח מקומח קלות לעובי של כ-3 מ\"מ.",
+      "חתכו לצורות הרצויות בעזרת חותכני עוגיות.",
+      "הניחו את העוגיות על תבניות האפייה המרופדות.",
+      "אפו למשך 12-15 דקות או עד שהשוליים מזהיבים קלות."
+    ]
+  },
+  "tips": {
+    "en": "Keep the thickness consistent for even baking. For softer cookies, remove from the oven when they're just starting to turn golden at the edges. For crispier cookies, let them bake until light golden all over.",
+    "he": "שמרו על עובי אחיד לאפייה שווה. לעוגיות רכות יותר, הוציאו מהתנור כשהן מתחילות להזהיב בשוליים. לעוגיות פריכות יותר, הניחו להן להיאפות עד שהן מזהיבות קלות בכל השטח."
+  }
+}

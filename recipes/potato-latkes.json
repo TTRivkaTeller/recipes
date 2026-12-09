@@ -1,0 +1,82 @@
+{
+  "id": "potato-latkes",
+  "category": "sides",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Classic Potato Latkes",
+    "he": "לביבות תפוחי אדמה קלאסיות"
+  },
+  "description": {
+    "en": "Crispy, golden potato pancakes - perfect as a side dish!",
+    "he": "לביבות תפוחי אדמה פריכות וזהובות - מושלמות כתוספת!"
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 4-6",
+    "he": "4-6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "4 large potatoes (about 1½ lb/675g)",
+          "½ medium onion, peeled and cut in 1-inch chunks",
+          "2 eggs",
+          "1 level teaspoon salt",
+          "1 pinch white pepper",
+          "4 level tablespoons plain flour",
+          "1 pinch baking powder",
+          "Flavorless oil for frying"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "4 תפוחי אדמה גדולים (משקל בערך 675 גרם)",
+          "חצי בצל בינוני, קלוף וחתוך לקוביות של 2.5 ס\"מ",
+          "2 ביצים",
+          "1 כפית מלח",
+          "קורט פלפל לבן",
+          "4 כפות קמח",
+          "קמצוץ אבקת אפייה",
+          "שמן צמחי לטיגון"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Grate the potatoes until they are almost pulp-like in consistency.",
+      "Place grated potatoes in a sieve and let drain for 10 minutes.",
+      "Transfer to a bowl and add all remaining ingredients.",
+      "Heat oil in a heavy frying pan to a depth of ½ inch.",
+      "When oil is hot, drop tablespoons of the mixture into the pan, flattening each latke with the back of the spoon.",
+      "Cook over moderate heat for 5 minutes on each side, or until brown.",
+      "Drain on kitchen paper before serving."
+    ],
+    "he": [
+      "מגררים את תפוחי האדמה לגירוד דק מאוד, כמעט למחית.",
+      "מניחים במסננת למשך 10 דקות לסינון הנוזלים.",
+      "מעבירים לקערה ומוסיפים את שאר המרכיבים.",
+      "מחממים שמן במחבת כבדה לעומק של כ-1 ס\"מ.",
+      "כשהשמן חם, יוצקים כפות מהתערובת, משטחים כל לביבה בגב הכף.",
+      "מטגנים על אש בינונית כ-5 דקות מכל צד (עד להשחמה).",
+      "מסננים על נייר סופג לפני ההגשה."
+    ]
+  },
+  "tips": {
+    "en": "For extra crispy latkes, squeeze out as much liquid as possible from the grated potatoes. Serve hot with applesauce or sour cream. You can keep them warm in a low-temperature oven (200°F/95°C) while making the rest.",
+    "he": "ללביבות פריכות במיוחד, סחטו כמה שיותר נוזלים מתפוחי האדמה המגוררים. הגישו חם עם רסק תפוחי עץ או שמנת חמוצה. אפשר לשמור חם בתנור בחום נמוך (95 מעלות) בזמן הכנת שאר המנות."
+  }
+}

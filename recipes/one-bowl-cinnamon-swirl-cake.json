@@ -1,0 +1,98 @@
+{
+  "id": "one-bowl-cinnamon-swirl-cake",
+  "category": "baking",
+  "dateAdded": "2025-09-19",
+  "title": {
+    "en": "One-Bowl Cinnamon Swirl Cake",
+    "he": "עוגת קינמון בקערה אחת"
+  },
+  "description": {
+    "en": "Simple and delicious cinnamon swirl cake made in one bowl!",
+    "he": "עוגת קינמון פשוטה וטעימה הנעשית בקערה אחת!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 8-12",
+    "he": "8-12 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Cake",
+        "items": [
+          "2 cups 80% spelt flour",
+          "1½ cups granulated sugar",
+          "½ cup vegetable oil",
+          "1 cup water + 1 tablespoon vinegar",
+          "2 large eggs",
+          "2 teaspoons vanilla extract",
+          "1½ teaspoons baking powder",
+          "½ teaspoon salt"
+        ]
+      },
+      {
+        "heading": "For the Cinnamon Swirl",
+        "items": [
+          "⅓ cup granulated sugar",
+          "2 teaspoons ground cinnamon",
+          "2 tablespoons 80% spelt flour"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לעוגה",
+        "items": [
+          "2 כוסות קמח כוסמין 80%",
+          "כוס וחצי סוכר לבן",
+          "חצי כוס שמן צמחי",
+          "כוס מים + כף חומץ",
+          "2 ביצים גדולות",
+          "2 כפיות תמצית וניל",
+          "כפית וחצי אבקת אפייה",
+          "חצי כפית מלח"
+        ]
+      },
+      {
+        "heading": "לתערובת הקינמון",
+        "items": [
+          "שליש כוס סוכר לבן",
+          "2 כפיות קינמון טחון",
+          "2 כפות קמח כוסמין 80%"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 175°C (350°F). Grease a 9x13 inch pan or 9-inch round cake pan.",
+      "In a small bowl, mix together granulated sugar, cinnamon, and 2 tablespoons flour. Set aside.",
+      "In a large bowl, mix together all cake ingredients until just combined and smooth. Don't overmix.",
+      "Pour half the batter into prepared pan. Sprinkle half the cinnamon mixture over the batter. Add remaining batter on top, then sprinkle with remaining cinnamon mixture.",
+      "Use a knife to gently swirl the cinnamon mixture through the batter in a figure-8 or zigzag pattern. Don't overmix.",
+      "Bake for 30-35 minutes for rectangular pan, or 35-40 minutes for round pan, until a toothpick inserted in center comes out with just a few moist crumbs.",
+      "Cool in pan for 10 minutes before serving."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות צלזיוס. שמנו תבנית 23x33 ס\"מ או עגולה 23 ס\"מ.",
+      "בקערה קטנה, ערבבו סוכר לבן, קינמון ו-2 כפות קמח. הניחו בצד.",
+      "בקערה גדולה, ערבבו את כל מרכיבי העוגה עד לקבלת תערובת חלקה. אל תערבבו יתר על המידה.",
+      "צקו חצי מהבצק לתבנית. פזרו חצי מתערובת הקינמון. הוסיפו את יתרת הבצק ופזרו את יתרת הקינמון.",
+      "השתמשו בסכין לערבול עדין של הקינמון בבצק בתנועות 8 או זיגזג. אל תערבבו יתר על המידה.",
+      "אפו במשך 30-35 דקות לתבנית מלבנית או 35-40 דקות לעגולה, עד שקיסם יוצא עם פירורים לחים בלבד.",
+      "צננו בתבנית 10 דקות לפני הגשה."
+    ]
+  },
+  "tips": {
+    "en": "Keep covered.",
+    "he": "שמרו מכוסה."
+  }
+}

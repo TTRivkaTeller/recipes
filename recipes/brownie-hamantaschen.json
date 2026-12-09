@@ -1,0 +1,118 @@
+{
+  "id": "brownie-hamantaschen",
+  "category": "baking",
+  "dateAdded": "2025-03-05",
+  "title": {
+    "en": "Brownie Hamantaschen",
+    "he": "אוזני המן בראוניז"
+  },
+  "description": {
+    "en": "Delicious three-cornered cookies filled with rich brownie mixture and drizzled with chocolate!",
+    "he": "עוגיות משולשות טעימות במילוי בראוניז עשיר ומקושטות בשוקולד!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Makes 24",
+    "he": "24 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Dough",
+        "items": [
+          "1/2 cup oil",
+          "1/2 cup sugar",
+          "2 large eggs",
+          "1/2 teaspoon vanilla extract",
+          "3 cups 80% spelt flour",
+          "1/2 teaspoon baking powder",
+          "1/4 teaspoon salt"
+        ]
+      },
+      {
+        "heading": "For the Brownie Filling",
+        "items": [
+          "1/2 cup sugar",
+          "1/4 cup oil",
+          "1 large egg",
+          "1/2 teaspoon vanilla extract",
+          "1/2 cup 80% spelt flour",
+          "1/4 cup cocoa powder",
+          "1 tablespoon instant coffee",
+          "1/8 teaspoon salt"
+        ]
+      },
+      {
+        "heading": "For the Chocolate Drizzle",
+        "items": [
+          "1 bag chocolate chips"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לבצק",
+        "items": [
+          "1/2 כוס שמן",
+          "1/2 כוס סוכר",
+          "2 ביצים גדולות",
+          "1/2 כפית תמצית וניל",
+          "3 כוסות קמח 80% כוסמין",
+          "1/2 כפית אבקת אפייה",
+          "1/4 כפית מלח"
+        ]
+      },
+      {
+        "heading": "למילוי בראוניז",
+        "items": [
+          "1/2 כוס סוכר",
+          "1/4 כוס שמן",
+          "1 ביצה גדולה",
+          "1/2 כפית תמצית וניל",
+          "1/2 כוס קמח 80% כוסמין",
+          "1/4 כוס אבקת קקאו",
+          "1 כף קפה נמס",
+          "1/8 כפית מלח"
+        ]
+      },
+      {
+        "heading": "לקישוט שוקולד",
+        "items": [
+          "1 חבילת שוקולד צ'יפס"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F) and line baking sheets with parchment paper.",
+      "For the dough: Mix oil, sugar, eggs, and vanilla. Add flour, baking powder, and salt and mix to form a smooth dough. Refrigerate.",
+      "For the filling: Mix sugar, oil, egg, and vanilla. Add flour, cocoa powder, instant coffee, and salt and mix until smooth.",
+      "Roll out dough to 0.5 cm thickness and cut 6 cm circles.",
+      "Place 1 teaspoon of filling in the center of each circle. Fold into triangles and pinch corners.",
+      "Bake for 10-12 minutes until lightly golden on the bottom.",
+      "Melt chocolate chips and drizzle over cooled cookies."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות צלזיוס והכינו תבניות אפייה עם נייר אפייה.",
+      "להכנת הבצק: ערבבו שמן, סוכר, ביצים ווניל. הוסיפו קמח, אבקת אפייה ומלח וערבבו לבצק חלק. שימו במקרר.",
+      "למילוי: ערבבו סוכר, שמן, ביצה ווניל. הוסיפו קמח, קקאו, קפה נמס ומלח וערבבו.",
+      "רדדו את הבצק לעובי 0.5 ס\"מ וחתכו עיגולים בקוטר 6 ס\"מ.",
+      "שימו כפית מילוי במרכז כל עיגול. קפלו לצורת משולש וצבטו את הפינות.",
+      "אפו 10-12 דקות עד שמזהיב קלות בתחתית.",
+      "המיסו שוקולד צ'יפס וטפטפו מעל האוזניים המוכנות."
+    ]
+  },
+  "tips": {
+    "en": "Pinch corners well to prevent opening during baking.",
+    "he": "צבטו היטב את הפינות למניעת פתיחה בזמן האפייה."
+  }
+}

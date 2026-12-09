@@ -1,0 +1,88 @@
+{
+  "id": "homemade-donuts",
+  "category": "baking",
+  "dateAdded": "2024-12-22",
+  "title": {
+    "en": "Homemade Donuts",
+    "he": "סופגניות ביתיות"
+  },
+  "description": {
+    "en": "Fluffy, homemade donuts with a perfect golden crust!",
+    "he": "סופגניות ביתיות אווריריות עם קראסט זהוב מושלם!"
+  },
+  "time": {
+    "en": "2.5 hours",
+    "he": "שעתיים וחצי"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Makes 16 donuts",
+    "he": "16 סופגניות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "16 oz (454g) all-purpose flour",
+          "2 oz (57g) sugar",
+          "1½ tsp (5g) active dry yeast",
+          "1 tsp salt",
+          "6 Tbsp (90ml) lukewarm water",
+          "5 oz (150ml) buttermilk or milk + a drop of vinegar, room temperature",
+          "1 egg, beaten, room temperature",
+          "2 oz (57g) butter, melted",
+          "Oil for frying",
+          "Sugar for coating",
+          "Optional: jam or chocolate spread for filling"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "454 גרם (16 oz) קמח לבן",
+          "57 גרם (2 oz) סוכר",
+          "5 גרם (1½ כפית) שמרים",
+          "1 כפית מלח",
+          "90 מ\"ל (6 כפות) מים פושרים",
+          "150 מ\"ל (5 oz) רוויון - או חלב + טיפה חומץ בטמפרטורת החדר",
+          "1 ביצה טרופה בטמפרטורת החדר",
+          "57 גרם (2 oz) חמאה מומסת",
+          "שמן לטיגון",
+          "סוכר לציפוי",
+          "לא חובה: ריבה או ממרח שוקולד למילוי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix yeast with lukewarm water and a pinch of sugar. Let rest for 5 minutes until foamy.",
+      "In a large bowl, combine flour, sugar, and salt. Make a well in the center.",
+      "Add buttermilk, egg, melted butter, and yeast mixture. Mix until a dough forms. You may need to add more flour - the dough should be a bit sticky. Knead for 10 minutes.",
+      "Cover and let rise for 1-2 hours until doubled in size.",
+      "Roll out dough to ½\" thickness. Cut into 3\" circles with 1\" holes in center.",
+      "Let donuts rise again for 30 minutes. Heat oil to 350°F (180°C).",
+      "Fry donuts until golden brown, about 1-2 minutes per side. Roll in sugar while warm."
+    ],
+    "he": [
+      "ערבבו שמרים עם מים פושרים וקמצוץ סוכר. הניחו 5 דקות עד להופעת קצף.",
+      "בקערה גדולה, ערבבו קמח, סוכר ומלח. צרו גומה במרכז.",
+      "הוסיפו רוויון - או חלב + טיפה חומץ, ביצה, חמאה מומסת ותערובת השמרים. ערבבו עד ליצירת בצק. ייתכן שיהיה צורך להוסיף עוד קמח. הבצק צריך להיות קצת דביק. לושו 10 דקות.",
+      "כסו והניחו לתפיחה שעה-שעתיים עד להכפלת הנפח.",
+      "רדדו את הבצק לעובי ½ ס\"מ. חתכו עיגולים בקוטר 7.5 ס\"מ עם חורים בקוטר 2.5 ס\"מ במרכז.",
+      "הניחו לסופגניות לתפוח שוב 30 דקות. חממו שמן ל-180 מעלות.",
+      "טגנו את הסופגניות עד להזהבה, כדקה-שתיים מכל צד. גלגלו בסוכר בעודן חמות."
+    ]
+  },
+  "tips": {
+    "en": "Make sure all ingredients are at room temperature for best rising. Test oil temperature with a small piece of dough - it should bubble gently and rise to the surface.",
+    "he": "וודאו שכל המצרכים בטמפרטורת החדר לתפיחה מיטבית. בדקו את טמפרטורת השמן עם פיסת בצק קטנה - היא צריכה לבעבע בעדינות ולעלות לפני השטח."
+  }
+}

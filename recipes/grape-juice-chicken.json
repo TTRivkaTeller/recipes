@@ -1,0 +1,92 @@
+{
+  "id": "grape-juice-chicken",
+  "category": "mains",
+  "dateAdded": "2024-12-27",
+  "title": {
+    "en": "Sweet and Tangy Grape Juice Chicken",
+    "he": "עוף במיץ ענבים"
+  },
+  "description": {
+    "en": "An easy one-pan chicken dish with grape juice and vinegar!",
+    "he": "מתכון קל להכנה בתבנית אחת עם מיץ ענבים וחומץ!"
+  },
+  "time": {
+    "en": "80 min",
+    "he": "80 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "8-10 chicken legs",
+          "1 cup grape juice",
+          "2 tablespoons regular vinegar",
+          "2 tablespoons olive oil",
+          "4 cloves garlic, minced",
+          "1 medium onion, chopped",
+          "1 teaspoon sweet paprika",
+          "1 teaspoon dried oregano",
+          "1 teaspoon salt",
+          "1/2 teaspoon black pepper"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "8-10 כרעי עוף",
+          "1 כוס מיץ ענבים / תירוש",
+          "2 כפות חומץ רגיל",
+          "2 כפות שמן זית",
+          "4 שיני שום כתושות",
+          "1 בצל בינוני קצוץ",
+          "1 כפית פפריקה מתוקה",
+          "1 כפית אורגנו יבש",
+          "1 כפית מלח",
+          "1/2 כפית פלפל שחור"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F).",
+      "Mix olive oil with the spices in a small bowl.",
+      "Scatter the chopped onion in a baking dish.",
+      "Arrange the chicken legs over the onions.",
+      "Rub the chicken with the oil and spice mixture.",
+      "Sprinkle minced garlic over the chicken.",
+      "Pour the grape juice and vinegar over everything.",
+      "Cover with aluminum foil and bake for 1 hour.",
+      "Remove the foil and continue baking for 15 more minutes until golden brown.",
+      "Serve hot."
+    ],
+    "he": [
+      "מחממים תנור ל-180 מעלות.",
+      "מערבבים את שמן הזית עם התבלינים בקערה קטנה.",
+      "מפזרים את הבצל הקצוץ בתבנית.",
+      "מסדרים את העוף מעל הבצל.",
+      "מורחים את העוף בתערובת השמן והתבלינים.",
+      "מפזרים את השום.",
+      "יוצקים את מיץ הענבים והחומץ.",
+      "מכסים ברדיד אלומיניום ואופים שעה.",
+      "מסירים את הכיסוי וממשיכים לאפות 15 דקות נוספות להשחמה.",
+      "מגישים חם."
+    ]
+  },
+  "tips": {
+    "en": "You can use either red or white grape juice - both work great! The sauce is perfect for serving over rice. For extra tenderness, you can marinate the chicken in the grape juice and vinegar for a few hours before cooking.",
+    "he": "אפשר להשתמש במיץ ענבים אדום או לבן - שניהם עובדים מצוין! הרוטב מושלם להגשה עם אורז. לעוף רך במיוחד, אפשר להשרות את העוף במיץ ענבים וחומץ לכמה שעות לפני הבישול."
+  }
+}

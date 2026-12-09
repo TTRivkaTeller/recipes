@@ -1,0 +1,106 @@
+{
+  "id": "bbq-chicken-rice",
+  "category": "mains",
+  "dateAdded": "2025-07-04",
+  "title": {
+    "en": "BBQ Chicken and Rice",
+    "he": "עוף בברביקיו עם אורז"
+  },
+  "description": {
+    "en": "One-pan BBQ chicken and rice with homemade sauce - perfect family dinner!",
+    "he": "עוף בברביקיו עם אורז בתבנית אחת עם רוטב ביתי - ארוחת משפחה מושלמת!"
+  },
+  "time": {
+    "en": "70 min",
+    "he": "70 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Rice Base",
+        "items": [
+          "2 cups basmati rice",
+          "3 cups water",
+          "14 chicken pieces"
+        ]
+      },
+      {
+        "heading": "For the BBQ Sauce",
+        "items": [
+          "1/2 cup tomato puree",
+          "1/4 cup apple cider vinegar",
+          "1/4 cup brown sugar (packed)",
+          "1/2 tbsp soy sauce",
+          "1/2 tbsp lemon juice",
+          "1 tbsp silan (date syrup)",
+          "1/2 tbsp Dijon mustard",
+          "1 clove garlic, minced",
+          "1/2 tsp smoked paprika",
+          "1/2 tsp onion powder",
+          "1/4 tsp chipotle powder",
+          "1/4 tsp salt",
+          "Pinch of black pepper"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לבסיס האורז",
+        "items": [
+          "2 כוסות אורז בסמטי",
+          "3 כוסות מים",
+          "14 חתיכות עוף"
+        ]
+      },
+      {
+        "heading": "לרוטב הברביקיו",
+        "items": [
+          "1/2 כוס רסק עגבניות",
+          "1/4 כוס חומץ תפוחים",
+          "1/4 כוס סוכר חום דחוס",
+          "1/2 כף רוטב סויה",
+          "1/2 כף מיץ לימון",
+          "1 כף סילאן",
+          "1/2 כף חרדל דיז׳ון",
+          "1 שן שום כתושה",
+          "1/2 כפית פפריקה מעושנת",
+          "1/2 כפית אבקת בצל",
+          "1/4 כפית אבקת צ׳יפוטלה",
+          "1/4 כפית מלח",
+          "קמצוץ פלפל שחור"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 220°C (425°F).",
+      "Spread basmati rice evenly in a 9x13 inch baking dish. Pour water over rice and give it a gentle stir.",
+      "In a bowl, whisk together all BBQ sauce ingredients until well combined.",
+      "Arrange chicken pieces on top of the rice, distributing evenly. Pour the BBQ sauce over the chicken and rice.",
+      "Cover tightly with foil and bake for 45 minutes.",
+      "Remove foil and bake another 15-20 minutes until chicken is golden and crispy, and rice has absorbed most of the liquid."
+    ],
+    "he": [
+      "חממו תנור ל-220 מעלות צלזיוס.",
+      "פרסו אורז בסמטי באופן אחיד בתבנית 23x33 ס״מ. יצקו מים על האורז וערבבו בעדינות.",
+      "בקערה, ערבבו היטב את כל מרכיבי רוטב הברביקיו עד לקבלת תערובת אחידה.",
+      "סדרו חתיכות עוף על האורז באופן אחיד. יצקו את רוטב הברביקיו על העוף והאורז.",
+      "כסו בחוזקה בנייר כסף ואפו במשך 45 דקות.",
+      "הסירו את נייר הכסף ואפו עוד 15-20 דקות עד שהעוף זהוב וקריספי והאורז ספג את רוב הנוזלים."
+    ]
+  },
+  "tips": {
+    "en": "Make sure to use a large enough baking dish so the rice cooks evenly. You can add vegetables like bell peppers or onions for extra flavor. This one-pan meal is perfect for busy weeknights!",
+    "he": "וודאו שאתם משתמשים בתבנית גדולה מספיק כדי שהאורז יתבשל באופן אחיד. ניתן להוסיף ירקות כמו פלפלים או בצל לטעם נוסף. הארוחה הזאת בתבנית אחת מושלמת לערבי חול עמוסים!"
+  }
+}

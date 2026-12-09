@@ -1,0 +1,86 @@
+{
+  "id": "gingersnap-cookies",
+  "category": "baking",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Gingersnap Cookies",
+    "he": "עוגיות ג'ינג'ר פריכות"
+  },
+  "description": {
+    "en": "Crispy, spicy cookies with the perfect blend of ginger and cinnamon!",
+    "he": "עוגיות פריכות עם שילוב מושלם של ג'ינג'ר וקינמון!"
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 24 cookies",
+    "he": "24 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 cups sifted all-purpose flour",
+          "1 tablespoon ground ginger",
+          "2 teaspoons baking soda",
+          "1 teaspoon ground cinnamon",
+          "1/2 teaspoon salt",
+          "3/4 cup oil",
+          "1 cup white sugar",
+          "1 egg",
+          "1/4 cup silan (date syrup)",
+          "1/3 cup cinnamon sugar for coating"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כוסות קמח לבן מנופה",
+          "1 כף ג'ינג'ר טחון",
+          "2 כפיות סודה לשתייה",
+          "1 כפית קינמון טחון",
+          "1/2 כפית מלח",
+          "3/4 כוס שמן",
+          "1 כוס סוכר לבן",
+          "1 ביצה",
+          "1/4 כוס סילאן",
+          "1/3 כוס סוכר-קינמון לציפוי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 350°F (175°C).",
+      "Mix flour, ginger, baking soda, cinnamon, and salt in a bowl.",
+      "In a separate bowl, mix oil and sugar. Add egg and silan.",
+      "Gradually add the flour mixture to the oil mixture until a soft dough forms.",
+      "Form small balls from the dough and roll in cinnamon sugar.",
+      "Place on baking sheet 2 inches apart.",
+      "Bake for 10 minutes until tops are rounded and slightly cracked."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות.",
+      "בקערה ערבבו קמח, ג'ינג'ר, סודה לשתייה, קינמון ומלח.",
+      "בקערה נפרדת ערבבו שמן וסוכר. הוסיפו ביצה וסילאן.",
+      "הוסיפו בהדרגה את תערובת הקמח לתערובת השמן עד לקבלת בצק רך.",
+      "צרו כדורים קטנים מהבצק, גלגלו בסוכר-קינמון.",
+      "סדרו על תבנית אפייה במרווחים של 5 ס\"מ.",
+      "אפו כ-10 דקות עד שהעוגיות מתרוממות מעט ונסדקות בעדינות."
+    ]
+  },
+  "tips": {
+    "en": "Store in an airtight container to maintain crispiness. The cookies will become crispier as they cool. For softer cookies, reduce baking time by 1-2 minutes.",
+    "he": "שמרו בכלי אטום כדי לשמור על הפריכות. העוגיות יהפכו לפריכות יותר במהלך הצינון. לעוגיות רכות יותר, הפחיתו את זמן האפייה ב-1-2 דקות."
+  }
+}

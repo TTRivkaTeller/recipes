@@ -1,0 +1,98 @@
+{
+  "id": "apple-crumb-pie",
+  "category": "baking",
+  "dateAdded": "2025-09-18",
+  "title": {
+    "en": "Apple Crumb Pie",
+    "he": "פאי תפוחים עם פירורים"
+  },
+  "description": {
+    "en": "Delicious dairy-free apple pie with a perfect crumbly topping - no butter or margarine needed!",
+    "he": "פאי תפוחים טעים פרווה עם ציפוי פירורים מושלם - ללא חמאה או מרגרינה!"
+  },
+  "time": {
+    "en": "72 min",
+    "he": "72 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 8-10",
+    "he": "8-10 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Apple Filling",
+        "items": [
+          "5 apples, peeled and diced small",
+          "2 tablespoons lemon juice",
+          "1 packet (10g) vanilla sugar",
+          "2 tablespoons sugar",
+          "2 tablespoons honey"
+        ]
+      },
+      {
+        "heading": "For the Dough",
+        "items": [
+          "3 cups (420g) 80% spelt flour",
+          "2 tablespoons sugar",
+          "1 packet (10g) vanilla sugar",
+          "1 large egg",
+          "1 cup (240ml) vegetable oil",
+          "1-3 tablespoons water as needed"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "למלית התפוחים",
+        "items": [
+          "5 תפוחים קלופים וחתוכים לקוביות קטנות",
+          "2 כפות מיץ לימון",
+          "שקית (10 גרם) סוכר וניל",
+          "2 כפות סוכר",
+          "2 כפות דבש"
+        ]
+      },
+      {
+        "heading": "לבצק",
+        "items": [
+          "3 כוסות (420 גרם) קמח כוסמין 80%",
+          "2 כפות סוכר",
+          "שקית (10 גרם) סוכר וניל",
+          "ביצה גדולה",
+          "כוס (240 מ\"ל) שמן צמחי",
+          "1-3 כפות מים לפי הצורך"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat a large pan over high heat. Add diced apples, lemon juice, vanilla sugar, regular sugar, and honey. Mix and cook covered for 8 minutes, then uncovered for 7 more minutes until apples soften and liquid evaporates. Remove from heat and let cool.",
+      "Mix all dough ingredients in a bowl: flour, sugar, vanilla sugar, egg, and oil. Add water gradually as needed to form a smooth dough. Reserve half the dough in the freezer.",
+      "Preheat oven to 180°C (350°F). Grease a 24cm round pan.",
+      "Press half the dough into the bottom and sides of the pan (about 1cm up the sides). Poke holes with a toothpick and bake for 12 minutes.",
+      "Spread the cooled apple mixture evenly over the pre-baked crust.",
+      "Remove reserved dough from freezer and crumble evenly over the apples.",
+      "Return to oven and bake for 35 minutes until golden brown. Cool completely before cutting."
+    ],
+    "he": [
+      "חממו מחבט רחבה על אש גבוהה. הוסיפו קוביות תפוחים, מיץ לימון, סוכר וניל, סוכר רגיל ודבש. ערבבו ובשלו עם מכסה 8 דקות, אח\"כ בלי מכסה עוד 7 דקות עד שהתפוחים מתרככים והנוזלים מתאדים. הורידו מהאש והניחו להתקרר.",
+      "ערבבו בקערה את כל חומרי הבצק: קמח, סוכר, סוכר וניל, ביצה ושמן. הוסיפו מים בהדרגה לפי הצורך עד לקבלת בצק אחיד. שמרו חצי מהבצק במקפיא.",
+      "חממו תנור ל-180 מעלות צלזיוס. משחו תבנית עגולה בקוטר 24 ס\"מ.",
+      "דחסו חצי מהבצק בתחתית התבנית ובדפנות עד גובה 1 ס\"מ. חוררו בקיסם במספר מקומות ואפו 12 דקות.",
+      "פזרו את תערובת התפוחים המוכנה באופן אחיד על הבסיס האפוי.",
+      "הוציאו את הבצק השמור מהמקפיא ופררו אותו באופן אחיד מעל התפוחים.",
+      "החזירו לתנור ואפו 35 דקות עד הזהבה יפה. הניחו להתקרר לגמרי לפני חיתוך."
+    ]
+  },
+  "tips": {
+    "en": "This pie is parve (dairy-free) and perfect for holidays! Make sure to let it cool completely before cutting to prevent the filling from being too runny. The freezer trick with half the dough creates a perfect crumbly topping.",
+    "he": "הפאי הזה פרווה ומושלם לחגים! וודאו שהוא מתקרר לגמרי לפני החיתוך כדי למנוע מהמלית להיות נוזלית מדי. הטריק עם הבצק במקפיא יוצר ציפוי פירורי מושלם."
+  }
+}

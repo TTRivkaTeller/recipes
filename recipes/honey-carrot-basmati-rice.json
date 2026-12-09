@@ -1,0 +1,102 @@
+{
+  "id": "honey-carrot-basmati-rice",
+  "category": "sides",
+  "dateAdded": "2025-09-16",
+  "title": {
+    "en": "Honey Carrot Basmati Rice Pilaf",
+    "he": "פילאף אורז בסמטי עם גזר ודבש"
+  },
+  "description": {
+    "en": "Fragrant basmati rice pilaf with sweet shredded carrots, honey, and optional raisins - a perfect side dish!",
+    "he": "פילאף אורז בסמטי ארומטי עם גזר מגורד מתוק, דבש וצימוקים לא חובה - תוספת מושלמת!"
+  },
+  "time": {
+    "en": "40 min",
+    "he": "40 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6",
+    "he": "6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 cups basmati rice",
+          "3 cups water",
+          "2 large carrots, shredded",
+          "3 tablespoons honey",
+          "3 tablespoons olive oil",
+          "1 medium onion, finely chopped",
+          "2 garlic cloves, minced",
+          "1/2 cup raisins (optional)",
+          "1 teaspoon cumin",
+          "1/2 teaspoon cinnamon",
+          "1/2 teaspoon baharat spice blend",
+          "Salt and black pepper to taste",
+          "1/4 cup toasted sliced almonds"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כוסות אורז בסמטי",
+          "3 כוסות מים",
+          "2 גזרים גדולים מגוררים",
+          "3 כפות דבש",
+          "3 כפות שמן זית",
+          "1 בצל בינוני קצוץ דק",
+          "2 שיני שום כתושות",
+          "1/2 כוס צימוקים (לא חובה)",
+          "1 כפית כמון",
+          "1/2 כפית קינמון",
+          "1/2 כפית בהרת",
+          "מלח ופלפל שחור לפי הטעם",
+          "1/4 כוס שקדים קלויים פרוסים"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Rinse the basmati rice in cold water until the water runs clear.",
+      "Heat olive oil in a heavy-bottomed large pan over medium heat.",
+      "Sauté the onion until golden brown, about 5 minutes.",
+      "Add garlic and shredded carrots, cook for 3 more minutes until softened.",
+      "Add cumin, cinnamon, and baharat. Stir for 1 minute until fragrant.",
+      "Add the rinsed rice and stir for 3 minutes to lightly toast the grains.",
+      "If using raisins, add them now and stir briefly.",
+      "Pour in hot water, add honey, salt, and pepper. Stir once gently.",
+      "Bring to a boil, then reduce heat to low and cover tightly.",
+      "Cook for 18 minutes on low heat without lifting the lid.",
+      "Remove from heat and let rest covered for 10 minutes.",
+      "Fluff with a fork, sprinkle with toasted almonds, and serve."
+    ],
+    "he": [
+      "שטפו את האורז הבסמטי במים קרים עד שהמים צלולים.",
+      "חממו שמן זית במחבת גדולה עם תחתית עבה על אש בינונית.",
+      "טגנו את הבצל עד הזהבה, כ-5 דקות.",
+      "הוסיפו שום וגזר מגורד, בשלו 3 דקות נוספות עד שמתרככים.",
+      "הוסיפו כמון, קינמון ובהרת. ערבבו דקה אחת עד שמריח.",
+      "הוסיפו את האורז השטוף וערבבו 3 דקות לקלייה קלה של הגרגירים.",
+      "אם משתמשים בצימוקים, הוסיפו אותם עכשיו וערבבו קצת.",
+      "צקו מים חמים, הוסיפו דבש, מלח ופלפל. ערבבו פעם אחת בעדינות.",
+      "הביאו לרתיחה, הנמיכו אש לנמוכה וכסו היטב.",
+      "בשלו 18 דקות על אש נמוכה מבלי להרים את המכסה.",
+      "הסירו מהאש והניחו לנוח מכוסה 10 דקות.",
+      "פוררו עם מזלג, פזרו שקדים קלויים והגישו."
+    ]
+  },
+  "tips": {
+    "en": "Toasting the rice grains before adding liquid creates the authentic pilaf texture. The baharat spice blend adds warm, complex flavors that complement the honey and carrots perfectly. The raisins add natural sweetness and chewy texture. This pilaf pairs beautifully with roasted meats or can be served as a vegetarian main dish.",
+    "he": "קלייה של גרגירי האורז לפני הוספת הנוזל יוצרת את המרקם האותנטי של הפילאף. תערובת הבהרת מוסיפה טעמים חמים ומורכבים שמשלימים מושלם את הדבש והגזר. הצימוקים מוסיפים מתיקות טבעית ומרקם לעיס. הפילאף הזה מתאים מעולה עם בשרים צלויים או כמנה עיקרית צמחונית."
+  }
+}

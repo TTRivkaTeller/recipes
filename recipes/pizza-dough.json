@@ -1,0 +1,82 @@
+{
+  "id": "pizza-dough",
+  "category": "mains",
+  "dateAdded": "2025-07-28",
+  "title": {
+    "en": "Pizza Dough",
+    "he": "בצק לפיצה"
+  },
+  "description": {
+    "en": "Perfect homemade pizza dough recipe for individual pizzas - makes 10-12 personal pies!",
+    "he": "מתכון מושלם לבצק פיצה ביתי לפיצות אישיות - מספיק ל-10-12 פיצות!"
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 10-12 pizzas",
+    "he": "10-12 פיצות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1kg 80% spelt flour",
+          "4 cups (1 liter) warm water (105°F/40°C)",
+          "4 tablespoons granulated sugar",
+          "4 tablespoons active dry yeast",
+          "4 tablespoons olive oil",
+          "4 teaspoons fine sea salt"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1 ק\"ג קמח כוסמין 80%",
+          "4 כוסות (1 ליטר) מים חמים (40 מעלות)",
+          "4 כפות סוכר לבן",
+          "4 כפות שמרים יבשים",
+          "4 כפות שמן זית",
+          "4 כפיות מלח ים דק"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix yeast with warm water and sugar. Let stand for 5 minutes until foamy.",
+      "In a large bowl, combine flour and salt.",
+      "Add the yeast mixture and olive oil to the flour. Mix until a dough forms.",
+      "Knead for 8-10 minutes until smooth and elastic.",
+      "Place in an oiled bowl and cover.",
+      "Divide into 10-12 equal portions and shape into balls.",
+      "Roll each ball into a 8-inch circle for pizzas.",
+      "Add tomato sauce, cheese, and toppings of your choice.",
+      "Bake at 425°F (220°C) for 12-15 minutes until crust is golden."
+    ],
+    "he": [
+      "ערבבו את השמרים עם המים החמים והסוכר. הניחו 5 דקות עד לקצף.",
+      "בקערה גדולה, ערבבו את הקמח והמלח.",
+      "הוסיפו את תערובת השמרים ושמן הזית לקמח. ערבבו עד ליצירת בצק.",
+      "לושו 8-10 דקות עד לקבלת בצק חלק ואלסטי.",
+      "הניחו בקערה משומנת וכסו.",
+      "חלקו ל-10-12 חלקים שווים וצרו כדורים.",
+      "רדדו כל כדור לעיגול באורך 20 ס\"מ לפיצות.",
+      "הוסיפו רוטב עגבניות, גבינה ותוספות לפי הטעם.",
+      "אפו ב-220 מעלות 12-15 דקות עד שהקראסט מזהיב."
+    ]
+  },
+  "tips": {
+    "en": "The dough can be made ahead and stored in the refrigerator for up to 3 days, or frozen for up to 3 months. Let it come to room temperature before rolling. For crispier crust, pre-bake the dough for 5 minutes before adding toppings.",
+    "he": "ניתן להכין את הבצק מראש ולשמור במקרר עד 3 ימים, או להקפיא עד 3 חודשים. הוציאו לטמפרטורת החדר לפני הרדוד. לקראסט פריך יותר, אפו את הבצק 5 דקות לפני הוספת התוספות."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "hershey-chocolate-cake",
+  "category": "baking",
+  "dateAdded": "2025-08-15",
+  "title": {
+    "en": "Hershey's Perfect Chocolate Cake",
+    "he": "עוגת שוקולד מושלמת של הרשי"
+  },
+  "description": {
+    "en": "Rich, moist chocolate cake that's perfect for any celebration!",
+    "he": "עוגת שוקולד עשירה ולחה שמושלמת לכל חגיגה!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 12",
+    "he": "12 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 cups sugar",
+          "1¾ cups flour",
+          "¾ cup cocoa powder",
+          "1½ teaspoons baking powder",
+          "1½ teaspoons baking soda",
+          "1 teaspoon salt",
+          "2 eggs",
+          "1 cup milk or soy milk",
+          "½ cup vegetable oil",
+          "2 teaspoons vanilla extract",
+          "1 cup hot water"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כוסות סוכר",
+          "1¾ כוסות קמח כוסמין 80%",
+          "¾ כוס אבקת קקאו",
+          "1½ כפיות אבקת אפייה",
+          "1½ כפיות סודה לשתייה",
+          "1 כפית מלח",
+          "2 ביצים",
+          "1 כוס חלב",
+          "½ כוס שמן צמחי",
+          "2 כפיות תמצית וניל",
+          "1 כוס מים רותחים"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat oven to 175°C (350°F). Grease and flour two round baking pans.",
+      "In a large bowl, mix sugar, flour, cocoa, baking powder, baking soda and salt.",
+      "Add eggs, milk, oil and vanilla. Stir everything together well with a wooden spoon until smooth.",
+      "Stir in hot water (batter will be thin). Pour batter into prepared pans.",
+      "Bake 30-35 minutes or until a toothpick inserted in center comes out clean.",
+      "Cool 10 minutes, then remove from pans to wire racks. Cool completely before frosting."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות צלזיוס. משחו ואבקו שתי תבניות עגולות.",
+      "בקערה גדולה, ערבבו סוכר, קמח, קקאו, אבקת אפייה, סודה לשתייה ומלח.",
+      "הוסיפו ביצים, חלב, שמן ווניל. ערבבו הכל יחד היטב בעזרת כף עץ עד לקבלת תערובת חלקה.",
+      "הוסיפו מים חמים (הבצק יהיה נוזלי). חלקו את הבצק לתבניות המוכנות.",
+      "אפו 30-35 דקות או עד שקיסם שתוקעים במרכז יוצא נקי.",
+      "צננו 10 דקות, הוציאו מהתבניות והניחו על רשת קירור. צננו לחלוטין לפני ציפוי."
+    ]
+  },
+  "tips": {
+    "en": "Make sure all ingredients are at room temperature for best mixing. The batter will be very thin - this is normal and creates a moist cake. For extra richness, you can add chocolate chips to the batter before baking.",
+    "he": "וודאו שכל המצרכים בטמפרטורת החדר לערבוב מיטבי. הבצק יהיה נוזלי מאוד - זה נורמלי ויוצר עוגה לחה. לעושר נוסף, אפשר להוסיף שבבי שוקולד לבצק לפני האפייה."
+  }
+}

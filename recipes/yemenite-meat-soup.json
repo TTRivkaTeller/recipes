@@ -1,0 +1,78 @@
+{
+  "id": "yemenite-meat-soup",
+  "category": "mains",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Yemenite Meat Soup",
+    "he": "מרק בשר תימני"
+  },
+  "description": {
+    "en": "Traditional Yemenite soup with beef, vegetables and aromatic hawaij spices",
+    "he": "מרק תימני מסורתי עם בשר בקר, ירקות ותבלין חוויאג' ארומטי"
+  },
+  "time": {
+    "en": "2.5 hours",
+    "he": "שעתיים וחצי"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3 Tablespoons oil",
+          "Beef stew cubes",
+          "1 onion, peeled and diced",
+          "6 cloves garlic, peeled and sliced",
+          "2 teaspoons hawaij spice mixture",
+          "1/4 cup tomato paste",
+          "3 carrots, peeled and cut in rounds",
+          "6 cups water",
+          "2-3 potatoes, peeled and cut into large chunks"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3 כפות שמן",
+          "קוביות בשר בקר לבישול",
+          "1 בצל, קלוף וקצוץ",
+          "6 שיני שום, קלופות ופרוסות דק",
+          "2 כפיות תערובת תבלין חוויאג'",
+          "1/4 כוס רסק עגבניות",
+          "3 גזרים, קלופים וחתוכים לעיגולים",
+          "6 כוסות מים",
+          "2-3 תפוחי אדמה , קלופים וחתוכים לקוביות גדולות"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "In a large soup pot, sauté the beef cubes in the oil, cover and cook for about 10 minutes, until the meat is browned.",
+      "Add the diced onions, garlic, hawaij and tomato paste. Stir and cook uncovered for about 5 minutes.",
+      "Add the carrots and water. Cover and simmer on a low flame for one hour.",
+      "Add the potatoes, cover and cook for another hour."
+    ],
+    "he": [
+      "מחממים את השמן בסיר מרק גדול על אש בינונית. מוסיפים את קוביות הבשר, מערבבים, מכסים ומבשלים כ-10 דקות, עד שהבשר והעצמות משחימים מעט.",
+      "מגלים את הסיר ומוסיפים את הבצל הקצוץ, השום, החוויאג' ורסק העגבניות. מערבבים לפיזור אחיד ומבשלים כ-5 דקות.",
+      "מוסיפים את הגזר והציר. מכסים את הסיר ומבשלים על אש נמוכה במשך שעה.",
+      "מוסיפים את תפוחי האדמה, מכסים את המרק שוב ומבשלים שעה נוספת."
+    ]
+  },
+  "tips": {
+    "en": "Hawaij is a Yemenite spice blend that gives this soup its distinctive flavor. For best results, use fresh hawaij from a Middle Eastern market or spice shop. The soup can be made a day ahead and reheated - the flavors will actually improve!",
+    "he": "חוויאג' היא תערובת תבלינים תימנית שנותנת למרק את הטעם הייחודי שלו. לתוצאות הטובות ביותר, השתמשו בחוויאג' טרי מהשוק או מחנות תבלינים. אפשר להכין את המרק יום מראש ולחמם - הטעמים אפילו ישתבחו!"
+  }
+}

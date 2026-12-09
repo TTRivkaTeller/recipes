@@ -1,0 +1,92 @@
+{
+  "id": "unstuffed-cabbage",
+  "category": "mains",
+  "dateAdded": "2025-10-06",
+  "title": {
+    "en": "Unstuffed Cabbage",
+    "he": "כרוב ממולא לא ממולא"
+  },
+  "description": {
+    "en": "All the flavors of stuffed cabbage without the work!",
+    "he": "כל הטעמים של כרוב ממולא בלי העבודה!"
+  },
+  "time": {
+    "en": "60 min",
+    "he": "60 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 4-6",
+    "he": "4-6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "500g ground beef",
+          "1 large egg, lightly beaten",
+          "1/4 cup uncooked long grain rice",
+          "1/2 cup water",
+          "1/2 finely-chopped onion",
+          "2 diced garlic cloves",
+          "Salt",
+          "Black pepper",
+          "Vegetable oil",
+          "1/2 head green cabbage",
+          "3/4 tablespoon kosher salt",
+          "24 ounces tomato sauce",
+          "1/4 cup brown sugar",
+          "3/4 cup sugar",
+          "1/4 cup lemon juice"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "500 גרם בשר טחון",
+          "1 ביצה גדולה, מוקצפת קלות",
+          "רבע כוס אורז ארוך לא מבושל",
+          "חצי כוס מים",
+          "חצי בצל קצוץ דק",
+          "2 שיני שום קצוצות",
+          "מלח",
+          "פלפל שחור",
+          "שמן צמחי",
+          "חצי כרוב ירוק",
+          "שלושת רבעי כפית מלח כשר",
+          "680 גרם רוטב עגבניות",
+          "רבע כוס סוכר חום",
+          "שלושת רבעי כוס סוכר לבן",
+          "רבע כוס מיץ לימון"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Gently mix the meat, egg, water, rice, onion, garlic, salt and pepper in a bowl. Set aside.",
+      "Heat the oil in a large pot over medium heat. Add the cabbage and simmer for 10 minutes.",
+      "Add the tomato sauce, sugars and lemon juice.",
+      "Form meatballs out of the meat mixture (don't mix too much, you don't want it to get tough) and add to the pot. Bring to a boil.",
+      "Lower the heat to medium-low and simmer until the meat is cooked and rice is tender."
+    ],
+    "he": [
+      "ערבבו בעדינות את הבשר, הביצה, המים, האורז, הבצל, השום, המלח והפלפל בקערה. הניחו בצד.",
+      "חממו שמן בסיר גדול על אש בינונית. הוסיפו את הכרוב ובשלו 10 דקות.",
+      "הוסיפו רוטב עגבניות, סוכרים ומיץ לימון.",
+      "עצבו כדורי בשר מתערובת הבשר (אל תערבבו יותר מדי כדי שהבשר לא יתקשה) והוסיפו לסיר. הרתיחו.",
+      "הנמיכו חום לבינוני-נמוך ובשלו עד שהבשר מוכן והאורז רך."
+    ]
+  },
+  "tips": {
+    "en": "",
+    "he": ""
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "quick-focaccia",
+  "category": "baking",
+  "dateAdded": "2025-06-03",
+  "title": {
+    "en": "Quick Focaccia",
+    "he": "פוקצ'ה מהירה"
+  },
+  "description": {
+    "en": "Delicious homemade focaccia ready in just 90 minutes!",
+    "he": "פוקצ'ה ביתית טעימה מוכנה תוך 90 דקות בלבד!"
+  },
+  "time": {
+    "en": "90 min",
+    "he": "90 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 8",
+    "he": "8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3 cups 80% spelt flour",
+          "1 packet (2¼ tsp) instant dry yeast",
+          "1 tsp salt",
+          "1 tbsp sugar",
+          "1¼ cups warm water (110°F/43°C)",
+          "4 tbsp olive oil (divided)",
+          "Grated mozzarella cheese",
+          "Fresh rosemary",
+          "Coarse salt for topping"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3 כוסות קמח כוסמין 80%",
+          "1 שקית (2¼ כפיות) שמרים יבשים מיידיים",
+          "1 כפית מלח",
+          "1 כף סוכר",
+          "1¼ כוס מים חמים (43 מעלות)",
+          "4 כפות שמן זית (מחולק)",
+          "מוצרלה מגוררת",
+          "רוזמרין טרי",
+          "מלח גס לפיזור"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix flour, yeast, salt, and sugar in a large bowl.",
+      "Add warm water and 2 tablespoons olive oil. Stir into a rough dough.",
+      "Cover and let rise in a warm spot for 45-60 minutes until roughly doubled in size.",
+      "Oil your 9x13 pan with remaining olive oil.",
+      "Transfer dough to pan, stretch gently to fit, and let rest for 15 minutes.",
+      "Make dimples with your fingers across the surface. Top with mozzarella, rosemary, and coarse salt.",
+      "Bake at 450°F (230°C) for 20-25 minutes until golden brown."
+    ],
+    "he": [
+      "ערבבו קמח, שמרים, מלח וסוכר בקערה גדולה.",
+      "הוסיפו מים חמים ו-2 כפות שמן זית. ערבבו לבצק גס.",
+      "כסו והניחו לתפיחה במקום חם למשך 45-60 דקות עד להכפלת הנפח בערך.",
+      "משמנו את התבנית 9x13 עם שאר השמן.",
+      "העבירו את הבצק לתבנית, משכו בעדינות להתאמה והניחו לנוח 15 דקות.",
+      "עשו גומות עם האצבעות על פני השטח. פזרו מוצרלה, רוזמרין ומלח גס.",
+      "אפו ב-230 מעלות למשך 20-25 דקות עד להזהבה."
+    ]
+  },
+  "tips": {
+    "en": "For faster rising, place the bowl on top of your warm oven or near a heater.",
+    "he": "להתפחה מהירה יותר, הניחו את הקערה על התנור החם או ליד רדיאטור."
+  }
+}

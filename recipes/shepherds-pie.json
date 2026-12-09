@@ -1,0 +1,102 @@
+{
+  "id": "shepherds-pie",
+  "category": "mains",
+  "dateAdded": "2025-06-25",
+  "title": {
+    "en": "Shepherd's Pie",
+    "he": "פאי רועים"
+  },
+  "description": {
+    "en": "Classic comfort food with seasoned ground beef and creamy mashed potatoes!",
+    "he": "אוכל נוחות קלאסי עם בשר טחון מתובל ופירה קרמית!"
+  },
+  "time": {
+    "en": "60 min",
+    "he": "60 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1 onion, diced",
+          "2 celery stalks, diced",
+          "200g mushrooms, diced",
+          "2 carrots, diced",
+          "4 garlic cloves, minced",
+          "2 tablespoons olive oil",
+          "500g ground beef",
+          "1 cup tomato puree",
+          "1 cup water",
+          "1 teaspoon dried thyme",
+          "1 teaspoon dried parsley",
+          "Salt and pepper to taste",
+          "1/4 cup soy sauce",
+          "8 potatoes (can add a few sweet potatoes)",
+          "3 tablespoons vegetable oil"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1 בצל קצוץ",
+          "2 גבעולי סלרי קצוצים",
+          "200 גרם פטריות קצוצות",
+          "2 גזרים קצוצים",
+          "4 שיני שום כתושות",
+          "2 כפות שמן זית",
+          "500 גרם בשר טחון",
+          "1 כוס רסק עגבניות",
+          "1 כוס מים",
+          "1 כפית תימין יבש",
+          "1 כפית פטרוזיליה יבשה",
+          "מלח ופלפל לפי הטעם",
+          "1/4 כוס רוטב סויה",
+          "8 תפוחי אדמה (אפשר להוסיף כמה בטטות)",
+          "3 כפות שמן צמחי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat olive oil in a large pan. Fry the diced onion, celery, mushrooms, carrot and garlic until soft.",
+      "Add ground beef and brown it well.",
+      "Mix everything together, then add tomato puree and water.",
+      "Add thyme, parsley, salt, pepper and soy sauce.",
+      "Cook until everything is soft and dark in color.",
+      "Meanwhile, boil potatoes (and sweet potatoes if using) in salted water until tender.",
+      "Mash the potatoes with vegetable oil, salt and pepper.",
+      "Place meat mixture in bottom of a 9x13 inch foil dish.",
+      "Cover with mashed potatoes, use a fork to make lines on top, and spray or brush with vegetable oil.",
+      "Bake at 200°C (400°F) until golden brown on top."
+    ],
+    "he": [
+      "חממו שמן זית במחבת גדולה. טגנו את הבצל, הסלרי, הפטריות, הגזר והשום הקצוצים עד שהם רכים.",
+      "הוסיפו את הבשר הטחון והזהיבו היטב.",
+      "ערבבו הכל יחד, ואז הוסיפו רסק עגבניות ומים.",
+      "הוסיפו תימין, פטרוזיליה, מלח, פלפל ורוטב סויה.",
+      "בשלו עד שהכל רך וכהה בצבע.",
+      "בינתיים, בשלו את תפוחי האדמה (והבטטות אם משתמשים) במים מלוחים עד שהם רכים.",
+      "רסקו את תפוחי האדמה עם שמן צמחי, מלח ופלפל.",
+      "הניחו את תערובת הבשר בתחתית תבנית אלומיניום 23×33 ס\"מ.",
+      "כסו עם הפירה, השתמשו במזלג ליצירת קווים על הפירה, ורססו או מרחו בשמן צמחי.",
+      "אפו ב-200 מעלות צלזיוס עד להזהבה מלמעלה."
+    ]
+  },
+  "tips": {
+    "en": "Make sure the meat is well-cooked and dark before adding the mashed potatoes on top.",
+    "he": "וודאו שהבשר מבושל היטב וכהה לפני הוספת הפירה מלמעלה."
+  }
+}

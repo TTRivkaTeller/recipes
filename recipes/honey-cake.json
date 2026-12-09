@@ -1,0 +1,96 @@
+{
+  "id": "honey-cake",
+  "category": "baking",
+  "dateAdded": "2025-09-18",
+  "title": {
+    "en": "Majestic and Moist Honey Cake",
+    "he": "עוגת דבש לחה ומושלמת"
+  },
+  "description": {
+    "en": "A traditional honey cake that's incredibly moist and flavorful - perfect for holidays!",
+    "he": "עוגת דבש מסורתית שהיא לחה ומלאת טעם במיוחד - מושלמת לחגים!"
+  },
+  "time": {
+    "en": "75 min",
+    "he": "75 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 12-16",
+    "he": "12-16 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3½ cups (440g) 80% spelt flour",
+          "1 teaspoon baking powder",
+          "1 teaspoon baking soda",
+          "½ teaspoon salt",
+          "4 teaspoons ground cinnamon",
+          "1 cup vegetable oil",
+          "1 cup honey",
+          "1½ cups granulated sugar",
+          "½ cup brown sugar",
+          "3 large eggs, room temperature",
+          "1 teaspoon vanilla extract",
+          "1 cup warm coffee",
+          "½ cup fresh orange juice",
+          "¼ cup whiskey"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3½ כוסות (440 גרם) קמח כוסמין 80%",
+          "1 כפית אבקת אפייה",
+          "1 כפית סודה לשתייה",
+          "½ כפית מלח",
+          "4 כפיות קינמון טחון",
+          "1 כוס שמן צמחי",
+          "1 כוס דבש",
+          "1½ כוס סוכר לבן",
+          "½ כוס סוכר חום",
+          "3 ביצים גדולות בטמפרטורת החדר",
+          "1 כפית תמצית וניל",
+          "1 כוס קפה חם",
+          "½ כוס מיץ תפוזים טרי",
+          "¼ כוס ויסקי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 175°C (350°F). Grease your pans well with cooking spray or oil.",
+      "In a large bowl, whisk together flour, baking powder, baking soda, salt, and cinnamon.",
+      "Make a well in the center of the dry ingredients.",
+      "Add oil, honey, both sugars, eggs, vanilla, coffee, orange juice, and whiskey to the well.",
+      "Mix with a strong whisk until you have a smooth, thick batter with no lumps.",
+      "Pour batter into prepared pans. Place pans on two stacked baking sheets.",
+      "Bake 45-75 minutes depending on pan size, until cake springs back when gently touched.",
+      "Cool for 15 minutes before removing from pans."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות צלזיוס. משחו את התבניות היטב בשמן או ספריי.",
+      "בקערה גדולה, ערבבו עם מטרפה את הקמח, אבקת האפייה, סודה לשתייה, מלח וקינמון.",
+      "צרו גומה במרכז החומרים היבשים.",
+      "הוסיפו לגומה את השמן, הדבש, שני סוגי הסוכר, הביצים, הוניל, הקפה, מיץ התפוזים והויסקי.",
+      "ערבבו עם מטרפה חזקה עד קבלת בצק חלק ועבה ללא גושים.",
+      "יצקו את הבצק לתבניות המוכנות. הציבו את התבניות על שתי תבניות אפייה מוערמות.",
+      "אפו 45-75 דקות בהתאם לגודל התבנית, עד שהעוגה קופצת בחזרה בלחיצה עדינה.",
+      "הניחו להתקרר 15 דקות לפני הוצאה מהתבניות."
+    ]
+  },
+  "tips": {
+    "en": "This recipe fits in three loaf pans, two 9-inch round pans, or one large bundt pan. Measure oil before honey for easier pouring. The stacked baking sheets help ensure even baking. The cake keeps well wrapped for several days.",
+    "he": "המתכון מתאים לשלוש תבניות כיכר, שתי תבניות עגולות 23 ס\"מ, או תבנית בונדט גדולה אחת. מדדו שמן לפני הדבש לשפיכה קלה יותר. התבניות המוערמות עוזרות לאפייה אחידה. העוגה נשמרת טוב עטופה מספר ימים."
+  }
+}

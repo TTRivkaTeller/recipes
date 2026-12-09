@@ -1,0 +1,80 @@
+{
+  "id": "tastiest-spelt-challah",
+  "category": "baking",
+  "dateAdded": "2024-12-27",
+  "title": {
+    "en": "The Tastiest Spelt Challah",
+    "he": "חלת הכוסמין הכי טעימה"
+  },
+  "description": {
+    "en": "Delicious challah made with 80% spelt flour",
+    "he": "חלת כוסמין טעימה במיוחד"
+  },
+  "time": {
+    "en": "2.5 hours",
+    "he": "2.5 שעות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Makes 30 servings",
+    "he": "30 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3 tablespoons yeast",
+          "5 cups warm water",
+          "3/4 cup sugar",
+          "3 eggs",
+          "1/4 cup honey",
+          "1 1/4 cup vegetable oil",
+          "2kg \"80% spelt\" flour plus about 4 cups more as needed",
+          "2 tablespoons salt"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3 כפות שמרים",
+          "5 כוסות מים פושרים",
+          "3/4 כוס סוכר",
+          "3 ביצים",
+          "1/4 כוס דבש",
+          "1 1/4 כוס שמן צמחי",
+          "2 ק\"ג קמח כוסמין 80% ועוד כ4 כוסות לפי הצורך",
+          "2 כפות מלח"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "In a large bowl, combine yeast, warm water and all the sugar. Let proof 5 minutes.",
+      "Add eggs, honey and oil. Mix well.",
+      "Add flour and salt. Start with 2kg flour and knead in the bowl, gradually adding more flour (usually about 4 cups more) until the dough is soft and just stops sticking to your hands. Continue kneading for 10 minutes.",
+      "Cover well. Let rise in a warm, draft-free spot until doubled in size, about 1 hour.",
+      "Preheat the oven to 350 degrees Fahrenheit (180°C).",
+      "\"Take challah\", then portion and braid your challahs. Allow to rise at least 10 minutes or until visibly puffed. Brush with egg wash, sprinkle any toppings and bake until golden brown."
+    ],
+    "he": [
+      "בקערה גדולה, ערבבו שמרים, מים פושרים וכל הסוכר. הניחו לתפיחה 5 דקות.",
+      "הוסיפו ביצים, דבש ושמן. ערבבו היטב.",
+      "הוסיפו קמח ומלח. התחילו עם 2 ק\"ג קמח ולושו בקערה, הוסיפו בהדרגה עוד קמח (בדרך כלל כ4 כוסות נוספות) עד שהבצק רך ומפסיק להידבק לידיים. המשיכו ללוש עוד 10 דקות.",
+      "כסו היטב. הניחו לתפיחה במקום חמים ללא רוח עד שהנפח מוכפל, בערך שעה.",
+      "חממו תנור ל-180 מעלות צלזיוס.",
+      "הפרישו חלה, חלקו וקלעו את החלות. הניחו לתפיחה לפחות 10 דקות או עד שנראה שתפחו. מרחו ביצה, פזרו תוספות לבחירה ואפו עד להזהבה."
+    ]
+  },
+  "tips": {
+    "en": "You can freeze the dough after kneading and defrost overnight in the fridge for the first rise, or freeze the baked challah once completely cooled.",
+    "he": "אפשר להקפיא את הבצק אחרי הלישה ולהפשיר במקרר במשך הלילה לתפיחה ראשונה, או להקפיא את החלה האפויה אחרי שהתקררה לגמרי."
+  }
+}

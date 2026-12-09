@@ -1,0 +1,66 @@
+# My Recipe Collection · אוסף המתכונים שלי
+
+Recipes kids love to make and eat — in English and Hebrew.
+
+**Live site:** https://ttrivkateller.github.io/recipes/
+
+## How it works
+
+- Every recipe is one file in the [`recipes/`](recipes) folder, e.g. `recipes/sprinkle-cookies.json`.
+- When anything changes on `main`, GitHub builds the website automatically (see the **Actions** tab) and publishes it a minute or two later.
+- The site itself is made by `build.mjs` from those files, plus `assets/styles.css` (the look) and `assets/app.js` (search, language switch, ×½/×2/×3 amounts, favourites, print and share).
+
+## Add a new recipe
+
+1. Open the `recipes` folder on GitHub and open a recipe similar to the new one.
+2. Copy all its text.
+3. Go back to the `recipes` folder → **Add file** → **Create new file**.
+4. Name it with small letters and dashes, ending in `.json`, e.g. `banana-bread.json`.
+5. Paste, then change the details (see below) and tap **Commit changes**.
+
+The file name becomes the page address: `banana-bread.json` → `banana-bread.html`.
+
+### What goes in a recipe file
+
+```json
+{
+  "id": "banana-bread",
+  "category": "baking",
+  "dateAdded": "2026-12-09",
+  "title": { "en": "Banana Bread", "he": "לחם בננות" },
+  "description": { "en": "Soft and sweet.", "he": "רך ומתוק." },
+  "time": { "en": "60 min", "he": "60 דקות" },
+  "level": { "en": "Easy", "he": "קל" },
+  "makes": { "en": "Makes 1 loaf", "he": "כיכר אחת" },
+  "image": "",
+  "ingredients": {
+    "en": [ { "heading": "", "items": ["3 ripe bananas", "1/2 cup oil"] } ],
+    "he": [ { "heading": "", "items": ["3 בננות בשלות", "1/2 כוס שמן"] } ]
+  },
+  "steps": {
+    "en": ["Mash the bananas.", "Mix everything and bake."],
+    "he": ["מועכים את הבננות.", "מערבבים הכל ואופים."]
+  },
+  "tips": { "en": "Freezes well.", "he": "אפשר להקפיא." }
+}
+```
+
+- **category** must be `baking`, `mains` or `sides`.
+- **ingredients**: use several groups with a `heading` (like `"For the dough"`) when a recipe has parts; leave `heading` empty otherwise. Start each ingredient with its amount (`2 cups flour`) so the ×2 buttons can work it out.
+- **steps**: one line per step, in order. Each step shows with its own big number.
+- **image** (optional): upload a picture into the `assets` folder and write its name, e.g. `"assets/banana-bread.jpg"`. Without one, the recipe gets a colourful tile.
+- Watch the commas and quote marks — if the build fails, the **Actions** tab shows which file has the problem.
+
+## Using your own domain later
+
+1. Buy the domain, then in **Settings → Pages → Custom domain** type it and save.
+2. Follow GitHub's instructions there for the DNS records at your domain company.
+3. Add a file called `CNAME` at the top of this repo containing just the domain (e.g. `myrecipes.com`).
+
+## Try it on a computer
+
+```
+node build.mjs
+python3 -m http.server -d _site
+```
+Then open http://localhost:8000.

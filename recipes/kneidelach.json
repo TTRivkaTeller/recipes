@@ -1,0 +1,78 @@
+{
+  "id": "kneidelach",
+  "category": "sides",
+  "dateAdded": "2025-06-20",
+  "title": {
+    "en": "Kneidelach",
+    "he": "קניידלך"
+  },
+  "description": {
+    "en": "Traditional matzo ball soup dumplings - perfect for any soup!",
+    "he": "קניידלך מסורתיים - מושלמים לכל מרק!"
+  },
+  "time": {
+    "en": "35 min",
+    "he": "35 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 12",
+    "he": "12 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "4 eggs",
+          "1 teaspoon salt",
+          "1/8 teaspoon white pepper",
+          "1/2 cup water",
+          "1/3 cup oil",
+          "1/2 teaspoon baking powder",
+          "1 1/4 cups matzo meal"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "4 ביצים",
+          "1 כפית מלח",
+          "1/8 כפית פלפל לבן",
+          "1/2 כוס מים",
+          "1/3 כוס שמן",
+          "1/2 כפית אבקת אפייה",
+          "1 1/4 כוסות קמח מצה"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Beat the eggs with a fork.",
+      "Add the remaining ingredients and mix well.",
+      "Refrigerate the mixture for one hour.",
+      "Boil half a pot of water with a little salt.",
+      "Roll the mixture into small balls.",
+      "Boil the balls for 30 minutes."
+    ],
+    "he": [
+      "טרפו את הביצים במזלג.",
+      "הוסיפו את שאר המצרכים וערבבו היטב.",
+      "הכניסו את התערובת למקרר לשעה אחת.",
+      "הרתיחו חצי סיר מים עם מעט מלח.",
+      "גלגלו את התערובת לכדורים קטנים.",
+      "בשלו את הכדורים במשך 30 דקות."
+    ]
+  },
+  "tips": {
+    "en": "For fluffier kneidelach, separate the eggs and beat the whites until stiff, then fold them in at the end. The mixture should be sticky but not too wet. If it's too dry, add a tablespoon of water.",
+    "he": "לכנידלך אווריריים יותר, הפרידו את הביצים והקציפו את החלבונים לקצף יציב, ואז קפלו אותם בסוף. התערובת צריכה להיות דביקה אבל לא רטובה מדי. אם היא יבשה מדי, הוסיפו כף מים."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "coffee-crinkle-cookies",
+  "category": "baking",
+  "dateAdded": "2026-02-06",
+  "title": {
+    "en": "Coffee Crinkle Cookies",
+    "he": "עוגיות קפה קמוטות"
+  },
+  "description": {
+    "en": "Soft coffee cookies with a beautiful crinkled sugar coating!",
+    "he": "עוגיות קפה רכות עם ציפוי סוכר קמוט ויפהפה!"
+  },
+  "time": {
+    "en": "25 min",
+    "he": "25 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 24 cookies",
+    "he": "24 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1 cup vegetable oil",
+          "1 cup brown sugar",
+          "1/2 cup white sugar",
+          "1 teaspoon vanilla extract",
+          "1 tablespoon instant coffee powder dissolved in 2 tablespoons boiling water",
+          "1 teaspoon baking soda",
+          "2 eggs",
+          "2⅔ cups 80% spelt flour",
+          "Granulated sugar for rolling (optional)",
+          "3/4 cup powdered sugar for rolling"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1 כוס שמן צמחי",
+          "1 כוס סוכר חום",
+          "1/2 כוס סוכר לבן",
+          "1 כפית תמצית וניל",
+          "1 כף קפה נמס מומס ב-2 כפות מים רותחים",
+          "1 כפית סודה לשתייה",
+          "2 ביצים",
+          "2⅔ כוסות קמח כוסמין 80%",
+          "סוכר גרנולרי לציפוי (לא חובה)",
+          "3/4 כוס אבקת סוכר לציפוי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F).",
+      "Beat oil, brown sugar, and white sugar for about 3 minutes. Add vanilla extract, coffee, and baking soda. Mix well.",
+      "Add eggs one at a time, beating well after each addition until smooth and creamy.",
+      "Add flour and mix until just combined.",
+      "Scoop dough using a medium cookie scoop. First roll in granulated sugar (optional, but helps the powdered sugar show better). Then roll in powdered sugar until fully coated. Place on baking sheet with space between cookies.",
+      "Bake for 9-10 minutes until edges are set."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות צלזיוס.",
+      "הקציפו שמן, סוכר חום וסוכר לבן במשך כ-3 דקות. הוסיפו וניל, קפה וסודה לשתייה. ערבבו היטב.",
+      "הוסיפו את הביצים אחת אחת, והקציפו היטב אחרי כל ביצה עד לקבלת תערובת חלקה וקרמית.",
+      "הוסיפו את הקמח וערבבו רק עד שהחומרים מתאחדים.",
+      "קחו כדורי בצק בעזרת כפית גלידה בינונית. ראשית גלגלו בסוכר גרנולרי (לא חובה, אבל עוזר לאבקת הסוכר להיראות יותר טוב). לאחר מכן גלגלו באבקת סוכר עד שהכדור מכוסה לחלוטין. הניחו על תבנית עם מקום בין העוגיות.",
+      "אפו במשך 9-10 דקות עד שהקצוות מתייצבים."
+    ]
+  },
+  "tips": {
+    "en": "Rolling the cookies in granulated sugar before the powdered sugar helps create better contrast in the crinkle effect. The cookies spread during baking, so leave enough space between them on the tray.",
+    "he": "גלגול העוגיות בסוכר גרנולרי לפני אבקת הסוכר עוזר ליצור ניגודיות טובה יותר באפקט הקמטים. העוגיות מתפשטות בזמן האפייה, לכן השאירו מספיק מקום ביניהן על התבנית."
+  }
+}

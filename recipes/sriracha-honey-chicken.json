@@ -1,0 +1,82 @@
+{
+  "id": "sriracha-honey-chicken",
+  "category": "mains",
+  "dateAdded": "2024-12-22",
+  "title": {
+    "en": "Mild Sriracha Honey Chicken",
+    "he": "עוף בסריראצ'ה ודבש עדין"
+  },
+  "description": {
+    "en": "Kid-friendly sweet chicken with a hint of sriracha - perfect for the whole family!",
+    "he": "עוף מתוק עם נגיעה של סריראצ'ה - מושלם לכל המשפחה!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 4",
+    "he": "4 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "8 dark chicken pieces (legs or thighs)",
+          "1 teaspoon sriracha sauce",
+          "4 tablespoons honey",
+          "4 tablespoons soy sauce",
+          "4 cloves garlic, minced",
+          "2 tablespoons sesame oil",
+          "Salt and black pepper to taste"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "8 כרעי עוף",
+          "1 כפית רוטב סריראצ'ה",
+          "4 כפות דבש",
+          "4 כפות רוטב סויה",
+          "4 שיני שום כתושות",
+          "2 כפות שמן שומשום",
+          "מלח ופלפל שחור לפי הטעם"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "In a large bowl, mix sriracha, honey, soy sauce, garlic, and sesame oil.",
+      "Add salt and pepper to the mixture.",
+      "Place chicken in the marinade and mix well to coat evenly.",
+      "Cover and refrigerate for at least 2 hours (preferably overnight).",
+      "Preheat oven to 200°C (400°F).",
+      "Arrange chicken in a baking dish.",
+      "Bake for 35-40 minutes or until chicken is done and sauce is sticky.",
+      "Flip chicken halfway through and baste with pan juices."
+    ],
+    "he": [
+      "בקערה גדולה, ערבבו את הסריראצ'ה, הדבש, רוטב הסויה, השום ושמן השומשום.",
+      "הוסיפו מלח ופלפל לתערובת.",
+      "הניחו את העוף בתערובת המרינדה וערבבו היטב לציפוי אחיד.",
+      "כסו את הקערה והניחו במקרר למשך שעתיים לפחות (עדיף ללילה).",
+      "חממו תנור ל-200 מעלות צלזיוס.",
+      "סדרו את העוף בתבנית אפייה.",
+      "אפו במשך 35-40 דקות, או עד שהעוף מוכן והרוטב מצטמצם ונהיה דביק.",
+      "הפכו את העוף באמצע האפייה ומרחו ברוטב שבתבנית."
+    ]
+  },
+  "tips": {
+    "en": "For extra flavor, sprinkle with sesame seeds and chopped green onions before serving. The recipe uses a mild amount of sriracha sauce to make it kid-friendly, but adults can add more sriracha to their portions if they prefer it spicier.",
+    "he": "לטעם נוסף, פזרו שומשום ובצל ירוק קצוץ לפני ההגשה. המתכון משתמש בכמות עדינה של רוטב סריראצ'ה כדי להתאים לילדים, אבל מבוגרים יכולים להוסיף עוד סריראצ'ה למנה שלהם אם הם מעדיפים יותר חריף."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "whole-wheat-crepes",
+  "category": "baking",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Whole Wheat Crepes",
+    "he": "קרפ מקמח מלא"
+  },
+  "description": {
+    "en": "Healthy and delicious whole wheat crepes - perfect for breakfast or brunch!",
+    "he": "קרפ מקמח מלא בריא וטעים - מושלם לארוחת בוקר או בראנץ'!"
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 8-10 crepes",
+    "he": "8-10 קרפים"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3 eggs",
+          "1 cup whole-wheat flour",
+          "1 cup milk",
+          "¾ cup water",
+          "1 tablespoon honey",
+          "1 teaspoon vanilla",
+          "¼ teaspoon salt",
+          "1 tablespoon butter, melted + extra for cooking"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3 ביצים",
+          "כוס קמח מלא",
+          "כוס חלב",
+          "¾ כוס מים",
+          "כף דבש",
+          "כפית תמצית וניל",
+          "¼ כפית מלח",
+          "כף חמאה מומסת + עוד קצת לטיגון"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Put all ingredients in blender and mix well. Let stand about 15 minutes.",
+      "Melt and swirl around a small pat of butter in an 8 or 10-inch frying pan over medium heat.",
+      "Angle pan and pour enough batter on one side to thinly and evenly cover the pan. Very quickly swirl the batter around to cover the pan in one thin layer.",
+      "Immediately use your cooking spatula to push down the thin edges of the crepe around the perimeter.",
+      "After about 1 minute (and once it is golden brown on the bottom) carefully flip it over without tearing the crepe.",
+      "Fry for 1 more minute on the other side (until it is golden brown as well) and then roll up each crepe."
+    ],
+    "he": [
+      "שמים את כל המצרכים בבלנדר ומערבבים היטב. מניחים לתערובת לנוח כ-15 דקות.",
+      "ממיסים ומסובבים מעט חמאה במחבת 8-10 אינץ' על אש בינונית.",
+      "מטים את המחבת ויוצקים מספיק בלילה בצד אחד כדי לכסות את המחבת בשכבה דקה ואחידה. מסובבים במהירות את הבלילה כדי לכסות את המחבת בשכבה דקה אחת.",
+      "מיד משתמשים במרית כדי לדחוף מטה את השוליים הדקים של הקרפ מסביב להיקף.",
+      "אחרי כדקה (וכשהתחתית מזהיבה) הופכים בזהירות מבלי לקרוע את הקרפ.",
+      "מטגנים עוד דקה בצד השני (עד שמזהיב גם כן) ואז מגלגלים כל קרפ."
+    ]
+  },
+  "tips": {
+    "en": "Serve with 100% pure maple syrup. For best results, let the batter rest for at least 15 minutes to allow the flour to fully hydrate. If the batter becomes too thick while standing, thin it with a little water.",
+    "he": "מגישים עם מייפל טהור 100%. לתוצאות מיטביות, תנו לבלילה לנוח לפחות 15 דקות כדי לאפשר לקמח להתרכך. אם הבלילה מסמיכה מדי בזמן המנוחה, דללו אותה עם מעט מים."
+  }
+}

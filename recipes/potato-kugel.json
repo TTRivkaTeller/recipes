@@ -1,0 +1,74 @@
+{
+  "id": "potato-kugel",
+  "category": "sides",
+  "dateAdded": "2025-07-04",
+  "title": {
+    "en": "Potato Kugel",
+    "he": "קוגל תפוחי אדמה"
+  },
+  "description": {
+    "en": "Traditional golden potato kugel that's crispy outside and tender inside!",
+    "he": "קוגל תפוחי אדמה מסורתי וזהוב שקריספי מבחוץ ורך מבפנים!"
+  },
+  "time": {
+    "en": "75 min",
+    "he": "75 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 8-10",
+    "he": "8-10 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1/2 cup oil",
+          "8 potatoes",
+          "2 onions",
+          "1 tablespoon salt",
+          "1 teaspoon black pepper",
+          "5 large eggs, beaten well"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1/2 כוס שמן",
+          "8 תפוחי אדמה",
+          "2 בצלים",
+          "1 כף מלח",
+          "1 כפית פלפל שחור",
+          "5 ביצים גדולות טרופות היטב"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 200°C (400°F).",
+      "Chop onions in a food processor until finely diced.",
+      "Grate potatoes in the food processor using the grating disc.",
+      "Add salt, pepper, beaten eggs, and oil to the potato mixture. Mix well until everything is combined.",
+      "Pour mixture into greased baking pans and bake for 1 hour until golden brown and crispy on top."
+    ],
+    "he": [
+      "חממו תנור ל-200 מעלות צלזיוס.",
+      "קצצו בצלים במעבד מזון עד לקיבול קוביות קטנות.",
+      "גררו תפוחי אדמה במעבד מזון באמצעות דיסק הגירוד.",
+      "הוסיפו מלח, פלפל, ביצים טרופות ושמן לתערובת תפוחי האדמה. ערבבו היטב עד שהכל משתלב.",
+      "יצקו את התערובת לתבניות אפייה משומנות ואפו במשך שעה עד להזהבה וקריספיות מלמעלה."
+    ]
+  },
+  "tips": {
+    "en": "For extra crispy edges, use a well-greased pan and spread the mixture evenly. You can make this ahead and reheat in the oven. Serves perfectly as a side dish for any meal!",
+    "he": "לקצוות קריספיים במיוחד, השתמשו בתבנית משומנת היטב ופרסו את התערובת באופן אחיד. ניתן להכין מראש ולחמם מחדש בתנור. מתאים מושלם כתוספת לכל ארוחה!"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "chicken-curry",
+  "category": "mains",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Easy Chicken or Turkey Curry",
+    "he": "קארי עוף או הודו"
+  },
+  "description": {
+    "en": "A simple and delicious curry with chicken or turkey - perfect with rice!",
+    "he": "קארי פשוט וטעים עם עוף או הודו - מושלם עם אורז!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 4-6",
+    "he": "4-6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3-4 Tbsp vegetable oil",
+          "1 pound ground turkey or cubed chicken breast",
+          "1 chopped onion",
+          "Chili flakes",
+          "Salt to taste",
+          "Ground ginger",
+          "2 garlic cloves, minced",
+          "1 Tbsp curry powder",
+          "1 teaspoon turmeric",
+          "1 teaspoon ground cumin",
+          "1 teaspoon ground coriander",
+          "1/2 cup water",
+          "2 large potatoes, peeled and cut into 1-inch chunks",
+          "2-4 tomatoes, diced (or canned tomatoes)",
+          "1 cup frozen peas",
+          "Dried parsley"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3-4 כפות שמן צמחי",
+          "חצי קילו בשר הודו טחון או חזה עוף חתוך לקוביות",
+          "1 בצל קצוץ",
+          "פתיתי צ'ילי",
+          "מלח לפי הטעם",
+          "ג'ינג'ר טחון",
+          "2 שיני שום כתושות",
+          "1 כף אבקת קארי",
+          "1 כפית כורכום",
+          "1 כפית כמון טחון",
+          "1 כפית כוסברה טחונה",
+          "1/2 כוס מים",
+          "2 תפוחי אדמה גדולים, קלופים וחתוכים לקוביות",
+          "2-4 עגבניות חתוכות (או עגבניות מקופסה)",
+          "1 כוס אפונה קפואה",
+          "פטרוזיליה יבשה"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat oil in a large pot over medium-high heat. Brown the chicken or turkey until it starts to color.",
+      "Add onion and chili flakes, stir and cook for 4-5 minutes. Season with salt.",
+      "Add ginger and garlic, stir and cook for another minute.",
+      "Add the spices (curry powder, turmeric, cumin, coriander), water, and potatoes. Cover and simmer on low heat for 15-20 minutes.",
+      "When potatoes are tender, add tomatoes and peas. Cover and cook for 2-3 more minutes.",
+      "Add parsley before serving. Serve alone or with white rice."
+    ],
+    "he": [
+      "מחממים שמן בסיר גדול על אש בינונית-גבוהה. מטגנים את העוף או ההודו עד להשחמה.",
+      "מוסיפים בצל ופתיתי צ'ילי, מערבבים ומטגנים 4-5 דקות. מתבלים במלח.",
+      "מוסיפים ג'ינג'ר ושום, מערבבים ומטגנים דקה נוספת.",
+      "מוסיפים את התבלינים (קארי, כורכום, כמון, כוסברה), מים ותפוחי אדמה. מכסים ומבשלים על אש נמוכה 15-20 דקות.",
+      "כשתפוחי האדמה רכים, מוסיפים עגבניות ואפונה. מכסים ומבשלים 2-3 דקות נוספות.",
+      "לפני ההגשה מוסיפים פטרוזיליה. מגישים לבד או עם אורז לבן."
+    ]
+  },
+  "tips": {
+    "en": "You can adjust the spiciness by adding more or less chili flakes. For a richer sauce, you can add 1/2 cup of coconut milk with the tomatoes. This curry tastes even better the next day!",
+    "he": "ניתן להתאים את רמת החריפות על ידי הוספה או הפחתה של פתיתי צ'ילי. לרוטב עשיר יותר, אפשר להוסיף 1/2 כוס חלב קוקוס יחד עם העגבניות. הקארי אפילו יותר טעים למחרת!"
+  }
+}

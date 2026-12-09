@@ -1,0 +1,82 @@
+{
+  "id": "white-chocolate-cookies",
+  "category": "baking",
+  "dateAdded": "2024-12-20",
+  "title": {
+    "en": "White Chocolate Chip Cookies",
+    "he": "עוגיות שוקולד צ׳פס לבן"
+  },
+  "description": {
+    "en": "White chocolate chip cookies that melt in your mouth!",
+    "he": "עוגיות שוקולד צ׳יפס לבן שנמסות בפה!"
+  },
+  "time": {
+    "en": "25 min",
+    "he": "25 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 36",
+    "he": "36 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "3 cups all-purpose flour",
+          "1.5 tsp baking powder",
+          "3/4 tsp salt",
+          "1 cup vegetable oil",
+          "1.25 cups white sugar",
+          "3/4 cup brown sugar",
+          "3 eggs",
+          "1.5 tsp vanilla extract",
+          "300g white chocolate chips"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "3 כוסות קמח לבן",
+          "1.5 כפית אבקת אפייה",
+          "3/4 כפית מלח",
+          "1 כוס שמן צמחי",
+          "1.25 כוס סוכר לבן",
+          "3/4 כוס סוכר חום",
+          "3 ביצים",
+          "1.5 כפית תמצית וניל",
+          "300 גרם שבבי שוקולד לבן"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 180°C (350°F) and line 3 baking sheets with parchment paper.",
+      "In a medium bowl, mix flour, baking powder, and salt.",
+      "In a large separate bowl, mix oil with both sugars until well combined.",
+      "Add eggs one at a time to the oil mixture, mixing well after each addition. Add vanilla extract.",
+      "Gradually add flour mixture to wet ingredients and mix until just combined. Fold in white chocolate chips.",
+      "Form tablespoon-sized balls and place on baking sheets about 2 inches apart. Bake for 10-12 minutes until edges are lightly golden."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות והכינו 3 תבניות אפייה מרופדות בנייר אפייה.",
+      "בקערה בינונית, ערבבו את הקמח, אבקת האפייה והמלח.",
+      "בקערה גדולה נפרדת, ערבבו היטב את השמן עם שני סוגי הסוכר עד לקבלת תערובת אחידה.",
+      "הוסיפו את הביצים אחת אחת לתערובת השמן והסוכר, ערבבו היטב אחרי כל הוספה. הוסיפו את תמצית הוניל.",
+      "הוסיפו בהדרגה את תערובת הקמח לתערובת הרטובה וערבבו עד שהכל משתלב. קפלו פנימה את שבבי השוקולד הלבן.",
+      "צרו כדורים בגודל של כף והניחו על תבניות האפייה במרווחים של כ-5 ס\"מ. אפו במשך 10-12 דקות עד שהשוליים מזהיבים קלות."
+    ]
+  },
+  "tips": {
+    "en": "If the dough is too sticky, chill it for 30 minutes. You can freeze portions of the dough for later use. Make sure to mix ingredients thoroughly but gently.",
+    "he": "אם הבצק דביק מדי, קררו אותו ל-30 דקות. אפשר להקפיא חלק מהבצק לשימוש מאוחר יותר. הקפידו לערבב את החומרים היטב אך בעדינות."
+  }
+}

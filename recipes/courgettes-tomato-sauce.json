@@ -1,0 +1,88 @@
+{
+  "id": "courgettes-tomato-sauce",
+  "category": "sides",
+  "dateAdded": "2025-11-14",
+  "title": {
+    "en": "Courgettes in Tomato Sauce with Olives",
+    "he": "קישואים ברוטב עגבניות עם זיתים"
+  },
+  "description": {
+    "en": "Tender courgettes in a flavorful tomato sauce with olives - perfect hot or cold!",
+    "he": "קישואים רכים ברוטב עגבניות עם זיתים - מושלם חם או קר!"
+  },
+  "time": {
+    "en": "30 min",
+    "he": "30 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "5-6 courgettes",
+          "3 tablespoons olive oil",
+          "2 medium onions, chopped",
+          "1 can (400g) chopped tomatoes",
+          "1 teaspoon dried basil or 1 tablespoon fresh basil",
+          "1 bay leaf",
+          "1 teaspoon salt",
+          "1 teaspoon brown sugar",
+          "Black pepper to taste",
+          "1 garlic clove, crushed",
+          "Optional: black olives, cut up",
+          "Optional: 1 tablespoon chopped parsley"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "5-6 קישואים",
+          "3 כפות שמן זית",
+          "2 בצלים בינוניים, קצוצים",
+          "1 קופסת שימורים עגבניות קלופות (400 גרם)",
+          "1 כפית בזיליקום יבש או 1 כף בזיליקום טרי",
+          "1 עלה דפנה",
+          "1 כפית מלח",
+          "1 כפית סוכר חום",
+          "פלפל שחור לפי הטעם",
+          "1 שן שום כתושה",
+          "לא חובה: זיתים שחורים חתוכים",
+          "לא חובה: 1 כף פטרוזיליה קצוצה"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Cut courgettes into 1 inch (2.5cm) slices.",
+      "Heat oil in a large pan and cook onions until golden and soft.",
+      "Add all ingredients except courgettes and cook gently for 5 minutes.",
+      "Add courgettes, cover and simmer for 10 minutes until courgettes are tender.",
+      "If sauce is too thin, continue cooking uncovered until it thickens.",
+      "Optional: Add cut up black olives and chopped parsley before serving."
+    ],
+    "he": [
+      "חתכו את הקישואים לפרוסות בעובי 2.5 ס\"מ.",
+      "חממו שמן בסיר גדול וטגנו את הבצל עד שהוא מזהיב ורך.",
+      "הוסיפו את כל המרכיבים מלבד הקישואים ובשלו על אש נמוכה למשך 5 דקות.",
+      "הוסיפו את הקישואים, כסו ובשלו 10 דקות עד שהקישואים רכים.",
+      "אם הרוטב דליל מדי, המשיכו לבשל ללא מכסה עד שהרוטב מסמיך.",
+      "לא חובה: הוסיפו זיתים שחורים חתוכים ופטרוזיליה קצוצה לפני ההגשה."
+    ]
+  },
+  "tips": {
+    "en": "This dish can be served hot or cold and tastes even better the next day. Great as a side dish or on its own with crusty bread.",
+    "he": "ניתן להגיש את המנה חמה או קרה והיא אפילו טעימה יותר למחרת. מצוינת כתוספת או לבד עם לחם פריך."
+  }
+}

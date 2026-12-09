@@ -1,0 +1,86 @@
+{
+  "id": "honey-garlic-green-beans",
+  "category": "sides",
+  "dateAdded": "2024-12-25",
+  "title": {
+    "en": "Honey Garlic Green Beans",
+    "he": "שעועית ירוקה ברוטב דבש ושום"
+  },
+  "description": {
+    "en": "Quick and flavorful side dish with a perfect balance of sweet and savory!",
+    "he": "תוספת מהירה וטעימה עם איזון מושלם בין מתוק למלוח!"
+  },
+  "time": {
+    "en": "15 min",
+    "he": "15 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 4-6",
+    "he": "4-6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "Olive oil for cooking",
+          "4 garlic cloves, minced",
+          "1 package frozen green beans"
+        ]
+      },
+      {
+        "heading": "For the Sauce",
+        "items": [
+          "4 tablespoons honey",
+          "2 tablespoons reduced-sodium soy sauce",
+          "1/4 teaspoon salt",
+          "1/4 teaspoon crushed red pepper flakes"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "שמן זית לטיגון",
+          "4 שיני שום כתושות",
+          "1 חבילה שעועית ירוקה קפואה"
+        ]
+      },
+      {
+        "heading": "לרוטב",
+        "items": [
+          "4 כפות דבש",
+          "2 כפות רוטב סויה מופחת נתרן",
+          "1/4 כפית מלח",
+          "1/4 כפית פתיתי צ'ילי אדום"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat olive oil in a large skillet.",
+      "Sauté garlic and green beans until beans are defrosted.",
+      "Mix all sauce ingredients in a small bowl.",
+      "Pour sauce over the beans.",
+      "Continue stirring until beans are coated and sauce starts to reduce slightly, about 2-3 minutes."
+    ],
+    "he": [
+      "חממו מעט שמן זית במחבת גדולה.",
+      "טגנו את השום עם השעועית הקפואה עד שהשעועית מפשירה.",
+      "בקערה קטנה ערבבו את כל חומרי הרוטב.",
+      "צקו את הרוטב על השעועית.",
+      "המשיכו לערבב עד שהשעועית מצופה והרוטב מצטמצם מעט, כ-2-3 דקות."
+    ]
+  },
+  "tips": {
+    "en": "You can adjust the amount of crushed red pepper flakes to make it more or less spicy. Add toasted sesame seeds on your green beans for extra crunch and nutty flavor!",
+    "he": "ניתן להתאים את כמות פתיתי הצ'ילי כדי להפוך את המנה לחריפה יותר או פחות. הוסיפו שומשום קלוי לשעועית הירוקה לפריכות וטעם אגוזי נוסף!"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "sprinkle-cookies",
+  "category": "baking",
+  "dateAdded": "2025-01-16",
+  "title": {
+    "en": "Sprinkle Cookies",
+    "he": "עוגיות עם סוכריות צבעוניות"
+  },
+  "description": {
+    "en": "Simple and fun cookies topped with colorful sprinkles - perfect for kids!",
+    "he": "עוגיות פשוטות וכיפיות עם סוכריות צבעוניות - מושלמות לילדים!"
+  },
+  "time": {
+    "en": "25 min",
+    "he": "25 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 24-30 cookies",
+    "he": "24-30 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1/2 cup oil",
+          "1 cup sugar",
+          "2 tsp vanilla extract",
+          "2 large eggs",
+          "1 tsp baking soda",
+          "1 tsp salt",
+          "2 cups flour",
+          "1 tbsp corn starch",
+          "Sprinkles for decorating"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1/2 כוס שמן",
+          "1 כוס סוכר",
+          "2 כפיות תמצית וניל",
+          "2 ביצים גדולות",
+          "1 כפית סודה לשתייה",
+          "1 כפית מלח",
+          "2 כוסות קמח",
+          "1 כף קורנפלור",
+          "סוכריות צבעוניות לקישוט"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 350°F (180°C). Line 2 baking sheets with parchment paper.",
+      "Mix together the oil and sugar in a medium bowl. Add the vanilla and eggs. Mix well.",
+      "Add the baking soda, salt, flour, and corn starch. Mix until a dough forms. It may seem floury at first, but keep mixing and it will all combine into a cookie dough.",
+      "Use a tablespoon or small cookie scoop to spoon the cookies onto the baking sheet, leaving about 2 inches between each cookie. Top with sprinkles.",
+      "Bake for 10-12 minutes until edges are lightly golden."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות (350 פרנהייט). רפדו 2 תבניות אפייה בנייר אפייה.",
+      "בקערה בינונית, ערבבו את השמן והסוכר. הוסיפו וניל וביצים וערבבו היטב.",
+      "הוסיפו סודה לשתייה, מלח, קמח וקורנפלור. ערבבו עד שנוצר בצק. בהתחלה הבצק עשוי להיראות קמחי, אך המשיכו לערבב והוא יתאחד לבצק עוגיות.",
+      "צרו כדורים בגודל כף ומקמו על תבנית האפייה במרווחים של כ-5 ס\"מ. פזרו סוכריות צבעוניות מעל.",
+      "אפו במשך 10-12 דקות עד שהשוליים מזהיבים קלות."
+    ]
+  },
+  "tips": {
+    "en": "Store in an airtight container for up to a week. For extra fun, try different types of sprinkles or colored sugar. The cookies will spread while baking, so make sure to leave enough space between them.",
+    "he": "שמרו בכלי אטום עד שבוע. לגיוון, נסו סוגים שונים של סוכריות צבעוניות או סוכר צבעוני. העוגיות מתרחבות בזמן האפייה, אז הקפידו להשאיר מספיק מרווח ביניהן."
+  }
+}

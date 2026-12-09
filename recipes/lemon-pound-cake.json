@@ -1,0 +1,128 @@
+{
+  "id": "lemon-pound-cake",
+  "category": "baking",
+  "dateAdded": "2025-01-10",
+  "title": {
+    "en": "Glazed Lemon Pound Cake",
+    "he": "עוגת לימון"
+  },
+  "description": {
+    "en": "Moist, lemony pound cake with a sweet-tart glaze - makes two loaves!",
+    "he": "עוגת לימון עסיסית עם ציפוי מתוק-חמצמץ - מתכון לשתי עוגות!"
+  },
+  "time": {
+    "en": "60 min",
+    "he": "60 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 2 loaves",
+    "he": "2 עוגות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Cake",
+        "items": [
+          "3 cups all-purpose flour",
+          "1 tablespoon baking powder",
+          "2 tablespoons lemon zest (from 2 lemons)",
+          "1 teaspoon salt",
+          "3/4 cup vegetable oil",
+          "2 cups granulated sugar",
+          "4 large eggs, room temperature",
+          "2 teaspoons vanilla extract",
+          "4 tablespoons lemon juice (about 1/2 lemon)",
+          "1 cup water"
+        ]
+      },
+      {
+        "heading": "For the Lemon Syrup",
+        "items": [
+          "1/2 cup lemon juice (about 1 lemon)",
+          "6 tablespoons powdered sugar"
+        ]
+      },
+      {
+        "heading": "For the Lemon Glaze",
+        "items": [
+          "2 cups powdered sugar",
+          "3 tablespoons lemon juice",
+          "2 tablespoons water"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לעוגה",
+        "items": [
+          "3 כוסות קמח לבן",
+          "1 כף אבקת אפייה",
+          "2 כפות קליפת לימון מגוררת (מ-2 לימונים)",
+          "1 כפית מלח",
+          "3/4 כוס שמן צמחי",
+          "2 כוסות סוכר",
+          "4 ביצים גדולות בטמפרטורת החדר",
+          "2 כפיות תמצית וניל",
+          "4 כפות מיץ לימון (בערך חצי לימון)",
+          "1 כוס מים"
+        ]
+      },
+      {
+        "heading": "לסירופ לימון",
+        "items": [
+          "1/2 כוס מיץ לימון (בערך לימון שלם)",
+          "6 כפות אבקת סוכר"
+        ]
+      },
+      {
+        "heading": "לציפוי לימון",
+        "items": [
+          "2 כוסות אבקת סוכר",
+          "3 כפות מיץ לימון",
+          "2 כפות מים"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 350°F (180°C). Grease two loaf pans.",
+      "In a medium bowl, combine flour, baking powder, lemon zest, and salt.",
+      "In a large bowl, mix oil and sugar well.",
+      "Add eggs one at a time, mixing well after each addition.",
+      "Add vanilla and lemon juice.",
+      "Gradually add the flour mixture alternating with water, beginning and ending with flour.",
+      "Divide batter evenly between the two pans.",
+      "Bake for 45-55 minutes until a toothpick comes out with a few moist crumbs.",
+      "Cool for 15 minutes. Meanwhile, make the syrup by mixing lemon juice and powdered sugar.",
+      "Remove from pans carefully and brush with syrup while still warm.",
+      "Allow to cool completely.",
+      "Mix glaze ingredients, starting with 1 tablespoon each of lemon juice and water, adding more gradually until desired consistency.",
+      "Pour glaze over cooled cakes and let set before serving."
+    ],
+    "he": [
+      "חממו תנור ל-180 מעלות צלזיוס. שמנו שתי תבניות אינגליש קייק גדולות.",
+      "בקערה בינונית ערבבו קמח, אבקת אפייה, קליפת לימון ומלח.",
+      "בקערה גדולה ערבבו היטב שמן וסוכר.",
+      "הוסיפו ביצים אחת אחת תוך כדי ערבוב.",
+      "הוסיפו וניל ומיץ לימון.",
+      "הוסיפו לתערובת את הקמח והמים לסירוגין בשלושה חלקים, מתחילים ומסיימים עם הקמח.",
+      "חלקו את הבצק שווה בשווה בין שתי התבניות.",
+      "אפו 45-55 דקות עד שקיסם יוצא יבש עם מעט פירורים לחים.",
+      "צננו 15 דקות. בינתיים, הכינו את הסירופ על ידי ערבוב מיץ הלימון ואבקת הסוכר.",
+      "הוציאו מהתבניות בזהירות, הברישו את הסירופ על העוגות החמות.",
+      "המתינו לקירור מלא של העוגות.",
+      "הכינו את הציפוי על ידי ערבוב כל המרכיבים. התחילו עם 1 כף מיץ לימון ומים והוסיפו בהדרגה עד לקבלת מרקם סמיך אך נוזלי.",
+      "צקו את הציפוי על העוגות הקרות והמתינו להתייבשות לפני ההגשה."
+    ]
+  },
+  "tips": {
+    "en": "Make sure all ingredients are at room temperature before starting. The cakes can be frozen (before glazing) for up to a month. Mix the oil and sugar thoroughly for a light and fluffy cake.",
+    "he": "ודאו שכל המרכיבים בטמפרטורת החדר לפני ההכנה. אפשר להקפיא את העוגות (לפני הציפוי) עד חודש. חשוב לערבב היטב את השמן והסוכר לקבלת עוגה אוורירית."
+  }
+}

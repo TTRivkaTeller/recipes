@@ -1,0 +1,122 @@
+{
+  "id": "ultimate-oreo-cake",
+  "category": "baking",
+  "dateAdded": "2025-06-19",
+  "title": {
+    "en": "Ultimate Oreo Cake",
+    "he": "עוגת אוריאו מושלמת"
+  },
+  "description": {
+    "en": "Rich, moist chocolate cake packed with Oreo cookies and topped with creamy Oreo buttercream!",
+    "he": "עוגת שוקולד עשירה ולחה עם עוגיות אוריאו וקרם חמאה אוריאו!"
+  },
+  "time": {
+    "en": "90 min",
+    "he": "90 דקות"
+  },
+  "level": {
+    "en": "Medium",
+    "he": "בינוני"
+  },
+  "makes": {
+    "en": "Serves 12",
+    "he": "12 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the Cake",
+        "items": [
+          "28 Oreo cookies - roughly chopped",
+          "4.67 cups (600g) 80% spelt flour",
+          "1/2 cup (50g) cornstarch",
+          "1 tsp baking soda",
+          "2 tsp baking powder",
+          "1 tsp salt",
+          "1 cup (226g) unsalted butter - room temperature",
+          "1 cup (210g) vegetable oil",
+          "3.33 cups (664g) white sugar",
+          "6 large eggs - room temperature",
+          "2.5 tbsp vanilla extract",
+          "2 tsp white vinegar",
+          "3 cups (674g) buttermilk - room temperature"
+        ]
+      },
+      {
+        "heading": "For the Oreo Buttercream",
+        "items": [
+          "28 Oreo cookies - blended to fine crumbs",
+          "3 cups (680g) unsalted butter - room temperature",
+          "5.5 cups (700g) powdered sugar",
+          "3 tsp vanilla extract",
+          "3 tbsp milk"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לעוגה",
+        "items": [
+          "28 עוגיות אוריאו - קצוצות גס",
+          "4.67 כוסות (600 גרם) קמח כוסמין 80%",
+          "1/2 כוס (50 גרם) קורנפלור",
+          "1 כפית סודה לשתייה",
+          "2 כפיות אבקת אפייה",
+          "1 כפית מלח",
+          "1 כוס (226 גרם) חמאה בטמפרטורת החדר",
+          "1 כוס (210 גרם) שמן צמחי",
+          "3.33 כוסות (664 גרם) סוכר לבן",
+          "6 ביצים גדולות בטמפרטורת החדר",
+          "2.5 כפות תמצית וניל",
+          "2 כפיות חומץ לבן",
+          "3 כוסות (674 גרם) חלב חמוץ בטמפרטורת החדר"
+        ]
+      },
+      {
+        "heading": "לקרם אוריאו",
+        "items": [
+          "28 עוגיות אוריאו - טחונות דק",
+          "3 כוסות (680 גרם) חמאה בטמפרטורת החדר",
+          "5.5 כוסות (700 גרם) אבקת סוכר",
+          "3 כפיות תמצית וניל",
+          "3 כפות חלב"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 160°C (320°F) with fan. Grease two 8-inch cake pans.",
+      "Roughly chop 14 Oreos into small chunks. Set aside.",
+      "In a bowl, sift together flour, cornstarch, baking soda, baking powder, and salt.",
+      "In another bowl, cream butter, oil, and sugar with an electric mixer for 2 minutes until light and fluffy.",
+      "Add eggs one by one, mixing well between each addition.",
+      "Add vanilla, vinegar, and 1/2 cup buttermilk. Mix until combined.",
+      "Gently fold in half the dry ingredients by hand, then remaining buttermilk, then remaining dry ingredients. Don't overmix.",
+      "Fold in chopped Oreos. Divide batter between pans and bake 33 minutes until toothpick comes out clean.",
+      "Blend 14 Oreos in food processor until fine crumbs.",
+      "Beat butter, powdered sugar, vanilla, and milk for 10 minutes until fluffy. Fold in Oreo crumbs.",
+      "Place first layer on serving plate. Spread buttercream on top and sprinkle with 3 crushed Oreos.",
+      "Add second layer and frost entire cake. Pipe swirls on top and press Oreo crumbs around sides. Top with whole Oreos."
+    ],
+    "he": [
+      "חממו תנור ל-160 מעלות עם מאוורר. שמנו שתי תבניות עגולות בקוטר 20 ס\"מ.",
+      "קצצו 14 אוריאו לחתיכות קטנות והניחו בצד.",
+      "בקערה, נפו יחד קמח, קורנפלור, סודה לשתייה, אבקת אפייה ומלח.",
+      "בקערה אחרת, ערבבו חמאה, שמן וסוכר במיקסר למשך 2 דקות עד לקבלת תערובת אווררית.",
+      "הוסיפו ביצים אחת אחת, ערבבו היטב אחרי כל הוספה.",
+      "הוסיפו וניל, חומץ וחצי כוס חלב חמוץ. ערבבו עד לשילוב.",
+      "קפלו בעדינות ביד חצי מתערובת הקמח, אחר כך שאר החלב החמוץ, ולבסוף שאר הקמח. אל תערבבו יותר מדי.",
+      "קפלו פנימה את האוריאו הקצוץ. חלקו את הבצק בין התבניות ואפו 33 דקות עד שקיסם יוצא נקי.",
+      "טחנו 14 אוריאו במעבד מזון עד לקבלת פירורים דקים.",
+      "הקציפו חמאה, אבקת סוכר, וניל וחלב למשך 10 דקות עד לקבלת קרם אוורירי. קפלו פנימה את פירורי האוריאו.",
+      "הניחו שכבה ראשונה על צלחת הגשה. מרחו קרם מעל ופזרו 3 אוריאו מרוסקות.",
+      "הניחו שכבה שנייה וציפו את כל העוגה בקרם. הזריקו מעגלים מעל ודחסו פירורי אוריאו בצדדים. קשטו באוריאו שלמות."
+    ]
+  },
+  "tips": {
+    "en": "Use gram measurements for best results. Make sure all ingredients are at room temperature before starting. Don't overmix the batter to keep the cake light and fluffy. Store covered in the refrigerator for up to 5 days.",
+    "he": "השתמשו במדידות גרם לתוצאות מיטביות. ודאו שכל המצרכים בטמפרטורת החדר לפני ההתחלה. אל תערבבו יותר מדי את הבצק כדי לשמור על העוגה אווריריות. שמרו בכיסוי במקרר עד 5 ימים."
+  }
+}

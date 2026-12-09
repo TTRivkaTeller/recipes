@@ -1,0 +1,80 @@
+{
+  "id": "bagels",
+  "category": "baking",
+  "dateAdded": "2025-10-01",
+  "title": {
+    "en": "Bagels",
+    "he": "בייגלס"
+  },
+  "description": {
+    "en": "Homemade bagels with the classic boil-then-bake method!",
+    "he": "בייגלס ביתיים בשיטה הקלאסית של הרתחה ואפייה!"
+  },
+  "time": {
+    "en": "2 hours",
+    "he": "שעתיים"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 12 bagels",
+    "he": "12 בייגלס"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "4 cups warm water",
+          "2½ teaspoons yeast",
+          "4 tablespoons sugar",
+          "2 tablespoons oil",
+          "12 cups 80% spelt flour",
+          "2 tablespoons salt"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "4 כוסות מים חמימים",
+          "2 וחצי כפיות שמרים",
+          "4 כפות סוכר",
+          "2 כפות שמן",
+          "12 כוסות קמח כוסמין 80%",
+          "2 כפות מלח"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Mix warm water, yeast, and 1 teaspoon sugar. Let rest for 5 minutes until foamy.",
+      "In a large bowl, combine flour, remaining sugar, and salt. Make a well in the center.",
+      "Add yeast mixture and oil. Knead until smooth and elastic, about 10 minutes.",
+      "Cover and let rise for 1 hour until doubled in size.",
+      "Shape into bagels.",
+      "Let rise for another 30 minutes.",
+      "Boil water with 1 tablespoon sugar. Add bagels for 30 seconds per side. Add toppings.",
+      "Bake at 250°C (480°F) for 15-20 minutes."
+    ],
+    "he": [
+      "ערבבו מים חמימים, שמרים וכפית סוכר. הניחו 5 דקות עד להופעת קצף.",
+      "בקערה גדולה, ערבבו קמח, יתרת הסוכר ומלח. צרו גומה במרכז.",
+      "הוסיפו תערובת שמרים ושמן. לושו עד ליצירת בצק חלק וגמיש, כ-10 דקות.",
+      "כסו והניחו לתפיחה שעה עד להכפלת הנפח.",
+      "עצבו לבייגלס.",
+      "הניחו לתפיחה נוספת חצי שעה.",
+      "הרתיחו מים עם כף סוכר. הוסיפו בייגלס ל-30 שניות מכל צד. הוסיפו תוספות.",
+      "אפו ב-250 מעלות צלזיוס למשך 15-20 דקות."
+    ]
+  },
+  "tips": {
+    "en": "You can add sesame seeds, poppy seeds, or garlic on the bagels before baking.",
+    "he": "ניתן להוסיף שומשום, פרג או שום על הבייגלס לפני האפייה."
+  }
+}

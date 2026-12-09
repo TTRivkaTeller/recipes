@@ -1,0 +1,74 @@
+{
+  "id": "classic-chicken-soup",
+  "category": "mains",
+  "dateAdded": "2025-07-04",
+  "title": {
+    "en": "Classic Chicken Soup",
+    "he": "מרק עוף קלאסי"
+  },
+  "description": {
+    "en": "Comforting homemade chicken soup that's perfect for any season!",
+    "he": "מרק עוף ביתי מנחם שמושלם לכל עונה!"
+  },
+  "time": {
+    "en": "4.5 hours",
+    "he": "4.5 שעות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6-8",
+    "he": "6-8 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "5 chicken wings or half a package of chicken bones",
+          "4-5 carrots, peeled and sliced thick",
+          "2 celery stalks with leaves, cut into large pieces",
+          "2 onions, quartered",
+          "1 sweet potato, halved",
+          "1 tablespoon salt",
+          "Cold water to cover"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "5 כנפי עוף או חצי חבילת עצמות עוף",
+          "4-5 גזרים קלופים וחתוכים לעיגולים עבים",
+          "2 גבעולי סלרי עם עלים, חתוכים לחתיכות גדולות",
+          "2 בצלים חתוכים לרבעים",
+          "1 בטטה חתוכה לחצאים",
+          "1 כף מלח",
+          "מים קרים לכיסוי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Place all ingredients in a large pot.",
+      "Cover with cold water.",
+      "Bring to a boil over high heat.",
+      "Reduce heat and simmer gently for at least 4 hours."
+    ],
+    "he": [
+      "הניחו את כל המצרכים בסיר גדול.",
+      "כסו במים קרים.",
+      "הביאו לרתיחה על אש גבוהה.",
+      "הנמיכו את האש ובשלו על אש קטנה לפחות 4 שעות."
+    ]
+  },
+  "tips": {
+    "en": "For the clearest broth, start with cold water and simmer gently without boiling. You can add noodles or rice when serving. The soup keeps well in the refrigerator for up to 3 days and can be frozen for up to 3 months.",
+    "he": "למרק הכי צלול, התחילו עם מים קרים ובשלו בעדינות בלי רתיחה חזקה. ניתן להוסיף אטריות או אורז בעת ההגשה. המרק נשמר במקרר עד 3 ימים וניתן להקפיא עד 3 חודשים."
+  }
+}

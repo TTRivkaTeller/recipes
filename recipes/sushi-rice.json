@@ -1,0 +1,74 @@
+{
+  "id": "sushi-rice",
+  "category": "sides",
+  "dateAdded": "2025-07-25",
+  "title": {
+    "en": "Simple Sushi Rice",
+    "he": "אורז סושי פשוט"
+  },
+  "description": {
+    "en": "Perfect sushi rice with the right balance of sweetness and acidity!",
+    "he": "אורז סושי מושלם עם איזון נכון של מתיקות וחומציות!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 4-6",
+    "he": "4-6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 cups short-grain Japanese rice",
+          "2.5 cups water",
+          "1/3 cup rice vinegar",
+          "3 tablespoons sugar",
+          "1 teaspoon salt"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כוסות אורז יפני קצר גרגיר",
+          "2.5 כוסות מים",
+          "1/3 כוס חומץ אורז",
+          "3 כפות סוכר",
+          "1 כפית מלח"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Rinse rice in cold water until water runs clear, about 5-6 rinses.",
+      "Cook rice with water in a covered pot - bring to boil, reduce heat to low and simmer covered for 18 minutes.",
+      "Remove from heat and let stand 10 minutes without opening the lid.",
+      "In a small bowl, mix rice vinegar, sugar, and salt until sugar dissolves.",
+      "Transfer rice to a large bowl and gently fold in the vinegar mixture.",
+      "Cool to room temperature before using for sushi."
+    ],
+    "he": [
+      "שטפו את האורז במים קרים עד שהמים צלולים, כ-5-6 שטיפות.",
+      "בשלו את האורז עם המים בסיר עם מכסה - הביאו לרתיחה, הנמיכו אש וכסו למשך 18 דקות.",
+      "הסירו מהאש והניחו לעמוד 10 דקות ללא פתיחת המכסה.",
+      "בקערה קטנה, ערבבו חומץ אורז, סוכר ומלח עד שהסוכר נמס.",
+      "העבירו את האורז לקערה גדולה וערבבו עם תערובת החומץ בעדינות.",
+      "הניחו להתקרר לטמפרטורת החדר לפני השימוש לסושי."
+    ]
+  },
+  "tips": {
+    "en": "Use short-grain Japanese rice for best results. The rice should be sticky but not mushy. Fan the rice while mixing to help it cool and achieve the right texture.",
+    "he": "השתמשו באורז יפני קצר גרגיר לתוצאות מיטביות. האורז צריך להיות דביק אך לא רך מדי. ערבבו את האורז תוך כדי מנפחים כדי לעזור לו להתקרר ולהשיג את המרקם הנכון."
+  }
+}

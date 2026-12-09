@@ -1,0 +1,74 @@
+{
+  "id": "powdered-sugar-cookies",
+  "category": "baking",
+  "dateAdded": "2024-12-13",
+  "title": {
+    "en": "Easy Powdered Sugar Cookies",
+    "he": "עוגיות אבקת סוכר קלות"
+  },
+  "description": {
+    "en": "Simple, delicious cookies made with powdered sugar - no margarine needed!",
+    "he": "עוגיות פשוטות וטעימות עם אבקת סוכר - ללא מרגרינה!"
+  },
+  "time": {
+    "en": "20 min",
+    "he": "20 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 24 cookies",
+    "he": "24 עוגיות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 cups all-purpose flour",
+          "1 cup powdered sugar",
+          "1/2 cup vegetable oil",
+          "1/4 teaspoon salt",
+          "1 teaspoon vanilla extract"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כוסות קמח לבן",
+          "1 כוס אבקת סוכר",
+          "1/2 כוס שמן צמחי",
+          "1/4 כפית מלח",
+          "1 כפית תמצית וניל"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 175°C (350°F).",
+      "Mix all ingredients in a bowl until a soft dough forms.",
+      "Form small balls from the dough and place them on a baking sheet.",
+      "Flatten each ball slightly with a fork.",
+      "Bake for 10-12 minutes or until edges are lightly golden.",
+      "Let cool before serving."
+    ],
+    "he": [
+      "חממו תנור ל-175 מעלות צלזיוס (350 מעלות פרנהייט).",
+      "ערבבו את כל המצרכים בקערה עד שנוצר בצק רך.",
+      "צרו כדורים קטנים מהבצק והניחו אותם על תבנית אפייה.",
+      "שטחו מעט כל כדור בעזרת מזלג.",
+      "אפו במשך 10-12 דקות או עד שהשוליים מזהיבים קלות.",
+      "הניחו להתקרר לפני ההגשה."
+    ]
+  },
+  "tips": {
+    "en": "These cookies might be more crumbly than usual due to the absence of binding ingredients like eggs. Store in an airtight container for up to a week.",
+    "he": "עוגיות אלו עשויות להיות פריכות יותר מהרגיל בגלל היעדר חומר מקשר כמו ביצים. שמרו בכלי אטום עד שבוע."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "easy-spicy-maple-wings",
+  "category": "mains",
+  "dateAdded": "2025-01-10",
+  "title": {
+    "en": "Easy Spicy Maple Wings",
+    "he": "כנפיים חריפות במייפל - הכי קל שיש"
+  },
+  "description": {
+    "en": "Super easy one-pan spicy wings - just pour and bake!",
+    "he": "כנפיים חריפות בתבנית אחת - פשוט שופכים ואופים!"
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Very Easy",
+    "he": "קל מאוד"
+  },
+  "makes": {
+    "en": "Serves 4",
+    "he": "4 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2.6 lbs (1.2kg) chicken wings",
+          "⅓ cup (75ml) olive oil",
+          "Salt and black pepper",
+          "2 teaspoons dried parsley",
+          "3 tablespoons paprika",
+          "⅓ cup (75ml) hot sauce (e.g. sriracha)",
+          "20 cloves garlic, peeled (or 4 tablespoons minced garlic)",
+          "3 tablespoons bottled lemon juice",
+          "1½ teaspoons maple syrup"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "1.2 ק\"ג כנפי עוף",
+          "75 מ\"ל (1/3 כוס) שמן זית",
+          "מלח ופלפל שחור",
+          "2 כפיות פטרוזיליה מיובשת",
+          "3 כפות פפריקה",
+          "75 מ\"ל (1/3 כוס) רוטב חריף (למשל סריראצ'ה)",
+          "20 שיני שום קלופות (או 4 כפות שום כתוש מוכן)",
+          "3 כפות מיץ לימון מבקבוק",
+          "1.5 כפית סירופ מייפל"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Preheat oven to 400°F (200°C).",
+      "Arrange chicken wings in a large baking pan.",
+      "Pour all remaining ingredients over the wings.",
+      "Mix everything in the pan until wings are well coated.",
+      "Bake for 35-40 minutes, turning once halfway through.",
+      "Check that chicken is fully cooked before serving."
+    ],
+    "he": [
+      "מחממים תנור ל-200 מעלות צלזיוס.",
+      "מסדרים את הכנפיים בתבנית אפייה גדולה.",
+      "שופכים מעל את כל שאר המצרכים.",
+      "מערבבים הכל בתבנית עד שהכנפיים מצופות היטב.",
+      "אופים 35-40 דקות, הופכים פעם אחת באמצע.",
+      "בודקים שהעוף מוכן לפני ההגשה."
+    ]
+  },
+  "tips": {
+    "en": "If you prefer less spicy wings, reduce the amount of hot sauce. For extra crispy wings, you can broil them for the last 2-3 minutes, watching carefully to prevent burning.",
+    "he": "אם אוהבים פחות חריף, אפשר להשתמש בפחות רוטב חריף. לכנפיים פריכות במיוחד, אפשר להעביר לגריל עליון 2-3 דקות אחרונות, תוך השגחה למניעת שריפה."
+  }
+}

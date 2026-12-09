@@ -1,0 +1,76 @@
+{
+  "id": "rustic-bread",
+  "category": "baking",
+  "dateAdded": "2025-01-19",
+  "title": {
+    "en": "Easy No-Knead Rustic Bread",
+    "he": "לחם כפרי קל ללא לישה"
+  },
+  "description": {
+    "en": "Simple, rustic bread that requires no kneading - perfect for beginners!",
+    "he": "לחם כפרי פשוט שלא דורש לישה - מושלם למתחילים!"
+  },
+  "time": {
+    "en": "2 hours 10 min",
+    "he": "שעתיים ו-10 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Makes 10 slices",
+    "he": "10 פרוסות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "4-5 cups 80% spelt flour",
+          "1½ teaspoons salt",
+          "2 teaspoons granulated sugar",
+          "1 tablespoon instant yeast",
+          "2 cups warm water"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "4-5 כוסות קמח כוסמין 80%",
+          "1½ כפיות מלח",
+          "2 כפיות סוכר",
+          "1 כף שמרים יבשים",
+          "2 כוסות מים פושרים"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "In a large bowl, add the flour, salt, sugar, and yeast. Whisk to combine.",
+      "Add the water and mix with a rubber spatula or wooden spoon until the ingredients form a shaggy, sticky ball and no dry streaks remain.",
+      "Cover the bowl and let the dough rise until doubled, about 1 to 1½ hours.",
+      "Preheat oven to 425°F (220°C). Generously grease a 9-inch pie plate or 8½-by-4½-inch loaf pan.",
+      "Scrape the dough from the bowl sides, form into a rough ball. With greased hands, shape into a circle (or rectangle for loaf pan).",
+      "Let the dough rest uncovered for 15-20 minutes until slightly puffy.",
+      "Bake for 15 minutes, then reduce heat to 375°F (190°C) and continue baking for 15-20 minutes until golden."
+    ],
+    "he": [
+      "בקערה גדולה, ערבבו קמח, מלח, סוכר ושמרים.",
+      "הוסיפו את המים וערבבו עם כף עץ או מרית עד שנוצר בצק דביק ולא נשאר קמח יבש.",
+      "כסו את הקערה והניחו לבצק לתפוח עד להכפלת הנפח, כשעה עד שעה וחצי.",
+      "חממו תנור ל-220 מעלות צלזיוס. שמנו היטב תבנית פאי בקוטר 23 ס\"מ או תבנית אינגליש קייק.",
+      "גרדו את הבצק מדפנות הקערה למרכז. שמנו את הידיים וצרו צורת כיכר עגולה (או מלבנית לתבנית אינגליש קייק).",
+      "הניחו לנוח ללא כיסוי 15-20 דקות עד שתופח מעט.",
+      "אפו 15 דקות, הורידו את החום ל-190 מעלות והמשיכו לאפות 15-20 דקות נוספות עד להזהבה."
+    ]
+  },
+  "tips": {
+    "en": "The dough will be sticky - that's normal! You can dust your hands with flour when shaping the loaf. For a crispier crust, place a pan with water on the bottom rack while baking.",
+    "he": "הבצק יהיה דביק - זה נורמלי! אפשר לקמח את הידיים בזמן עיצוב הכיכר. לקראסט פריך יותר, הניחו תבנית עם מים בתחתית התנור בזמן האפייה."
+  }
+}

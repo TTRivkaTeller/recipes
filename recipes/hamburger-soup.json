@@ -1,0 +1,96 @@
+{
+  "id": "hamburger-soup",
+  "category": "mains",
+  "dateAdded": "2025-01-21",
+  "title": {
+    "en": "Hamburger Soup",
+    "he": "מרק המבורגר"
+  },
+  "description": {
+    "en": "A hearty and warming soup loaded with ground beef and vegetables!",
+    "he": "מרק מחמם ומשביע עם בשר טחון וירקות!"
+  },
+  "time": {
+    "en": "60 min",
+    "he": "60 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "Serves 6",
+    "he": "6 מנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 teaspoons olive oil",
+          "1/2 cup finely diced onion",
+          "2 carrots, cut into cubes",
+          "2 celery stalks, thinly sliced",
+          "1/2 kg lean ground beef",
+          "2 cloves garlic, minced",
+          "Salt and pepper to taste",
+          "1 can (400g) diced tomatoes",
+          "1 can (225g) tomato sauce",
+          "1 teaspoon Italian seasoning (or 1/3 tsp each: dried garlic powder, dried oregano, dried basil)",
+          "1.5 liters water",
+          "1 large potato, cubed (or 1 cup small pasta shapes like orzo or small shells)",
+          "1/2 cup frozen corn",
+          "1/2 cup green beans",
+          "2 teaspoons dried parsley"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כפיות שמן זית",
+          "1/2 כוס בצל קצוץ דק",
+          "2 גזרים חתוכים לקוביות",
+          "2 גבעולי סלרי פרוסים דק",
+          "1/2 קילו בשר טחון רזה",
+          "2 שיני שום כתושות",
+          "מלח ופלפל לפי הטעם",
+          "1 קופסה (400 גרם) עגבניות חתוכות",
+          "1 קופסה (225 גרם) רסק עגבניות",
+          "1 כפית תיבול איטלקי (או 1/3 כפית מכל אחד: אבקת שום מיובשת, אורגנו מיובש, בזיליקום מיובש)",
+          "1.5 ליטר מים",
+          "1 תפוח אדמה גדול חתוך לקוביות (או 1 כוס פסטה קטנה כמו אורזו או צדפים קטנים)",
+          "1/2 כוס תירס קפוא",
+          "1/2 כוס שעועית ירוקה חתוכה",
+          "2 כפיות פטרוזיליה מיובשת"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat olive oil in a large pot over medium-high heat. Add onion, carrots, and celery.",
+      "Cook for 5-6 minutes until vegetables are softened.",
+      "Add ground beef, season with salt and pepper. Cook while breaking up the meat until browned.",
+      "Add garlic and cook for another 30 seconds.",
+      "Add tomatoes, sauce, seasoning, and water. If using potatoes, add them now. If using pasta, wait until step 6.",
+      "If using potatoes, cook for 25-30 minutes until tender. If using pasta, add it now and cook according to package instructions (usually 8-10 minutes). Adjust seasoning.",
+      "Add corn and green beans, cook for 5 more minutes. Sprinkle with dried parsley and serve."
+    ],
+    "he": [
+      "חממו שמן זית בסיר גדול על אש בינונית-גבוהה. הוסיפו בצל, גזר וסלרי.",
+      "בשלו 5-6 דקות עד שהירקות מתרככים.",
+      "הוסיפו את הבשר הטחון, תבלו במלח ופלפל. בשלו תוך פירור הבשר עד שמשתחם.",
+      "הוסיפו שום ובשלו עוד 30 שניות.",
+      "הוסיפו עגבניות, רסק, תיבול ומים. אם משתמשים בתפוחי אדמה, הוסיפו אותם עכשיו. אם משתמשים בפסטה, המתינו לשלב 6.",
+      "אם השתמשתם בתפוחי אדמה, בשלו 25-30 דקות עד שמתרככים. אם משתמשים בפסטה, הוסיפו אותה עכשיו ובשלו לפי הוראות היצרן (בדרך כלל 8-10 דקות). תקנו תיבול.",
+      "הוסיפו תירס ושעועית, בשלו 5 דקות נוספות. פזרו פטרוזיליה מיובשת והגישו."
+    ]
+  },
+  "tips": {
+    "en": "You can make this soup ahead and store it in the fridge for up to 3 days. The flavors actually get better the next day! If using pasta and planning to store leftovers, consider cooking and storing the pasta separately to prevent it from becoming too soft.",
+    "he": "אפשר להכין את המרק מראש ולשמור במקרר עד 3 ימים. הטעמים אפילו משתבחים ביום שאחרי! אם משתמשים בפסטה ומתכננים לשמור שאריות, כדאי לבשל ולאחסן את הפסטה בנפרד כדי למנוע ממנה להתרכך מדי."
+  }
+}
