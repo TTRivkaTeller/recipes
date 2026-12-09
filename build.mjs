@@ -50,7 +50,7 @@ function page({ title, description, body, bodyClass = '' }) {
 <html lang="en" dir="ltr" data-lang="en">
 <head>
 <meta charset="utf-8">
-<script>var p=location.pathname;if(p.slice(-1)!=='/'&&p.split('/').pop().indexOf('.')<0)location.replace(p+'/'+location.search+location.hash)</script>
+<script>var p=location.pathname;if(location.hostname.slice(-10)==='github.io'&&p.slice(-1)!=='/'&&p.split('/').pop().indexOf('.')<0)location.replace(p+'/'+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
