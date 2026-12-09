@@ -621,3 +621,32 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .foot { grid-template-columns: 1fr 1fr; column-gap: 56px; }
   .foot-copy { grid-column: 1 / -1; }
 }
+
+/* ---------- titles side by side: English block left, Hebrew block right ---------- */
+.lp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 28px; align-items: start; }
+.lp-he .lp-title { font-size: 1em; }
+.hello .lp-title, .desk-hello .lp-title, .hello .lp-he .lp-title, .desk-hello .lp-he .lp-title { font-size: clamp(24px, 4.2vw, 42px); }
+.lp-recipe .lp-title, .lp-recipe .lp-he .lp-title { font-size: clamp(24px, 4.4vw, 44px); }
+.lp-list .lp-title, .lp-list .lp-he .lp-title { font-size: clamp(28px, 4.6vw, 42px); }
+.hello .lp-desc, .desk-hello .lp-desc, .lp-recipe .lp-desc { font-size: clamp(15px, 1.6vw, 18px); }
+@media (max-width: 480px) { .lp { column-gap: 16px; } }
+@media print { .lp-recipe .lp-title, .lp-recipe .lp-he .lp-title { font-size: 19pt; } }
+/* phones: English block, then the Hebrew block under it (right-aligned); side by side from tablet width */
+@media (max-width: 639px) {
+  .lp { grid-template-columns: minmax(0, 1fr); row-gap: 10px; }
+  .hello .lp-title, .desk-hello .lp-title { font-size: 30px; }
+  .hello .lp-he .lp-title, .desk-hello .lp-he .lp-title { font-size: 27px; }
+  .lp-recipe .lp-title { font-size: 32px; }
+  .lp-recipe .lp-he .lp-title { font-size: 28px; }
+  .lp-list .lp-title { font-size: 30px; }
+  .lp-list .lp-he .lp-title { font-size: 27px; }
+  .lp-list { row-gap: 0; }
+  .hello .lp-desc, .lp-recipe .lp-desc { font-size: 17px; }
+}
+@media (min-width: 640px) {
+  .lp-he .lp-title { font-size: 0.9em !important; }
+  .lp-he .lp-title { font-size: inherit; }
+  .hello .lp-he .lp-title, .desk-hello .lp-he .lp-title { font-size: clamp(22px, 3.8vw, 38px) !important; }
+  .lp-recipe .lp-he .lp-title { font-size: clamp(22px, 3.9vw, 39px) !important; }
+  .lp-list .lp-he .lp-title { font-size: clamp(25px, 4.1vw, 38px) !important; }
+}
