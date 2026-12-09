@@ -815,3 +815,20 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .desk-tools { gap: 10px; }
 }
 .desk-grid[data-view="grid"] .tile { aspect-ratio: 4 / 3; }
+
+/* phones too: English and Hebrew titles and descriptions side by side, same rows as desktop */
+@media (max-width: 639px) {
+  .lp { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 14px; row-gap: 6px; }
+  .lp .lp-t-en { grid-column: 1; grid-row: 1; }
+  .lp .lp-t-he { grid-column: 2; grid-row: 1; margin-top: 0; text-align: right; align-self: baseline; }
+  .lp .lp-d-en { grid-column: 1; grid-row: 2; }
+  .lp .lp-d-he { grid-column: 2; grid-row: 2; text-align: right; }
+  .lp .lp-t-en { align-self: baseline; }
+  .lp-recipe .lp-t-en { font-size: 25px; line-height: 1.12; }
+  .lp-recipe .lp-t-he { font-size: 23px; line-height: 1.12; }
+  .lp-recipe .lp-desc, .lp .lp-desc { font-size: 14.5px; line-height: 1.4; }
+  .lp.tag-only .lp-title { font-size: 16px !important; line-height: 1.3; }
+}
+.eyebrow { display: block; }
+.eyebrow .bi { display: flex; justify-content: space-between; width: 100%; }
+.eyebrow .bi .t-he { margin-left: auto; text-align: right; }
