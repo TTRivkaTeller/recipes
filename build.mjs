@@ -109,11 +109,18 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
 ${body}
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p><b>${bi(SITE_NAME)}</b> · ${bi(TAGLINE)}</p>
-    <p class="small t-en">These recipes have been collected and adapted over time from family, friends, cookbooks and websites. We may not remember every original source, but we're grateful to everyone who has shared them.</p>
-    <p class="small t-he" dir="rtl">מתכונים אלה נאספו ועובדו במשך הזמן ממשפחה, חברים, ספרי בישול ואתרי אינטרנט. למרות שאיננו זוכרים את כל המקורות, אנו מודים לכל מי ששיתף אותם.</p>
-    <p class="small">© ${new Date().getFullYear()} Rivka Teller et al.</p>
+  <div class="wrap foot">
+    <div class="foot-en" lang="en" dir="ltr">
+      <p class="foot-name">${esc(SITE_NAME.en)}</p>
+      <p class="foot-tag">${esc(TAGLINE.en)}</p>
+      <p class="small">These recipes have been collected and adapted over time from family, friends, cookbooks and websites. We may not remember every original source, but we're grateful to everyone who has shared them.</p>
+    </div>
+    <div class="foot-he" lang="he" dir="rtl">
+      <p class="foot-name">${esc(SITE_NAME.he)}</p>
+      <p class="foot-tag">${esc(TAGLINE.he)}</p>
+      <p class="small">מתכונים אלה נאספו ועובדו במשך הזמן ממשפחה, חברים, ספרי בישול ואתרי אינטרנט. למרות שאיננו זוכרים את כל המקורות, אנו מודים לכל מי ששיתף אותם.</p>
+    </div>
+    <p class="foot-copy small">© ${new Date().getFullYear()} Rivka Teller et al.</p>
   </div>
 </footer>
 <script src="assets/app.js?v=${VERSION}" defer></script>
