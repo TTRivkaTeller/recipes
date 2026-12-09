@@ -241,3 +241,15 @@ html[dir="rtl"] .row-go svg, html[dir="rtl"] .back-btn svg { transform: scaleX(-
   .print-foot { display: block; margin-top: 16px; padding-top: 6px; border-top: 1px solid #DDD; font-size: 9pt; color: #777; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* ---------- desktop polish: show more on one screen, no sideways scrolling ---------- */
+@media (min-width: 900px) {
+  .feature .tile.big { aspect-ratio: 16 / 6.5; }
+  .tile.hero { aspect-ratio: auto; height: 170px; }
+  .tile.hero svg { width: 76px; height: 76px; }
+  .recipe-hero { padding-top: 16px; }
+  .back-btn { top: 28px; }
+  .scroller { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); overflow: visible; margin: 0; padding: 12px 0 6px; gap: 16px; scroll-snap-type: none; }
+  .scroller .card { flex: none; }
+}
+@media (min-width: 1280px) { .wrap, .recipe-hero { max-width: 1240px; } }
