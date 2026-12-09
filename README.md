@@ -7,7 +7,8 @@ Recipes kids love to make and eat — in English and Hebrew.
 ## How it works
 
 - Every recipe is one file in the [`recipes/`](recipes) folder, e.g. `recipes/sprinkle-cookies.json`.
-- When anything changes on `main`, GitHub builds the website automatically (see the **Actions** tab) and publishes it a minute or two later.
+- When anything changes on `main`, GitHub builds the website automatically (see the **Actions** tab) and saves the finished site to the `gh-pages` branch. GitHub Pages publishes that branch a minute or two later.
+- In **Settings → Pages**, the source must be **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**.
 - The site itself is made by `build.mjs` from those files, plus `assets/styles.css` (the look) and `assets/app.js` (search, language switch, ×½/×2/×3 amounts, rares, print and share).
 
 ## Add a new recipe

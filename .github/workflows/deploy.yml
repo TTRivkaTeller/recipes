@@ -1,16 +1,15 @@
-name: Build and publish the site
+name: Build the site
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
+# Needs to save the finished site to the gh-pages branch
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages
+  group: build-site
   cancel-in-progress: true
 
 jobs:
@@ -23,16 +22,11 @@ jobs:
           node-version: 20
       - name: Check the site script for mistakes
         run: node --check assets/app.js
-      - run: node build.mjs
-      - uses: actions/upload-pages-artifact@v3
+      - name: Build the site
+        run: node build.mjs
+      - name: Save the finished site to the gh-pages branch
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          path: _site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          folder: _site
+          branch: gh-pages
+          clean: true
