@@ -16,7 +16,7 @@ const ICON = {
   baking: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg>',
   mains: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg>',
   sides: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg>',
-  logo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg>',
+  logo: '<svg viewBox="0 -1.5 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
@@ -65,9 +65,9 @@ function page({ title, description, body, bodyClass = '' }) {
 <meta property="og:description" content="${esc(description)}">
 <meta name="theme-color" content="#FF5C8A">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=${VERSION}">
+<link rel="icon" href="assets/favicon.ico?v=${VERSION}" sizes="any">
+<link rel="icon" href="assets/favicon.svg?v=${VERSION}" type="image/svg+xml">
 <link rel="preload" href="assets/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 <!-- MailerLite Universal (newsletter sign-up form, set up in MailerLite) -->
@@ -390,9 +390,9 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
   background_color: '#FFFFFF',
   theme_color: '#FF5C8A',
   icons: [
-    { src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-    { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-    { src: 'assets/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+    { src: `assets/icon-192.png?v=${VERSION}`, sizes: '192x192', type: 'image/png', purpose: 'any' },
+    { src: `assets/icon-512.png?v=${VERSION}`, sizes: '512x512', type: 'image/png', purpose: 'any' },
+    { src: `assets/icon-maskable-512.png?v=${VERSION}`, sizes: '512x512', type: 'image/png', purpose: 'maskable' },
   ],
 }, null, 2));
 
