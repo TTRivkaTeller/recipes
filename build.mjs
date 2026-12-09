@@ -196,7 +196,7 @@ function home() {
       <h2>${bi({ en: 'How long?', he: 'כמה זמן?' })}</h2>
       ${times.map(([k, l]) => `<label class="f-check"><input type="checkbox" data-f-time="${k}"><span class="box" aria-hidden="true"></span>${bi(l)}</label>`).join('\n      ')}
     </div>
-    <button type="button" class="f-fav" data-f-fav aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
+    <button type="button" class="f-fav" data-f-fav hidden aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
   </aside>
   <div class="desk-main">
     ${pairBlock(TAGLINE, null, 'h1', 'desk-hello tag-only')}

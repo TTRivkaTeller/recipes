@@ -753,3 +753,4 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 }
 .desk-main > .view-toggle { display: flex; width: max-content; margin: 0 0 14px auto; }
 [data-view="list"] .card { min-height: 84px; }
+.f-fav[hidden] { display: none !important; }
