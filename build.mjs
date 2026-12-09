@@ -26,7 +26,6 @@ const ICON = {
   share: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
-  dice: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="9" cy="15" r="1"/></svg>',
 };
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -158,7 +157,6 @@ function home() {
       <div class="cats">
         ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}.html">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
       </div>
-      <button class="surprise" type="button" data-surprise>${ICON.dice}${bi({ en: 'Surprise me!', he: 'תפתיעו אותי!' })}</button>
     </div>
   </div>
 

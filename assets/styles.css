@@ -96,9 +96,6 @@ html[data-lang="he"] .t-en, html[data-lang="he"] .x-en, html[data-lang="he"] .on
 .cat svg { width: 30px; height: 30px; stroke-width: 1.8; }
 .cat b { font-size: 17px; font-weight: 700; line-height: 1.15; }
 .cat small { font-size: 13px; color: var(--muted); }
-.surprise { height: 54px; border: none; border-radius: 27px; background: var(--purple); color: #FFFFFF; font-size: 18px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 4px 0 #5A3FD6; }
-.surprise:hover { filter: brightness(1.05); }
-.surprise:active { transform: translateY(3px); box-shadow: 0 1px 0 #5A3FD6; }
 .shelf { margin-top: 30px; }
 .shelf-head { display: flex; align-items: baseline; justify-content: space-between; }
 .shelf h2, .recent h2 { font-size: 23px; }

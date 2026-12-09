@@ -29,7 +29,7 @@
   });
   (function () { var s = document.getElementById('search'); if (s) s.placeholder = s.dataset['ph' + (lang() === 'he' ? 'He' : 'En')]; })();
 
-  /* ---------- recipe index (for search, favourites, surprise) ---------- */
+  /* ---------- recipe index (for search and favourites) ---------- */
   var indexPromise = null;
   function getIndex() {
     if (!indexPromise) indexPromise = fetch('search.json').then(function (r) { return r.json(); }).catch(function () { return []; });
@@ -104,13 +104,6 @@
     document.addEventListener('click', function (e) { if (!e.target.closest('.search')) box.hidden = true; });
     input.addEventListener('focus', function () { if (input.value) runSearch(input.value); });
   }
-
-  /* ---------- surprise me ---------- */
-  document.querySelectorAll('[data-surprise]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      getIndex().then(function (idx) { if (idx.length) location.href = idx[Math.floor(Math.random() * idx.length)].id + '.html'; });
-    });
-  });
 
   /* ---------- favourites ---------- */
   function favs() { return store.get('favourites', []); }
