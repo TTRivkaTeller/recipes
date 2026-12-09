@@ -259,4 +259,8 @@
       if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { toast(lang() === 'he' ? 'הקישור הועתק' : 'Link copied!'); });
     });
   });
+  /* ---------- installable app + works offline ---------- */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
 })();
