@@ -32,6 +32,11 @@ const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').r
 // Text in both languages; CSS shows the one that matches the chosen language.
 // every label shows both languages together: English, then Hebrew
 const bi = (o) => `<span class="bi"><span class="t-en" lang="en">${esc(o.en)}</span><span class="t-he" lang="he" dir="rtl">${esc(o.he)}</span></span>`;
+// a title with its description: English block, then the Hebrew block under it (right to left), titles equally bold
+const pairBlock = (title, desc, tag = 'h1', cls = '') => `<div class="lp ${cls}">
+  <div class="lp-en" lang="en" dir="ltr"><${tag} class="lp-title">${esc(title.en)}</${tag}>${desc?.en ? `<p class="lp-desc">${esc(desc.en)}</p>` : ''}</div>
+  <div class="lp-he" lang="he" dir="rtl"><p class="lp-title">${esc(title.he)}</p>${desc?.he ? `<p class="lp-desc">${esc(desc.he)}</p>` : ''}</div>
+</div>`;
 const enT = (o) => `<span class="t-en" lang="en">${esc(o.en)}</span>`;
 // The opposite pairing: shows the other language (used for small subtitles).
 const biAlt = (o) => `<span lang="he" dir="rtl">${esc(o.he)}</span>`;
@@ -85,7 +90,7 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
     <div class="search" role="search">
         ${ICON.search}
         <input type="search" id="search" autocomplete="off" aria-label="Search recipes or ingredients"
-          placeholder="Search recipes or ingredients · חיפוש מתכון או מצרך">
+          placeholder="Search · חיפוש">
         <div class="search-results" id="search-results" hidden></div>
       </div>
     </div>
@@ -180,18 +185,7 @@ function home() {
     <button type="button" class="f-fav" data-f-fav aria-pressed="false">${ICON.heart}<span class="f-name">${bi({ en: 'My favourites', he: 'המועדפים שלי' })}</span></button>
   </aside>
   <div class="desk-main">
-    <div class="desk-hello">
-      <h1>${bi({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' })}</h1>
-      <p>${bi({ en: `${recipes.length} recipes kids love to make and eat`, he: `${recipes.length} מתכונים שילדים אוהבים להכין ולאכול` })}</p>
-    </div>
-    <a class="feature-row" href="${newest.id}">
-      ${tile(newest)}
-      <div class="feature-row-text">
-        <span class="pill-dark">${bi({ en: 'Newest', he: 'הכי חדש' })}</span>
-        <span class="feature-title">${bi(newest.title)}</span>
-        <span class="feature-desc">${bi(newest.description)}</span>
-      </div>
-    </a>
+    ${pairBlock({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' }, { en: `${recipes.length} recipes kids love to make and eat`, he: `${recipes.length} מתכונים שילדים אוהבים להכין ולאכול` }, 'h1', 'desk-hello')}
     <div class="desk-head"><h2 data-f-heading>${bi({ en: 'All recipes', he: 'כל המתכונים' })}</h2><span class="desk-count bi"><span class="t-en" lang="en"><b data-n>${recipes.length}</b> recipes</span><span class="t-he" lang="he" dir="rtl"><b data-n>${recipes.length}</b> מתכונים</span></span></div>
     <div class="desk-grid">${recipes.map(card).join('\n')}</div>
     <p class="desk-empty" data-f-empty hidden>${bi({ en: 'No recipes match. Try fewer filters.', he: 'אין מתכונים מתאימים. נסו פחות סינונים.' })}</p>
@@ -200,19 +194,10 @@ function home() {
   const body = desk + `
 <div class="wrap home home-mobile">
   <section class="hello">
-    <h1>${bi({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' })}</h1>
-    <p>${bi(TAGLINE)}</p>
+    ${pairBlock({ en: 'What are we cooking today?', he: 'מה מבשלים היום?' }, TAGLINE, 'h1')}
   </section>
 
   <div class="home-grid">
-    <a class="feature" href="${newest.id}">
-      ${tile(newest, 'big')}
-      <div class="feature-text">
-        <span class="pill-dark">${bi({ en: 'Newest', he: 'הכי חדש' })}</span>
-        <span class="feature-title">${bi(newest.title)}</span>
-        <span class="feature-desc">${bi(newest.description)}</span>
-      </div>
-    </a>
     <div class="side-col">
       <div class="cats">
         ${Object.entries(CATS).map(([k, c]) => `<a class="cat tint-${c.tint}" href="${k}">${ICON[k]}<b>${bi(c)}</b><small>${bi({ en: `${counts[k]} recipes`, he: `${counts[k]} מתכונים` })}</small></a>`).join('\n        ')}
@@ -245,7 +230,7 @@ function list(active) {
   const chips = [['all', { en: 'All', he: 'הכל' }, 'all-recipes'], ...Object.entries(CATS).map(([k, c]) => [k, c, `${k}`])];
   const body = `
 <div class="wrap list">
-  <h1>${bi(heading)}</h1>
+  ${pairBlock(heading, null, 'h1', 'lp-list')}
   <nav class="chips" aria-label="Categories">
     ${chips.map(([k, c, href]) => {
       const n = k === 'all' ? recipes.length : recipes.filter((r) => r.category === k).length;
@@ -323,26 +308,30 @@ function recipePage(r) {
   <div class="recipe-hero">
     ${tile(r, 'hero')}
     <a class="back-btn no-print" href="${r.category}" aria-label="Back">${ICON.back}</a>
+    <div class="hero-tools no-print">
+      <button type="button" class="tool tool-print" data-print aria-label="Print · הדפסה">${ICON.print}</button>
+      <button type="button" class="tool" data-share aria-label="Share · שיתוף">${ICON.share}</button>
+      <button type="button" class="tool fav" data-fav="${r.id}" aria-pressed="false" aria-label="Favourite · מועדף">${ICON.heart}</button>
+    </div>
   </div>
   <div class="wrap recipe-wrap">
-    <nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span><a href="${r.category}">${bi(c)}</a></nav>
+    <div class="crumb-row no-print">
+  <nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span><a href="${r.category}">${bi(c)}</a></nav>
+      <div class="actions">
+        <button type="button" class="btn-primary" data-print>${ICON.print}${bi({ en: 'Print', he: 'הדפסה' })}</button>
+        <button type="button" class="btn" data-share>${ICON.share}${bi({ en: 'Share', he: 'שיתוף' })}</button>
+        <button type="button" class="btn fav" data-fav="${r.id}" aria-pressed="false">${ICON.heart}${bi({ en: 'Favourite', he: 'מועדף' })}</button>
+      </div>
+    </div>
     <div class="recipe-top">
     <div class="side-tile no-print">${tile(r, 'side')}</div>
     <section class="intro">
       <a class="eyebrow" href="${r.category}">${bi(c)}</a>
-      <h1>${enT(r.title)}</h1>
-      <p class="sub-title">${biAlt(r.title)}</p>
-      <p class="desc" lang="en" dir="ltr">${esc(r.description?.en || '')}</p>
-      ${r.description?.he ? `<p class="desc desc-he" lang="he" dir="rtl">${esc(r.description.he)}</p>` : ''}
+      ${pairBlock(r.title, r.description, 'h1', 'lp-recipe')}
       <div class="facts">
         ${r.time?.en ? `<div class="fact tint-yellow">${ICON.clock}<span>${bi(r.time)}</span></div>` : ''}
         ${r.level?.en ? `<div class="fact tint-teal">${ICON.level}<span>${bi(r.level)}</span></div>` : ''}
         ${r.makes?.en ? `<div class="fact tint-pink">${ICON.makes}<span data-makes>${bi(r.makes)}</span></div>` : ''}
-      </div>
-      <div class="actions no-print">
-        <button type="button" class="btn-primary" data-print>${ICON.print}${bi({ en: 'Print', he: 'הדפסה' })}</button>
-        <button type="button" class="btn" data-share>${ICON.share}${bi({ en: 'Share', he: 'שיתוף' })}</button>
-        <button type="button" class="btn fav" data-fav="${r.id}" aria-pressed="false">${ICON.heart}${bi({ en: 'Favourite', he: 'מועדף' })}</button>
       </div>
     </section>
     </div>
@@ -378,7 +367,8 @@ write('all-recipes.html', list(null));
 for (const k of Object.keys(CATS)) write(`${k}.html`, list(k));
 for (const r of recipes) write(`${r.id}.html`, recipePage(r));
 write('search.json', JSON.stringify(searchIndex()));
-write('404.html', page({ title: 'Not found', description: '', body: `<div class="wrap list"><h1>${bi({ en: 'Oops — that page isn’t here', he: 'אופס — הדף הזה לא קיים' })}</h1><p><a href="index.html">${bi({ en: 'Back to all the recipes', he: 'חזרה לכל המתכונים' })}</a></p></div>` }));
+// a missing page can be at any depth, so it resolves its links from the site root
+write('404.html', page({ title: 'Not found', description: '', body: `<div class="wrap list notfound"><h1>${bi({ en: 'Oops — that page isn’t here', he: 'אופס — הדף הזה לא קיים' })}</h1><p><a href="./">${bi({ en: 'Back to all the recipes', he: 'חזרה לכל המתכונים' })}</a></p></div>` }).replace('<head>', '<head>\n<base href="/">'));
 if (fs.existsSync('CNAME')) fs.copyFileSync('CNAME', path.join(OUT, 'CNAME'));
 // ---------- installable app (Android: Chrome menu → Install app) + offline ----------
 fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({

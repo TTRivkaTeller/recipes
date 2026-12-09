@@ -474,3 +474,137 @@ h2 .bi .t-he { font-size: 0.75em; color: var(--muted); font-weight: 600; }
 .search-results .he-t { display: block; }
 .f-fav .bi { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
 .f-fav .bi .t-he { margin-left: 0; font-size: 0.9em; }
+
+/* ---------- QA fixes ---------- */
+/* bigger tap areas on small text links */
+.shelf-head a, .more, .notfound a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 999px) { .eyebrow { display: inline-flex; align-items: center; min-height: 44px; } }
+.shelf-head a { padding: 0 4px; }
+/* counts on the category tiles: English over Hebrew */
+.cat small .bi { display: inline-flex; flex-direction: column; }
+.cat small .bi .t-he { margin-left: 0; text-align: left; }
+/* header menu: English over Hebrew so it fits on smaller laptops */
+@media screen and (min-width: 900px) {
+  .top-nav a { display: flex; align-items: center; min-height: 44px; }
+  .top-nav a .bi { display: inline-flex; flex-direction: column; line-height: 1.1; }
+  .top-nav a .bi .t-he { margin-left: 0; font-size: 0.85em; text-align: left; }
+}
+@media screen and (min-width: 1000px) {
+  .bar { gap: 24px; }
+  .bar-search { min-width: 150px; }
+}
+@media screen and (min-width: 1000px) and (max-width: 1199px) {
+  .bar .brand { flex: 0 0 auto; }
+}
+@media screen and (min-width: 1200px) {
+  .bar { gap: 40px; }
+}
+
+/* ============ bilingual layout: English on the left, Hebrew right-to-left on the right ============ */
+[lang="he"][dir="rtl"] { unicode-bidi: isolate; }
+/* paired blocks: headings, titles, descriptions. Hebrew sits on the right; if there's no room it drops to the next line, still on the right */
+h1 .bi, h2 .bi, .feature-title .bi, .feature-desc .bi, .desk-hello p .bi, .hello p .bi, .hint .bi, .notfound p .bi,
+.card-meta.bi, .desk-count.bi, .f-cat .bi, .f-check .bi, .f-fav .bi {
+  display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 0.8em; width: 100%; }
+h1 .bi .t-he, h2 .bi .t-he, .feature-title .bi .t-he, .feature-desc .bi .t-he, .desk-hello p .bi .t-he, .hello p .bi .t-he, .hint .bi .t-he, .notfound p .bi .t-he,
+.card-meta.bi .t-he, .desk-count.bi .t-he, .f-cat .bi .t-he, .f-check .bi .t-he, .f-fav .bi .t-he {
+  margin-left: auto; margin-top: 0; text-align: right; font-size: 1em; color: inherit; font-weight: inherit; letter-spacing: 0; }
+h1 .bi .t-he { font-size: 0.92em; }
+.f-group h2 .bi { flex-direction: row; }
+.f-group h2 .bi .t-he { letter-spacing: 0; }
+/* recipe and card titles: English title, Hebrew title right-aligned under it */
+.card-sub, .row-text small, .sub-title, .desc-he, .search-results .he-t { text-align: right; }
+html[dir="ltr"] .desc-he { text-align: right; }
+.desc { max-width: none; }
+.search-results .he-t { display: block; }
+/* small controls: the two languages stacked and centred */
+.top-nav a .bi, .actions .bi, .fact .bi, .cat b .bi, .cat small .bi { display: inline-flex; flex-direction: column; align-items: center; }
+.top-nav a .bi .t-he, .actions .bi .t-he, .fact .bi .t-he, .cat b .bi .t-he, .cat small .bi .t-he { margin-left: 0; text-align: center; }
+.cat { align-items: center; text-align: center; }
+/* sidebar filters: English left, Hebrew right, count at the end */
+.f-cat .f-name, .f-fav .f-name { flex: 1; min-width: 0; }
+.f-cat .n { margin-left: 14px; }
+.f-check .bi { flex: 1; }
+.f-fav .bi { align-items: center; }
+.f-fav .bi .t-he { font-size: 1em; }
+/* section headings with a link beside them */
+.shelf-head h2, .desk-head h2 { flex: 1; min-width: 0; }
+.desk-head { flex-direction: column; align-items: stretch; gap: 2px; }
+.desk-count.bi { font-size: 16px; }
+.shelf-head { gap: 14px; }
+
+/* ---------- recipe tools: Print / Share / Favourite ---------- */
+.crumb-row { display: none; }
+.hero-tools { position: absolute; top: 14px; right: 16px; display: flex; gap: 8px; }
+@media (min-width: 760px) { .hero-tools { top: 34px; right: 36px; } }
+.tool { width: 44px; height: 44px; border-radius: 22px; border: none; background: #FFFFFF; color: var(--ink); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(43,33,64,0.12); }
+.tool svg { width: 20px; height: 20px; }
+.tool-print { background: #D92B60; color: #FFFFFF; }
+.tool.fav svg { color: var(--pink-dark); }
+.tool.fav[aria-pressed="true"] { background: var(--tint-pink); }
+.tool.fav[aria-pressed="true"] svg { fill: var(--pink); }
+html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
+@media screen and (min-width: 1000px) {
+  .crumb-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 18px; }
+  .crumb-row .crumbs { padding-top: 0; }
+  .crumb-row .actions { margin-top: 0; gap: 8px; }
+  .crumb-row .actions button { height: 42px; padding: 0 16px; border-radius: 21px; font-size: 15px; }
+  .crumb-row .actions .bi { flex-direction: row; align-items: baseline; }
+  .crumb-row .actions .bi .t-he { margin-left: 0.45em; font-size: 0.9em; }
+  .recipe-top { margin-top: 22px; }
+}
+.f-fav .bi { flex-wrap: nowrap; }
+/* recipe title: English on the left, Hebrew on the right, same line when there's room */
+.title-pair { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1em; }
+.title-pair .sub-title { margin: 2px 0 0 auto; font-size: clamp(24px, 4.6vw, 36px); font-weight: 700; color: var(--ink); line-height: 1.15; text-align: right; }
+@media print { .title-pair .sub-title { font-size: 18pt; } }
+
+/* ============ title + description pairs: English block, then Hebrew block (right to left) ============ */
+.lp { display: flex; flex-direction: column; gap: 10px; }
+.lp-en, .lp-he { display: flex; flex-direction: column; gap: 4px; }
+.lp-he { text-align: right; }
+.lp-title { margin: 0; font-weight: 700; line-height: 1.12; color: var(--ink); }
+.lp-desc { margin: 0; color: var(--muted); }
+/* home greeting */
+.hello .lp-title, .desk-hello .lp-title { font-size: clamp(30px, 6vw, 46px); }
+.hello .lp-desc, .desk-hello .lp-desc { font-size: 18px; }
+.hello { margin-bottom: 6px; }
+/* newest recipe card */
+.lp-feature .lp-title { font-size: 26px; }
+.lp-feature .lp-desc { font-size: 16px; }
+.feature-row .lp-feature .lp-title { font-size: 28px; }
+/* recipe page */
+.lp-recipe .lp-title { font-size: clamp(32px, 6vw, 48px); }
+.lp-recipe .lp-he .lp-title { font-size: clamp(28px, 5.4vw, 42px); }
+.lp-recipe .lp-desc { font-size: 18px; }
+.lp-recipe { margin-top: 4px; }
+/* list pages */
+.lp-list .lp-title { font-size: clamp(30px, 5vw, 42px); }
+.lp-list { gap: 2px; }
+@media print {
+  .lp-recipe { gap: 4px; }
+  .lp-recipe .lp-title { font-size: 20pt; }
+  .lp-recipe .lp-he .lp-title { font-size: 18pt; }
+  .lp-recipe .lp-desc { font-size: 10pt; }
+}
+.desk-hello .lp-title, .desk-hello .lp-desc, .hello .lp-title, .hello .lp-desc { margin: 0; }
+.desk-hello .lp-title, .hello .lp-title { color: var(--ink); }
+.desk-hello .lp-desc, .hello .lp-desc { color: var(--muted); }
+.desk-hello { margin-bottom: 8px; }
+/* Hebrew letters look bigger at the same size, so the Hebrew titles are a touch smaller */
+.lp-he .lp-title { font-size: 0.9em; }
+.hello .lp-he .lp-title, .desk-hello .lp-he .lp-title { font-size: clamp(27px, 5.4vw, 41px); }
+.lp-feature .lp-he .lp-title { font-size: 24px; }
+.lp-list .lp-he .lp-title { font-size: clamp(27px, 4.5vw, 38px); }
+/* Hebrew recipe names as bold as the English ones */
+.card-sub, .row-text small, .search-results .he-t { font-weight: 600; color: var(--ink); }
+.f-fav .bi span { white-space: nowrap; }
+.f-fav { padding: 0 14px; }
+.lp-recipe .lp-he .lp-title { font-size: clamp(26px, 4.6vw, 38px); }
+/* no Newest tile: the category tiles take the full row */
+.home-grid { grid-template-columns: 1fr !important; }
+/* print: English and Hebrew title blocks side by side to save space */
+@media print {
+  .lp-recipe { flex-direction: row; justify-content: space-between; gap: 24px; }
+  .lp-recipe .lp-en, .lp-recipe .lp-he { flex: 1 1 0; }
+}

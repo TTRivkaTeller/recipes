@@ -95,15 +95,18 @@
 
   /* ---------- favourites ---------- */
   function favs() { return store.get('favourites', []); }
+  // every favourite button for a recipe (phone and desktop) stays in step
+  function syncFavs() {
+    var f = favs();
+    document.querySelectorAll('[data-fav]').forEach(function (x) { x.setAttribute('aria-pressed', f.indexOf(x.dataset.fav) > -1 ? 'true' : 'false'); });
+  }
+  syncFavs();
   document.querySelectorAll('[data-fav]').forEach(function (b) {
-    var id = b.dataset.fav;
-    var sync = function () { b.setAttribute('aria-pressed', favs().indexOf(id) > -1 ? 'true' : 'false'); };
-    sync();
     b.addEventListener('click', function () {
-      var f = favs(), i = f.indexOf(id), he = lang() === 'he';
+      var id = b.dataset.fav, f = favs(), i = f.indexOf(id);
       if (i > -1) { f.splice(i, 1); toast('Removed from favourites · הוסר מהמועדפים'); }
       else { f.unshift(id); toast('Saved to your favourites ♥ · נשמר במועדפים'); }
-      store.set('favourites', f); sync();
+      store.set('favourites', f); syncFavs();
     });
   });
   function renderFavourites() {
@@ -287,7 +290,7 @@
   document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
   document.querySelectorAll('[data-share]').forEach(function (b) {
     b.addEventListener('click', function () {
-      var title = document.querySelector('.intro h1 .t-' + lang());
+      var title = document.querySelector('.intro h1');
       var data = { title: title ? title.textContent : document.title, url: location.href };
       if (navigator.share) { navigator.share(data).catch(function () {}); return; }
       if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { toast('Link copied! · הקישור הועתק'); });
