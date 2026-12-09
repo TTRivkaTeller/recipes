@@ -384,7 +384,6 @@ html[dir="rtl"] .desc[lang="en"] { text-align: right; }
 @media screen and (min-width: 1000px) {
   .bi-body { gap: 28px; }
   .ingredients.panel { padding: 24px 28px; }
-  .bi-ings { columns: 2; column-gap: 56px; }
   .bi-ings li { break-inside: avoid; }
   .method { padding-top: 0; }
   .bi-steps li { padding: 18px 24px; gap: 24px; }
@@ -398,11 +397,11 @@ html[dir="rtl"] .desc[lang="en"] { text-align: right; }
   .bi-body { gap: 10px; }
   .ingredients.panel { padding: 0; background: none; }
   .ingredients .panel-head { gap: 0; }
-  .bi-ings { columns: 2; column-gap: 24px; margin-top: 4px; }
+  .bi-ings { margin-top: 4px; }
   .bi-ings li { border: none; break-inside: avoid; }
   .bi-ings label { grid-template-columns: 12px 1fr 1fr; gap: 6px; padding: 2px 0; font-size: 10.5pt; }
   .bi-ings input:checked ~ .ing { color: inherit; text-decoration: none; }
-  .ingredients h3.bi-pair { font-size: 11pt; margin: 6px 0 0; column-span: all; }
+  .ingredients h3.bi-pair { font-size: 11pt; margin: 6px 0 0; }
   .bi-steps { gap: 6px; margin-top: 6px; }
   .bi-steps li { border: none; padding: 0; gap: 10px; grid-template-columns: 1fr 22px 1fr; break-inside: avoid; }
   .bi-steps .num { width: 22px; height: 22px; font-size: 10pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -426,4 +425,19 @@ html[dir="rtl"] .desc[lang="en"] { text-align: right; }
   .bi-body { gap: 8px; }
   .tip h2 { font-size: 10.5pt; margin-bottom: 2px; }
   .print-foot { margin-top: 8px; }
+}
+@media print {
+  .bi-ings label { padding: 0; line-height: 1.3; }
+  .bi-ings label .box { margin-top: 2px; }
+}
+/* light stripes so the eye can follow each ingredient across from English to Hebrew */
+@media screen and (min-width: 700px) {
+  .bi-ings li { border-bottom: none; }
+  .bi-ings label { padding: 10px 12px; border-radius: 12px; }
+  .bi-ings li:nth-child(odd) label { background: #FFFFFF; }
+  .bi-ings label:hover { background: #EDE7FF; }
+}
+@media print {
+  .bi-ings label { padding: 1px 6px; border-radius: 4px; }
+  .bi-ings li:nth-child(odd) label { background: #F3F0F8; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
