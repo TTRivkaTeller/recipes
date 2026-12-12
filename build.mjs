@@ -122,7 +122,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
       <a href="./">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
     </nav>
     <div class="bar-buttons">
-      <a class="icon-btn icon-hol" href="holidays" aria-label="Holiday recipes · מתכונים לחגים" title="Holidays · חגים">${ICON.holiday}</a>
+      <a class="icon-btn hol-btn" href="holidays">${bi({ en: 'Holidays', he: 'חגים' })}</a>
       <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
     </div>
   </div>
@@ -158,34 +158,34 @@ function tile(r, cls = '') {
   return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
 }
 
-function holCrumbs(extra) {
-  return `<nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span>${extra}</nav>`;
-}
+const HOL_DATES = {
+  'rosh-hashana': ['2026-09-12', '2027-10-02', '2028-09-21', '2029-09-10', '2030-09-28'],
+  chanukah: ['2026-12-05', '2027-12-25', '2028-12-13', '2029-12-02', '2030-12-21'],
+  purim: ['2027-03-23', '2028-03-12', '2029-03-01', '2030-03-19'],
+  pesach: ['2027-04-22', '2028-04-11', '2029-03-31', '2030-04-18'],
+  shavuot: ['2027-06-11', '2028-05-31', '2029-05-20', '2030-06-07'],
+};
 function holCards(h) { return h.recipes.map((id) => recipes.find((r) => r.id === id)).filter(Boolean); }
-function holidayPage(h) {
-  const list = holCards(h);
-  const title = { en: `${h.title.en} recipes`, he: `מתכונים ל${h.title.he}` };
-  const body = `<div class="wrap hol-page">
-  ${holCrumbs(`<a href="holidays">${bi({ en: 'Holidays', he: 'חגים' })}</a><span aria-hidden="true">›</span><span>${bi(h.title)}</span>`)}
-  ${pairBlock(title, h.description, 'h1', 'lp-recipe lp-hol')}
-  <div class="desk-tools hol-tools"><span class="hol-count">${bi({ en: `${list.length} recipes`, he: `${list.length} מתכונים` })}</span>${VIEW_TOGGLE}</div>
-  <div class="desk-grid" data-view="list">${list.map(card).join('\n')}</div>
-</div>`;
-  return page({ title: `${title.he} לילדים | ${title.en} for kids – ${SITE_NAME.en}`, description: `${title.he} לילדים: ${h.description.he} · ${h.description.en}`, body, bodyClass: 'is-list', path: h.id,
-    image: list.find((r) => r.image)?.image, jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `${title.en} · ${title.he}`, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}/${r.id}` })) } });
-}
-function holidaysPage() {
-  const sections = HOLIDAYS.map((h) => `<section class="hol-sec">
-    <div class="hol-head"><h2><a href="${h.id}"><span aria-hidden="true">${h.emoji}</span> ${bi(h.title)}</a></h2><a class="hol-all" href="${h.id}">${bi({ en: 'See all', he: 'לכל המתכונים' })}</a></div>
+function holTitle(h) { return { en: `${h.title.en} recipes`, he: `מתכונים ל${h.title.he}` }; }
+function holidaysPage(sel) {
+  const pills = HOLIDAYS.map((h) => `<a class="f-cat hol-pill${sel && sel.id === h.id ? ' on' : ''}" href="${h.id}" data-hol="${h.id}" aria-pressed="${!!sel && sel.id === h.id}"><span class="f-name">${bi(h.title)}</span><span class="n">${holCards(h).length}</span></a>`).join('\n        ');
+  const sections = HOLIDAYS.map((h) => `<section class="hol-sec" data-hol-sec="${h.id}"${(sel ? sel.id !== h.id : h !== HOLIDAYS[0]) ? ' hidden' : ''}>
+    ${pairBlock(holTitle(h), h.description, sel && sel.id === h.id ? 'h1' : 'h2', 'lp-recipe lp-hol')}
     <div class="desk-grid" data-view="list">${holCards(h).map(card).join('\n')}</div>
   </section>`).join('\n');
-  const body = `<div class="wrap hol-page">
-  ${holCrumbs(`<span>${bi({ en: 'Holidays', he: 'חגים' })}</span>`)}
-  ${pairBlock({ en: 'Holiday recipes', he: 'מתכונים לחגים' }, { en: 'Recipes for Shabbat and every Jewish holiday, for kids to make with you.', he: 'מתכונים לשבת ולכל חגי ישראל, להכנה יחד עם הילדים.' }, 'h1', 'lp-recipe lp-hol')}
-  <div class="desk-tools hol-tools"><span></span>${VIEW_TOGGLE}</div>
-  ${sections}
-</div>`;
-  return page({ title: `מתכונים לחגים ולשבת לילדים | Holiday recipes for kids – ${SITE_NAME.en}`, description: 'מתכונים לשבת, ראש השנה, חנוכה, פורים, פסח ושבועות – להכנה עם ילדים, בעברית ובאנגלית. · Holiday recipes for kids in English and Hebrew.', body, bodyClass: 'is-list', path: 'holidays' });
+  const body = `<div class="wrap hol-page"${sel ? '' : ` data-hol-auto='${JSON.stringify(HOL_DATES)}'`}>
+    <div class="desk-tools">
+      <div class="f-cats hol-pills" role="group" aria-label="Holidays · חגים">
+        ${pills}
+      </div>
+      ${VIEW_TOGGLE}
+    </div>
+    ${sections}
+  </div>`;
+  if (!sel) return page({ title: `מתכונים לחגים ולשבת לילדים | Holiday recipes for kids – ${SITE_NAME.en}`, description: 'מתכונים לשבת, ראש השנה, חנוכה, פורים, פסח ושבועות – להכנה עם ילדים, בעברית ובאנגלית. · Holiday recipes for kids in English and Hebrew.', body, bodyClass: 'is-list is-hol', path: 'holidays' });
+  const t = holTitle(sel), list = holCards(sel);
+  return page({ title: `${t.he} לילדים | ${t.en} for kids – ${SITE_NAME.en}`, description: `${t.he} לילדים: ${sel.description.he} · ${sel.description.en}`, body, bodyClass: 'is-list is-hol', path: sel.id,
+    image: list.find((r) => r.image)?.image, jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `${t.en} · ${t.he}`, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}/${r.id}` })) } });
 }
 
 function recipeLd(r) {
@@ -405,8 +405,8 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
 const write = (name, html) => fs.writeFileSync(path.join(OUT, name), html);
 write('index.html', home());
-for (const h of HOLIDAYS) write(`${h.id}.html`, holidayPage(h));
-write('holidays.html', holidaysPage());
+for (const h of HOLIDAYS) write(`${h.id}.html`, holidaysPage(h));
+write('holidays.html', holidaysPage(null));
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   [`  <url><loc>${SITE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
