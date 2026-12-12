@@ -333,3 +333,23 @@
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
   }
 })();
+
+/* ---------- analytics events (Google Analytics) ---------- */
+(function () {
+  var send = function (name, params) { try { if (window.gtag) window.gtag('event', name, params || {}); } catch (e) {} };
+  var rid = function () { var f = document.querySelector('[data-fav]'); return document.body.classList.contains('is-recipe') && f ? f.dataset.fav : undefined; };
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('button, a'); if (!b) return;
+    if (b.hasAttribute('data-share')) send('share', { recipe: rid(), method: navigator.share ? 'native' : 'copy_link' });
+    else if (b.hasAttribute('data-fav')) setTimeout(function () { send('favourite', { recipe: b.dataset.fav, action: b.getAttribute('aria-pressed') === 'true' ? 'add' : 'remove' }); }, 0);
+    else if (b.dataset.fCat) send('choose_category', { category: b.dataset.fCat });
+    else if (b.dataset.viewBtn) send('change_view', { view: b.dataset.viewBtn });
+    else if (b.dataset.scale) send('scale_recipe', { recipe: rid(), scale: b.dataset.scale });
+  }, true);
+  window.addEventListener('beforeprint', function () { send('print_recipe', { recipe: rid() }); });
+  var q = document.getElementById('search'), timer;
+  if (q) q.addEventListener('input', function () {
+    clearTimeout(timer); var v = q.value.trim();
+    if (v.length >= 2) timer = setTimeout(function () { send('search', { search_term: v }); }, 1500);
+  });
+})();
