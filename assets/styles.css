@@ -832,3 +832,27 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 .eyebrow { display: block; }
 .eyebrow .bi { display: flex; justify-content: space-between; width: 100%; }
 .eyebrow .bi .t-he { margin-left: auto; text-align: right; }
+
+/* ============ holidays ============ */
+.icon-hol { color: #7B5CFF; }
+.hol-page { padding-top: 18px; padding-bottom: 48px; }
+.hol-page .crumbs { padding-top: 0; margin-bottom: 18px; }
+.hol-page .lp-hol { margin-bottom: 18px; }
+.hol-tools { justify-content: space-between; }
+.hol-count { color: var(--muted); font-weight: 600; }
+.hol-count .bi { display: flex; gap: 10px; }
+.hol-sec { margin-top: 30px; }
+.hol-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.hol-head h2 { margin: 0; font-size: 26px; }
+.hol-head h2 a { color: var(--ink); text-decoration: none; display: inline-flex; gap: 10px; align-items: baseline; }
+.hol-head h2 .bi { display: inline-flex; gap: 12px; align-items: baseline; }
+.hol-head h2 .t-he { font-size: .92em; }
+.hol-all { color: var(--pink-dark); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.hol-all .bi { display: inline-flex; gap: 8px; }
+.hol-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.hol-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 16px; border-radius: 20px; background: #EDE6FF; color: #5B3FD6; font-weight: 600; font-size: 15px; text-decoration: none; }
+.hol-chip:hover { background: #E2D8FF; }
+.hol-chip .bi { display: inline-flex; gap: 8px; align-items: baseline; }
+.hol-chip .bi .t-he { margin-left: 0; }
+@media (max-width: 639px) { .hol-head h2 { font-size: 22px; } .hol-head { flex-wrap: wrap; } }
+.hol-all .bi .t-en::after { content: " ·"; color: var(--muted); }
