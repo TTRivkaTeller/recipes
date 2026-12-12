@@ -1,0 +1,74 @@
+{
+  "id": "basic-meringues",
+  "category": "baking",
+  "dateAdded": "2026-12-12",
+  "title": {
+    "en": "Basic Meringues",
+    "he": "נשיקות קלאסיות"
+  },
+  "description": {
+    "en": "Crisp, light and sweet little meringues made with just egg whites, sugar and a touch of vanilla.",
+    "he": "נשיקות קטנות, קלילות ופריכות, מחלבונים, סוכר ונגיעה של וניל בלבד."
+  },
+  "time": {
+    "en": "1 hour 45 min",
+    "he": "שעה ו-45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "About 20 small meringues",
+    "he": "כ-20 נשיקות קטנות"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 egg whites, at room temperature",
+          "Pinch of salt",
+          "1/2 cup (110g) caster sugar",
+          "1/4 teaspoon vanilla extract"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 חלבונים בטמפרטורת החדר",
+          "קורט מלח",
+          "110 גרם (1/2 כוס) סוכר דק",
+          "1/4 כפית תמצית וניל"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat the oven to 120°C (250°F). Line two baking trays with baking paper.",
+      "Using an electric mixer, whisk the egg whites and salt until soft peaks form.",
+      "Add the sugar gradually, a tablespoon at a time, whisking well after each spoonful until the sugar dissolves.",
+      "Once all the sugar is in, keep whisking on high speed for 3 minutes, until thick and glossy. Whisk in the vanilla.",
+      "Use two teaspoons to drop small mounds of meringue onto the lined trays. Turn the oven down to 90°C (195°F).",
+      "Bake for 1 hour 30 minutes. Turn the oven off and leave the meringues inside until they cool completely.",
+      "Store in an airtight container for up to 1 week."
+    ],
+    "he": [
+      "מחממים את התנור ל-120 מעלות. מרפדים שתי תבניות בנייר אפייה.",
+      "מקציפים במיקסר את החלבונים עם המלח עד לקבלת קצף רך.",
+      "מוסיפים את הסוכר בהדרגה, כף אחר כף, ומקציפים היטב אחרי כל תוספת עד שהסוכר נמס.",
+      "כשכל הסוכר בפנים, ממשיכים להקציף במהירות גבוהה עוד 3 דקות, עד שהקצף סמיך ומבריק. מוסיפים את הווניל ומקציפים.",
+      "בעזרת שתי כפיות מניחים ערימות קטנות של קצף על התבניות. מורידים את חום התנור ל-90 מעלות.",
+      "אופים שעה וחצי. מכבים את התנור ומשאירים את הנשיקות בפנים עד שהן מתקררות לגמרי.",
+      "שומרים בקופסה אטומה עד שבוע."
+    ]
+  },
+  "tips": {
+    "en": "Make sure the bowl and whisk are completely clean and dry, because even a drop of yolk or grease stops the whites from whipping.",
+    "he": "ודאו שהקערה והמטרפה נקיות ויבשות לגמרי, כי אפילו טיפת חלמון או שומן תמנע מהחלבונים להתקצף."
+  }
+}
