@@ -6,6 +6,8 @@ import path from 'node:path';
 const OUT = '_site';
 const SITE_NAME = { en: 'My Cooking Collection', he: 'אוסף הבישולים שלי' };
 const SITE_URL = 'https://mycookingcollection.com';
+const HE_KIND = { baking: 'מתכון אפייה לילדים', mains: 'מתכון לארוחה משפחתית', sides: 'מתכון לתוספת קלה' };
+const HE_KEYS = { baking: ['אפייה עם ילדים', 'מתכוני אפייה לילדים', 'עוגות ועוגיות לילדים'], mains: ['בישול עם ילדים', 'ארוחות משפחתיות', 'מנות עיקריות לילדים'], sides: ['בישול עם ילדים', 'תוספות קלות', 'סלטים ותוספות לילדים'] };
 const TAGLINE = { en: 'Recipes kids love to make and eat', he: 'מתכונים שילדים אוהבים להכין ולאכול' };
 const CATS = {
   baking: { en: 'Baking', he: 'אפייה', tint: 'pink' },
@@ -36,7 +38,7 @@ const bi = (o) => `<span class="bi"><span class="t-en" lang="en">${esc(o.en)}</s
 // a title with its description: English block, then the Hebrew block under it (right to left), titles equally bold
 const pairBlock = (title, desc, tag = 'h1', cls = '') => `<div class="lp ${cls}${desc ? ' has-desc' : ''}">
   <${tag} class="lp-title lp-t-en" lang="en" dir="ltr">${esc(title.en)}</${tag}>
-  <p class="lp-title lp-t-he" lang="he" dir="rtl">${esc(title.he)}</p>${desc ? `
+  <${tag} class="lp-title lp-t-he" lang="he" dir="rtl">${esc(title.he)}</${tag}>${desc ? `
   <p class="lp-desc lp-d-en" lang="en" dir="ltr">${esc(desc.en || '')}</p>
   <p class="lp-desc lp-d-he" lang="he" dir="rtl">${esc(desc.he || '')}</p>` : ''}
 </div>`;
@@ -147,7 +149,7 @@ ${body}
 // ---------- pieces ----------
 function tile(r, cls = '') {
   const c = CATS[r.category];
-  if (r.image) return `<div class="tile ${cls} tint-${c.tint}"><img src="${esc(r.image)}" alt="" loading="lazy"></div>`;
+  if (r.image) return `<div class="tile ${cls} tint-${c.tint}"><img src="${esc(r.image)}" alt="${esc(r.title.en)} · ${esc(r.title.he)}" loading="lazy"></div>`;
   return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
 }
 
@@ -156,13 +158,14 @@ function recipeLd(r) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Recipe',
     name: r.title.en, alternateName: r.title.he,
-    description: r.description?.en || '',
+    description: [r.description?.en, r.description?.he].filter(Boolean).join(' · '),
     url: `${SITE_URL}/${r.id}`,
     datePublished: r.dateAdded,
     author: { '@type': 'Organization', name: SITE_NAME.en, url: SITE_URL + '/' },
     recipeCategory: CATS[r.category]?.en,
-    keywords: [r.title.en, r.title.he, 'kids recipe', 'family recipe', 'Hebrew recipe', 'מתכון לילדים'].join(', '),
-    inLanguage: 'en',
+    keywords: [r.title.he, r.title.en, 'מתכון לילדים', 'מתכונים לילדים', ...(HE_KEYS[r.category] || []), 'מתכון בעברית ובאנגלית', 'kids recipe', 'family recipe', 'bilingual recipe'].join(', '),
+    recipeCuisine: undefined,
+    inLanguage: ['en', 'he'],
     recipeYield: r.makes?.en || undefined,
     recipeIngredient: (r.ingredients?.en || []).flatMap((g) => g.items),
     recipeInstructions: (r.steps?.en || []).map((t) => ({ '@type': 'HowToStep', text: t })),
@@ -237,7 +240,7 @@ function home() {
   </div>
 </div>`;
   const body = desk;
-  return page({ title: `${SITE_NAME.en} | ${SITE_NAME.he}`, description: `${TAGLINE.en}, in English and Hebrew side by side. ${TAGLINE.he}.`, body, bodyClass: 'is-home', path: '', jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME.en, alternateName: SITE_NAME.he, url: SITE_URL + '/', inLanguage: ['en', 'he'] } });
+  return page({ title: `${SITE_NAME.he} | ${SITE_NAME.en} – מתכונים לילדים בעברית ובאנגלית`, description: `${TAGLINE.he}: מתכונים קלים לבישול ואפייה עם ילדים, בעברית ובאנגלית זה לצד זה. ${TAGLINE.en}, in English and Hebrew side by side.`, body, bodyClass: 'is-home', path: '', jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME.en, alternateName: SITE_NAME.he, url: SITE_URL + '/', inLanguage: ['he', 'en'], description: 'מתכונים לילדים בעברית ובאנגלית · Bilingual recipes kids love to make and eat' } });
 }
 
 // ---------- list pages ----------
@@ -342,7 +345,7 @@ function recipePage(r) {
     <p class="print-foot"><span lang="en" dir="ltr">${esc(SITE_NAME.en)}</span><span lang="he" dir="rtl">${esc(SITE_NAME.he)}</span></p>
   </div>
 </article>`;
-  return page({ title: `${r.title.en} | ${r.title.he} — ${SITE_NAME.en}`, description: [r.description?.en, r.description?.he].filter(Boolean).join(' · '), body, bodyClass: 'is-recipe', path: r.id, image: r.image, type: 'article', jsonld: recipeLd(r) });
+  return page({ title: `${r.title.en} | ${r.title.he} – ${HE_KIND[r.category] || 'מתכון לילדים'} | ${SITE_NAME.en}`, description: [r.description?.he ? `${r.title.he}: ${r.description.he} מתכון קל לילדים, בעברית ובאנגלית.` : '', r.description?.en].filter(Boolean).join(' · '), body, bodyClass: 'is-recipe', path: r.id, image: r.image, type: 'article', jsonld: recipeLd(r) });
 }
 
 // ---------- search index ----------
