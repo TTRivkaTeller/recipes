@@ -869,4 +869,4 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
   .hol-pills { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
   .hol-btn { padding: 0 10px !important; }
 }
-.brand-mark svg { stroke-width: 1.6; }
+.brand-mark svg { stroke-width: 1.1; }
