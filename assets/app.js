@@ -353,3 +353,23 @@
     if (v.length >= 2) timer = setTimeout(function () { send('search', { search_term: v }); }, 1500);
   });
 })();
+
+/* ---------- holidays page: pills switch holidays without reloading ---------- */
+(function () {
+  var pg = document.querySelector('.hol-page'); if (!pg) return;
+  var pills = pg.querySelectorAll('[data-hol]'), secs = pg.querySelectorAll('[data-hol-sec]');
+  var show = function (id, push) {
+    pills.forEach(function (p) { var on = p.dataset.hol === id; p.classList.toggle('on', on); p.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    secs.forEach(function (s) { s.hidden = s.dataset.holSec !== id; });
+    if (push) { try { history.replaceState(null, '', id); } catch (e) {} }
+    var h = pg.querySelector('[data-hol-sec="' + id + '"] .lp-t-en'), hh = pg.querySelector('[data-hol-sec="' + id + '"] .lp-t-he');
+    if (h && push) document.title = h.textContent + ' | ' + (hh ? hh.textContent : '') + ' – My Cooking Collection';
+    try { if (window.gtag && push) window.gtag('event', 'choose_holiday', { holiday: id }); } catch (e) {}
+  };
+  pills.forEach(function (p) { p.addEventListener('click', function (e) { e.preventDefault(); show(p.dataset.hol, true); }); });
+  if (pg.dataset.holAuto) {   /* /holidays: open the next holiday coming up, else Shabbat */
+    var dates = JSON.parse(pg.dataset.holAuto), now = Date.now(), best = null, bd = 1e15;
+    Object.keys(dates).forEach(function (k) { dates[k].forEach(function (d) { var t = Date.parse(d) - now; if (t > -8 * 864e5 && t < bd) { bd = t; best = k; } }); });
+    show(best && bd < 60 * 864e5 ? best : 'shabbat', false);
+  }
+})();

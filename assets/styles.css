@@ -856,3 +856,16 @@ html[dir="rtl"] .hero-tools { right: auto; left: 16px; }
 .hol-chip .bi .t-he { margin-left: 0; }
 @media (max-width: 639px) { .hol-head h2 { font-size: 22px; } .hol-head { flex-wrap: wrap; } }
 .hol-all .bi .t-en::after { content: " ·"; color: var(--muted); }
+/* holidays page: pills like the home page */
+.hol-btn { width: auto !important; padding: 0 14px !important; color: var(--ink) !important; font-weight: 600; font-size: 15px; text-decoration: none; }
+.hol-btn .bi { display: flex; flex-direction: column; align-items: center; line-height: 1.05; }
+.hol-btn .bi .t-he { font-size: 13px; margin-left: 0; color: var(--muted); }
+.hol-page { padding-top: 22px; }
+.hol-pill { text-decoration: none; }
+.hol-sec { margin-top: 8px; }
+.hol-sec .lp-hol { margin-bottom: 16px; }
+.hol-sec .lp-hol h2 { margin: 0; }
+@media (max-width: 639px) {
+  .hol-pills { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .hol-btn { padding: 0 10px !important; }
+}
