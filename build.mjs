@@ -5,6 +5,7 @@ import path from 'node:path';
 
 const OUT = '_site';
 const SITE_NAME = { en: 'My Cooking Collection', he: 'אוסף הבישולים שלי' };
+const SITE_URL = 'https://mycookingcollection.com';
 const TAGLINE = { en: 'Recipes kids love to make and eat', he: 'מתכונים שילדים אוהבים להכין ולאכול' };
 const CATS = {
   baking: { en: 'Baking', he: 'אפייה', tint: 'pink' },
@@ -54,7 +55,18 @@ const recipes = fs.readdirSync('recipes').filter((f) => f.endsWith('.json')).map
 const isNew = (r) => r.dateAdded && (Date.now() - new Date(r.dateAdded)) / 864e5 < 60;
 
 // ---------- page shell ----------
-function page({ title, description, body, bodyClass = '' }) {
+function page({ title, description, body, bodyClass = '', path = null, image = '', jsonld = null, type = 'website' }) {
+  const url = path === null ? '' : SITE_URL + '/' + path;
+  const img = SITE_URL + '/' + (image || 'assets/images/sprinkle-cookies.jpg');
+  const seo = (path === null ? '<meta name="robots" content="noindex">\n' : `<link rel="canonical" href="${url}">
+<meta property="og:url" content="${url}">
+`) + `<meta property="og:type" content="${type}">
+<meta property="og:site_name" content="${esc(SITE_NAME.en)} | ${esc(SITE_NAME.he)}">
+<meta property="og:image" content="${img}">
+<meta property="og:image:width" content="1152"><meta property="og:image:height" content="864">
+<meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+` + (jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>\n` : '');
   return `<!doctype html>
 <html lang="en" dir="ltr" data-lang="bi">
 <head>
@@ -65,7 +77,7 @@ function page({ title, description, body, bodyClass = '' }) {
 <meta name="description" content="${esc(description)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta name="theme-color" content="#FF5C8A">
+${seo}<meta name="theme-color" content="#FF5C8A">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=${VERSION}">
 <link rel="icon" href="assets/favicon.ico?v=${VERSION}" sizes="any">
@@ -138,6 +150,27 @@ function tile(r, cls = '') {
   return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
 }
 
+function recipeLd(r) {
+  const n = minutes(r);
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'Recipe',
+    name: r.title.en, alternateName: r.title.he,
+    description: r.description?.en || '',
+    url: `${SITE_URL}/${r.id}`,
+    datePublished: r.dateAdded,
+    author: { '@type': 'Organization', name: SITE_NAME.en, url: SITE_URL + '/' },
+    recipeCategory: CATS[r.category]?.en,
+    keywords: [r.title.en, r.title.he, 'kids recipe', 'family recipe', 'Hebrew recipe', 'מתכון לילדים'].join(', '),
+    inLanguage: 'en',
+    recipeYield: r.makes?.en || undefined,
+    recipeIngredient: (r.ingredients?.en || []).flatMap((g) => g.items),
+    recipeInstructions: (r.steps?.en || []).map((t) => ({ '@type': 'HowToStep', text: t })),
+  };
+  if (r.image) ld.image = [`${SITE_URL}/${r.image}`];
+  if (n) ld.totalTime = `PT${Math.floor(n / 60) ? Math.floor(n / 60) + 'H' : ''}${n % 60 ? (n % 60) + 'M' : ''}`;
+  return ld;
+}
+
 function minutes(r) {
   const t = r.time?.en || '';
   const h = t.match(/([\d.]+)\s*hour/), m = t.match(/(\d+)\s*min/);
@@ -203,7 +236,7 @@ function home() {
   </div>
 </div>`;
   const body = desk;
-  return page({ title: `${SITE_NAME.en} | ${SITE_NAME.he}`, description: `${TAGLINE.en}. ${TAGLINE.he}.`, body, bodyClass: 'is-home' });
+  return page({ title: `${SITE_NAME.en} | ${SITE_NAME.he}`, description: `${TAGLINE.en}, in English and Hebrew side by side. ${TAGLINE.he}.`, body, bodyClass: 'is-home', path: '', jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME.en, alternateName: SITE_NAME.he, url: SITE_URL + '/', inLanguage: ['en', 'he'] } });
 }
 
 // ---------- list pages ----------
@@ -308,7 +341,7 @@ function recipePage(r) {
     <p class="print-foot"><span lang="en" dir="ltr">${esc(SITE_NAME.en)}</span><span lang="he" dir="rtl">${esc(SITE_NAME.he)}</span></p>
   </div>
 </article>`;
-  return page({ title: `${r.title.en} | ${r.title.he} — ${SITE_NAME.en}`, description: r.description?.en || '', body, bodyClass: 'is-recipe' });
+  return page({ title: `${r.title.en} | ${r.title.he} — ${SITE_NAME.en}`, description: [r.description?.en, r.description?.he].filter(Boolean).join(' · '), body, bodyClass: 'is-recipe', path: r.id, image: r.image, type: 'article', jsonld: recipeLd(r) });
 }
 
 // ---------- search index ----------
@@ -332,6 +365,10 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
 const write = (name, html) => fs.writeFileSync(path.join(OUT, name), html);
 write('index.html', home());
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  [`  <url><loc>${SITE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
+   ...recipes.map((r) => `  <url><loc>${SITE_URL}/${r.id}</loc>${r.dateAdded ? `<lastmod>${r.dateAdded}</lastmod>` : ''}<priority>0.8</priority></url>`)].join('\n') + `\n</urlset>\n`);
 write('all-recipes.html', redirectPage(null));
 for (const k of Object.keys(CATS)) write(`${k}.html`, redirectPage(k));
 for (const r of recipes) write(`${r.id}.html`, recipePage(r));
