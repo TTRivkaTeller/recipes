@@ -1,0 +1,20 @@
+[
+  { "id": "shabbat", "emoji": "🕯️", "title": { "en": "Shabbat", "he": "שבת" },
+    "description": { "en": "Challah, soup and cosy Friday-night favourites kids can help make.", "he": "חלה, מרק ומאכלים אהובים לליל שבת שילדים יכולים לעזור להכין." },
+    "recipes": ["tastiest-spelt-challah", "classic-chicken-soup", "kneidelach", "potato-kugel", "grape-juice-chicken", "yemenite-meat-soup", "chocolate-babka"] },
+  { "id": "rosh-hashana", "emoji": "🍎", "title": { "en": "Rosh Hashana", "he": "ראש השנה" },
+    "description": { "en": "Sweet recipes with honey and apples for a sweet new year.", "he": "מתכונים מתוקים עם דבש ותפוחים לשנה טובה ומתוקה." },
+    "recipes": ["honey-cake", "apple-crumb-pie", "honey-carrot-basmati-rice", "honey-garlic-green-beans", "sriracha-honey-chicken", "tastiest-spelt-challah"] },
+  { "id": "chanukah", "emoji": "🕎", "title": { "en": "Chanukah", "he": "חנוכה" },
+    "description": { "en": "Latkes and donuts – the fried favourites of the festival of lights.", "he": "לביבות וסופגניות – המאכלים המטוגנים האהובים של חג האורים." },
+    "recipes": ["potato-latkes", "homemade-donuts"] },
+  { "id": "purim", "emoji": "🎭", "title": { "en": "Purim", "he": "פורים" },
+    "description": { "en": "Hamantaschen and easy cookies for mishloach manot.", "he": "אוזני המן ועוגיות קלות למשלוחי מנות." },
+    "recipes": ["brownie-hamantaschen", "sugar-cookies", "sprinkle-cookies", "powdered-sugar-cookies", "white-chocolate-cookies"] },
+  { "id": "pesach", "emoji": "🍷", "title": { "en": "Pesach", "he": "פסח" },
+    "description": { "en": "Seder classics like chicken soup and kneidelach, plus meringues.", "he": "קלאסיקות לליל הסדר כמו מרק עוף וקניידלך, וגם נשיקות." },
+    "recipes": ["classic-chicken-soup", "kneidelach", "basic-meringues", "potato-kugel"] },
+  { "id": "shavuot", "emoji": "🧀", "title": { "en": "Shavuot", "he": "שבועות" },
+    "description": { "en": "Dairy favourites: cheesecake, crepes, lasagna and pizza.", "he": "מאכלי חלב אהובים: עוגת גבינה, קרפים, לזניה ופיצה." },
+    "recipes": ["simple-cheesecake", "whole-wheat-crepes", "lasagna", "pizza-dough"] }
+]

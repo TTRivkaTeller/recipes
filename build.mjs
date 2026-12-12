@@ -6,6 +6,9 @@ import path from 'node:path';
 const OUT = '_site';
 const SITE_NAME = { en: 'My Cooking Collection', he: 'אוסף הבישולים שלי' };
 const SITE_URL = 'https://mycookingcollection.com';
+const HOLIDAYS = JSON.parse(fs.readFileSync('holidays.json', 'utf8'));
+const HOL_BY = {};
+for (const h of HOLIDAYS) for (const id of h.recipes) (HOL_BY[id] ||= []).push(h);
 const HE_KIND = { baking: 'מתכון אפייה לילדים', mains: 'מתכון לארוחה משפחתית', sides: 'מתכון לתוספת קלה' };
 const HE_KEYS = { baking: ['אפייה עם ילדים', 'מתכוני אפייה לילדים', 'עוגות ועוגיות לילדים'], mains: ['בישול עם ילדים', 'ארוחות משפחתיות', 'מנות עיקריות לילדים'], sides: ['בישול עם ילדים', 'תוספות קלות', 'סלטים ותוספות לילדים'] };
 const TAGLINE = { en: 'Recipes kids love to make and eat', he: 'מתכונים שילדים אוהבים להכין ולאכול' };
@@ -21,6 +24,7 @@ const ICON = {
   sides: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg>',
   logo: '<svg viewBox="0 -1.5 24 24" aria-hidden="true"><path d="M6 13h12v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M6 13a4 4 0 0 1 1-7.9A5 5 0 0 1 17 5a4 4 0 0 1 1 8"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+  holiday: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M12 12.6l1.1 2.2 2.4.3-1.75 1.7.4 2.4L12 18.1l-2.15 1.1.4-2.4-1.75-1.7 2.4-.3z" fill="currentColor" stroke-width="1"/></svg>',
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
   clock: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
   level: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V13M12 19V9M19 19V5"/></svg>',
@@ -118,6 +122,7 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
       <a href="./">${bi({ en: 'All recipes', he: 'כל המתכונים' })}</a>
     </nav>
     <div class="bar-buttons">
+      <a class="icon-btn icon-hol" href="holidays" aria-label="Holiday recipes · מתכונים לחגים" title="Holidays · חגים">${ICON.holiday}</a>
       <a class="icon-btn" href="./#favourites" aria-label="My favourites">${ICON.heart}</a>
     </div>
   </div>
@@ -151,6 +156,36 @@ function tile(r, cls = '') {
   const c = CATS[r.category];
   if (r.image) return `<div class="tile ${cls} tint-${c.tint}"><img src="${esc(r.image)}" alt="${esc(r.title.en)} · ${esc(r.title.he)}" loading="lazy"></div>`;
   return `<div class="tile ${cls} tint-${c.tint}">${ICON[r.category]}</div>`;
+}
+
+function holCrumbs(extra) {
+  return `<nav class="crumbs no-print" aria-label="Breadcrumb"><a href="./">${bi({ en: 'Home', he: 'בית' })}</a><span aria-hidden="true">›</span>${extra}</nav>`;
+}
+function holCards(h) { return h.recipes.map((id) => recipes.find((r) => r.id === id)).filter(Boolean); }
+function holidayPage(h) {
+  const list = holCards(h);
+  const title = { en: `${h.title.en} recipes`, he: `מתכונים ל${h.title.he}` };
+  const body = `<div class="wrap hol-page">
+  ${holCrumbs(`<a href="holidays">${bi({ en: 'Holidays', he: 'חגים' })}</a><span aria-hidden="true">›</span><span>${bi(h.title)}</span>`)}
+  ${pairBlock(title, h.description, 'h1', 'lp-recipe lp-hol')}
+  <div class="desk-tools hol-tools"><span class="hol-count">${bi({ en: `${list.length} recipes`, he: `${list.length} מתכונים` })}</span>${VIEW_TOGGLE}</div>
+  <div class="desk-grid" data-view="list">${list.map(card).join('\n')}</div>
+</div>`;
+  return page({ title: `${title.he} לילדים | ${title.en} for kids – ${SITE_NAME.en}`, description: `${title.he} לילדים: ${h.description.he} · ${h.description.en}`, body, bodyClass: 'is-list', path: h.id,
+    image: list.find((r) => r.image)?.image, jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `${title.en} · ${title.he}`, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}/${r.id}` })) } });
+}
+function holidaysPage() {
+  const sections = HOLIDAYS.map((h) => `<section class="hol-sec">
+    <div class="hol-head"><h2><a href="${h.id}"><span aria-hidden="true">${h.emoji}</span> ${bi(h.title)}</a></h2><a class="hol-all" href="${h.id}">${bi({ en: 'See all', he: 'לכל המתכונים' })}</a></div>
+    <div class="desk-grid" data-view="list">${holCards(h).map(card).join('\n')}</div>
+  </section>`).join('\n');
+  const body = `<div class="wrap hol-page">
+  ${holCrumbs(`<span>${bi({ en: 'Holidays', he: 'חגים' })}</span>`)}
+  ${pairBlock({ en: 'Holiday recipes', he: 'מתכונים לחגים' }, { en: 'Recipes for Shabbat and every Jewish holiday, for kids to make with you.', he: 'מתכונים לשבת ולכל חגי ישראל, להכנה יחד עם הילדים.' }, 'h1', 'lp-recipe lp-hol')}
+  <div class="desk-tools hol-tools"><span></span>${VIEW_TOGGLE}</div>
+  ${sections}
+</div>`;
+  return page({ title: `מתכונים לחגים ולשבת לילדים | Holiday recipes for kids – ${SITE_NAME.en}`, description: 'מתכונים לשבת, ראש השנה, חנוכה, פורים, פסח ושבועות – להכנה עם ילדים, בעברית ובאנגלית. · Holiday recipes for kids in English and Hebrew.', body, bodyClass: 'is-list', path: 'holidays' });
 }
 
 function recipeLd(r) {
@@ -339,6 +374,7 @@ function recipePage(r) {
         ${r.level?.en ? `<div class="fact tint-teal">${ICON.level}<span>${bi(r.level)}</span></div>` : ''}
         ${r.makes?.en ? `<div class="fact tint-pink">${ICON.makes}<span data-makes>${bi(r.makes)}</span></div>` : ''}
       </div>
+      ${(HOL_BY[r.id] || []).length ? `<div class="hol-chips no-print">${HOL_BY[r.id].map((h) => `<a class="hol-chip" href="${h.id}"><span aria-hidden="true">${h.emoji}</span>${bi(h.title)}</a>`).join('')}</div>` : ''}
     </section>
     </div>
     <div class="recipe-body">${biBody}</div>
@@ -369,9 +405,12 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.cpSync('assets', path.join(OUT, 'assets'), { recursive: true });
 const write = (name, html) => fs.writeFileSync(path.join(OUT, name), html);
 write('index.html', home());
+for (const h of HOLIDAYS) write(`${h.id}.html`, holidayPage(h));
+write('holidays.html', holidaysPage());
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   [`  <url><loc>${SITE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
+   `  <url><loc>${SITE_URL}/holidays</loc><priority>0.9</priority></url>`, ...HOLIDAYS.map((h) => `  <url><loc>${SITE_URL}/${h.id}</loc><priority>0.9</priority></url>`),
    ...recipes.map((r) => `  <url><loc>${SITE_URL}/${r.id}</loc>${r.dateAdded ? `<lastmod>${r.dateAdded}</lastmod>` : ''}<priority>0.8</priority></url>`)].join('\n') + `\n</urlset>\n`);
 write('all-recipes.html', redirectPage(null));
 for (const k of Object.keys(CATS)) write(`${k}.html`, redirectPage(k));
@@ -403,7 +442,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
 // VERSION changes on every build, so a new site version replaces the old copies.
 fs.writeFileSync(path.join(OUT, 'sw.js'), `// Generated by build.mjs — do not edit by hand.
 const CACHE = 'recipes-${VERSION}';
-const CORE = ['./', 'all-recipes', 'baking', 'mains', 'sides', 'search.json',
+const CORE = ['./', 'all-recipes', 'baking', 'mains', 'sides', 'holidays', ${HOLIDAYS.map((h) => `'${h.id}'`).join(', ')}, 'search.json',
   'manifest.webmanifest', 'assets/fredoka-latin.woff2', 'assets/app.js?v=${VERSION}', 'assets/favicon.ico',
   'assets/icon-192.png', 'assets/icon-512.png',
   ...${JSON.stringify(fs.existsSync('assets/images') ? fs.readdirSync('assets/images').filter((f) => !f.startsWith('.')).map((f) => 'assets/images/' + f) : [])}];
