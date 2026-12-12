@@ -1,0 +1,70 @@
+{
+  "id": "cherry-tomato-olive-salad",
+  "category": "sides",
+  "dateAdded": "2026-12-12",
+  "title": {
+    "en": "Cherry Tomato and Olive Salad",
+    "he": "סלט עגבניות שרי וזיתים"
+  },
+  "description": {
+    "en": "A bright, fresh salad that comes together in one bowl in just five minutes.",
+    "he": "סלט רענן וצבעוני שמכינים בקערה אחת בחמש דקות בלבד."
+  },
+  "time": {
+    "en": "5 min",
+    "he": "5 דקות"
+  },
+  "level": {
+    "en": "Very Easy",
+    "he": "קל מאוד"
+  },
+  "makes": {
+    "en": "4 servings",
+    "he": "4 מנות"
+  },
+  "image": "assets/images/cherry-tomato-olive-salad.jpg",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "2 tablespoons extra-virgin olive oil",
+          "1 tablespoon red wine vinegar",
+          "1 teaspoon Italian dressing mix",
+          "1 pint (300g) cherry tomatoes, halved",
+          "1 can (15 oz / 425g) pitted black olives, drained",
+          "4 large fresh basil leaves, finely chopped",
+          "2 scallions, cut into 1/2-inch (1 cm) pieces"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "2 כפות שמן זית כתית מעולה",
+          "1 כף חומץ יין אדום",
+          "1 כפית תערובת תיבול לרוטב איטלקי",
+          "300 גרם (כ-2 כוסות) עגבניות שרי, חצויות",
+          "1 קופסה (425 גרם) זיתים שחורים מגולענים, מסוננים",
+          "4 עלי בזיליקום טריים גדולים, קצוצים דק",
+          "2 בצלים ירוקים, חתוכים לחתיכות של 1 ס\"מ"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "In a medium bowl, whisk together the olive oil, vinegar and dressing mix.",
+      "Add the cherry tomatoes, olives, basil and scallions to the bowl. Toss gently to combine and serve."
+    ],
+    "he": [
+      "בקערה בינונית טורפים יחד את שמן הזית, החומץ ותערובת התיבול.",
+      "מוסיפים לקערה את עגבניות השרי, הזיתים, הבזיליקום והבצל הירוק. מערבבים בעדינות ומגישים."
+    ]
+  },
+  "tips": {
+    "en": "Any dry Italian dressing mix works here, such as Good Seasons.",
+    "he": "אפשר להשתמש בכל תערובת תיבול יבשה לרוטב איטלקי."
+  }
+}
