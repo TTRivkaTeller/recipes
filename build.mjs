@@ -22,7 +22,7 @@ const ICON = {
   baking: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-7h14v7"/><path d="M5 15c2.3 1.4 4.7 1.4 7 0s4.7-1.4 7 0"/><path d="M12 13V9"/><path d="M12 9c-1-1-1-2 0-3 1 1 1 2 0 3z"/></svg>',
   mains: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 11h2M20 11h2"/><path d="M9 7c0-1.2 1-1.2 1-2.4M14 7c0-1.2 1-1.2 1-2.4"/></svg>',
   sides: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8.5 6-14 14-14 0 8-5.5 14-14 14z"/><path d="M5 19l7-7"/></svg>',
-  logo: '<svg viewBox="0 -1.5 24 24" aria-hidden="true"><path d="M6 13.2h12l-1.5 6.6a1.6 1.6 0 0 1-1.6 1.3H9.1a1.6 1.6 0 0 1-1.6-1.3z"/><path d="M10.2 15.2l.3 3.8M13.8 15.2l-.3 3.8"/><path d="M6 13.2a3.6 3.6 0 0 1 .9-7.1A5 5 0 0 1 17.1 6.1a3.6 3.6 0 0 1 .9 7.1"/></svg>',
+  logo: '<svg viewBox="0 -1.5 24 24" aria-hidden="true"><path d="M6 13.2h12l-1.5 6.6a1.6 1.6 0 0 1-1.6 1.3H9.1a1.6 1.6 0 0 1-1.6-1.3z"/><path d="M9.3 13.2l.7 7.9M12 13.2v7.9M14.7 13.2l-.7 7.9"/><path d="M6 13.2a3.6 3.6 0 0 1 .9-7.1A5 5 0 0 1 17.1 6.1a3.6 3.6 0 0 1 .9 7.1"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
   holiday: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M12 12.6l1.1 2.2 2.4.3-1.75 1.7.4 2.4L12 18.1l-2.15 1.1.4-2.4-1.75-1.7 2.4-.3z" fill="currentColor" stroke-width="1"/></svg>',
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
