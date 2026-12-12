@@ -89,7 +89,7 @@ ${seo}<meta name="theme-color" content="#FF5C8A">
 // loads after the page has finished, so it never slows the first view
 window.ml=window.ml||function(){(ml.q=ml.q||[]).push(arguments)};ml('account','1247851');
 addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://assets.mailerlite.com/js/universal.js';document.head.appendChild(s)},1500)});
-window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-KZZKXQJZ';document.head.appendChild(s)},800)});
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DDYP31SHQL');addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-DDYP31SHQL';document.head.appendChild(s)},800)});
 </script>
 <!-- End MailerLite Universal -->
 </head>
