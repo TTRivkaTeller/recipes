@@ -1,0 +1,98 @@
+{
+  "id": "banana-crumb-muffins",
+  "category": "baking",
+  "dateAdded": "2026-12-13",
+  "title": {
+    "en": "Banana Crumb Muffins",
+    "he": "מאפינס בננה עם פירורים"
+  },
+  "description": {
+    "en": "Soft banana muffins with a sweet, cinnamon crumb topping.",
+    "he": "מאפינס בננה רכים עם שכבת פירורים מתוקה בקינמון."
+  },
+  "time": {
+    "en": "35 min",
+    "he": "35 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "20 muffins",
+    "he": "20 מאפינס"
+  },
+  "image": "assets/images/banana-crumb-muffins.jpg",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the muffins",
+        "items": [
+          "3 cups (375g) all-purpose flour",
+          "2 tsp baking soda",
+          "2 tsp baking powder",
+          "1 tsp salt",
+          "6 bananas, mashed",
+          "1 1/2 cups (300g) white sugar",
+          "2 eggs, lightly beaten",
+          "2/3 cup (150g) butter, melted"
+        ]
+      },
+      {
+        "heading": "For the crumb topping",
+        "items": [
+          "2/3 cup (145g) packed brown sugar",
+          "4 tbsp (30g) all-purpose flour",
+          "1/4 tsp ground cinnamon",
+          "2 tbsp (30g) butter"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "למאפינס",
+        "items": [
+          "375 גרם (3 כוסות) קמח לבן",
+          "2 כפיות סודה לשתייה",
+          "2 כפיות אבקת אפייה",
+          "1 כפית מלח",
+          "6 בננות, מעוכות",
+          "300 גרם (1 1/2 כוסות) סוכר לבן",
+          "2 ביצים, טרופות קלות",
+          "150 גרם (2/3 כוס) חמאה, מומסת"
+        ]
+      },
+      {
+        "heading": "לפירורים",
+        "items": [
+          "145 גרם (2/3 כוס דחוסה) סוכר חום",
+          "30 גרם (4 כפות) קמח לבן",
+          "1/4 כפית קינמון טחון",
+          "30 גרם (2 כפות) חמאה"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat the oven to 190°C (375°F). Lightly grease 20 muffin cups (two trays), or line them with paper cases.",
+      "In a large bowl, mix together the 3 cups of flour, the baking soda, baking powder and salt.",
+      "In another bowl, beat together the bananas, white sugar, eggs and melted butter.",
+      "Stir the banana mixture into the flour mixture just until moistened. Spoon the batter into the muffin cups.",
+      "For the topping, mix the brown sugar, 4 tablespoons of flour and the cinnamon in a small bowl. Rub in the 2 tablespoons of butter until it looks like coarse crumbs. Sprinkle over the muffins.",
+      "Bake for 18 to 20 minutes, until a toothpick inserted into the centre of a muffin comes out clean."
+    ],
+    "he": [
+      "מחממים את התנור ל-190 מעלות. משמנים קלות 20 גומות מאפינס (שתי תבניות), או מרפדים בעטרות נייר.",
+      "בקערה גדולה מערבבים את 3 כוסות הקמח, הסודה לשתייה, אבקת האפייה והמלח.",
+      "בקערה אחרת טורפים יחד את הבננות, הסוכר הלבן, הביצים והחמאה המומסת.",
+      "מוסיפים את תערובת הבננות לתערובת הקמח ומערבבים רק עד שהכול נרטב. מחלקים את הבלילה לגומות.",
+      "לפירורים: בקערה קטנה מערבבים את הסוכר החום, 4 כפות הקמח והקינמון. מוסיפים את 2 כפות החמאה ומפוררים באצבעות עד שמתקבלים פירורים גסים. מפזרים מעל המאפינס.",
+      "אופים 18 עד 20 דקות, עד שקיסם שננעץ במרכז מאפין יוצא נקי."
+    ]
+  },
+  "tips": {
+    "en": "Use very ripe, spotty bananas for the sweetest muffins, and don't overmix the batter so they stay soft.",
+    "he": "השתמשו בבננות בשלות מאוד עם נקודות חומות למאפינס מתוקים במיוחד, ואל תערבבו יותר מדי כדי שיישארו רכים."
+  }
+}
