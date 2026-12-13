@@ -1,0 +1,80 @@
+{
+  "id": "swedish-sticky-chocolate-cake",
+  "category": "baking",
+  "dateAdded": "2026-12-13",
+  "title": {
+    "en": "Swedish Sticky Chocolate Cake (Kladdkaka)",
+    "he": "עוגת שוקולד שוודית דביקה"
+  },
+  "description": {
+    "en": "A gooey, fudgy chocolate cake from Sweden, mixed in one bowl with no mixer needed.",
+    "he": "עוגת שוקולד שוודית רכה ודביקה, מערבבים בקערה אחת בלי מיקסר."
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "16 servings",
+    "he": "16 מנות"
+  },
+  "image": "assets/images/swedish-sticky-chocolate-cake.jpg",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "1 cup (125g) all-purpose flour",
+          "1/2 cup (40g) unsweetened cocoa powder",
+          "2 pinches salt",
+          "4 eggs",
+          "2 2/3 cups (530g) white sugar",
+          "2 tbsp vanilla extract",
+          "1 cup (225g) butter, melted"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "125 גרם (1 כוס) קמח לבן",
+          "40 גרם (1/2 כוס) אבקת קקאו לא ממותקת",
+          "2 קורט מלח",
+          "4 ביצים",
+          "530 גרם (2 2/3 כוסות) סוכר לבן",
+          "2 כפות תמצית וניל",
+          "225 גרם (1 כוס) חמאה, מומסת"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Heat the oven to 150°C (300°F). Lightly grease a 20 cm (8-inch) pie dish.",
+      "Sift the flour, cocoa powder and salt together into a bowl and set aside.",
+      "In a large bowl, stir the eggs into the sugar until smooth.",
+      "Add the flour mixture and stir just until combined.",
+      "Pour in the vanilla and the melted butter and stir until everything is well mixed. Pour into the pie dish.",
+      "Bake on the lower rack for 35 minutes, until the centre is just slightly set.",
+      "Let the cake cool in the dish for 1 hour. Serve warm, or chill overnight and serve cold."
+    ],
+    "he": [
+      "מחממים את התנור ל-150 מעלות. משמנים קלות תבנית פאי בקוטר 20 ס\"מ.",
+      "מנפים יחד את הקמח, הקקאו והמלח לקערה ומניחים בצד.",
+      "בקערה גדולה מערבבים את הביצים עם הסוכר עד שהתערובת חלקה.",
+      "מוסיפים את תערובת הקמח ומערבבים רק עד שהכול מתאחד.",
+      "מוסיפים את הווניל והחמאה המומסת ומערבבים היטב. יוצקים לתבנית.",
+      "אופים בשלב התחתון של התנור 35 דקות, עד שהמרכז מתייצב רק מעט.",
+      "מצננים את העוגה בתבנית שעה. מגישים חמה, או מקררים לילה ומגישים קרה."
+    ]
+  },
+  "tips": {
+    "en": "The middle should stay soft and gooey, so don't overbake it. A little whipped cream on the side is lovely.",
+    "he": "המרכז צריך להישאר רך ודביק, אז אל תאפו יותר מדי. מעט קצפת לצד העוגה משלימה אותה נהדר."
+  }
+}

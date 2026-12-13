@@ -192,7 +192,7 @@ const CUISINE = {
   Jewish: ['bagels', 'brownie-hamantaschen', 'chocolate-babka', 'classic-chicken-soup', 'grape-juice-chicken', 'homemade-donuts', 'honey-cake', 'kneidelach', 'potato-kugel', 'potato-latkes', 'tastiest-spelt-challah', 'unstuffed-cabbage'],
   Yemenite: ['yemenite-meat-soup'], 'Middle Eastern': ['resek-tomato-dip', 'cherry-tomato-olive-salad'],
   Italian: ['lasagna', 'pizza-dough', 'quick-focaccia', 'courgettes-tomato-sauce'], Japanese: ['sushi-rice'], Indian: ['chicken-curry'],
-  French: ['whole-wheat-crepes', 'basic-meringues'], British: ['shepherds-pie'],
+  French: ['whole-wheat-crepes', 'basic-meringues'], British: ['shepherds-pie'], Swedish: ['swedish-sticky-chocolate-cake'],
 };
 const CUISINE_OF = {};
 for (const [c, ids] of Object.entries(CUISINE)) for (const id of ids) CUISINE_OF[id] = c;
