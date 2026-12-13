@@ -188,6 +188,16 @@ function holidaysPage(sel) {
     image: list.find((r) => r.image)?.image, jsonld: { '@context': 'https://schema.org', '@type': 'ItemList', name: `${t.en} · ${t.he}`, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}/${r.id}` })) } });
 }
 
+const CUISINE = {
+  Jewish: ['bagels', 'brownie-hamantaschen', 'chocolate-babka', 'classic-chicken-soup', 'grape-juice-chicken', 'homemade-donuts', 'honey-cake', 'kneidelach', 'potato-kugel', 'potato-latkes', 'tastiest-spelt-challah', 'unstuffed-cabbage'],
+  Yemenite: ['yemenite-meat-soup'], 'Middle Eastern': ['resek-tomato-dip', 'cherry-tomato-olive-salad'],
+  Italian: ['lasagna', 'pizza-dough', 'quick-focaccia', 'courgettes-tomato-sauce'], Japanese: ['sushi-rice'], Indian: ['chicken-curry'],
+  French: ['whole-wheat-crepes', 'basic-meringues'], British: ['shepherds-pie'],
+};
+const CUISINE_OF = {};
+for (const [c, ids] of Object.entries(CUISINE)) for (const id of ids) CUISINE_OF[id] = c;
+const stepName = (t) => { const first = t.split(/(?<=[.!?])\s/)[0].replace(/[.!?]+$/, ''); return first.length <= 60 ? first : first.slice(0, 57).replace(/\s+\S*$/, '') + '…'; };
+
 function recipeLd(r) {
   const n = minutes(r);
   const ld = {
@@ -199,11 +209,11 @@ function recipeLd(r) {
     author: { '@type': 'Organization', name: SITE_NAME.en, url: SITE_URL + '/' },
     recipeCategory: CATS[r.category]?.en,
     keywords: [r.title.he, r.title.en, 'מתכון לילדים', 'מתכונים לילדים', ...(HE_KEYS[r.category] || []), 'מתכון בעברית ובאנגלית', 'kids recipe', 'family recipe', 'bilingual recipe'].join(', '),
-    recipeCuisine: undefined,
+    recipeCuisine: r.cuisine || CUISINE_OF[r.id] || 'American',
     inLanguage: ['en', 'he'],
     recipeYield: r.makes?.en || undefined,
     recipeIngredient: (r.ingredients?.en || []).flatMap((g) => g.items),
-    recipeInstructions: (r.steps?.en || []).map((t) => ({ '@type': 'HowToStep', text: t })),
+    recipeInstructions: (r.steps?.en || []).map((t, i) => ({ '@type': 'HowToStep', position: i + 1, name: stepName(t), text: t, url: `${SITE_URL}/${r.id}#step-${i + 1}` })),
   };
   if (r.image) ld.image = [`${SITE_URL}/${r.image}`];
   if (n) ld.totalTime = `PT${Math.floor(n / 60) ? Math.floor(n / 60) + 'H' : ''}${n % 60 ? (n % 60) + 'M' : ''}`;
@@ -318,7 +328,7 @@ function recipePage(r) {
       </ul>`;
   }).join('');
   const steps = (r.steps.en || []).map((st, i) => `
-        <li><div class="bi-en" lang="en" dir="ltr">${paragraphs(st)}</div><span class="num n${i % 4}">${i + 1}</span><div class="bi-he" lang="he" dir="rtl">${paragraphs((r.steps.he || [])[i] || '')}</div></li>`).join('');
+        <li id="step-${i + 1}"><div class="bi-en" lang="en" dir="ltr">${paragraphs(st)}</div><span class="num n${i % 4}">${i + 1}</span><div class="bi-he" lang="he" dir="rtl">${paragraphs((r.steps.he || [])[i] || '')}</div></li>`).join('');
   const tip = r.tips?.en || r.tips?.he ? `
     <section class="tip bi-tip">
       <div lang="en" dir="ltr"><h2>Tip</h2>${paragraphs(r.tips.en || '')}</div>
