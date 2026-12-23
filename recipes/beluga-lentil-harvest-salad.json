@@ -1,0 +1,104 @@
+{
+  "id": "beluga-lentil-harvest-salad",
+  "category": "sides",
+  "dateAdded": "2026-12-23",
+  "title": {
+    "en": "Beluga Lentil Harvest Salad",
+    "he": "סלט עדשים שחורות ובטטה"
+  },
+  "description": {
+    "en": "A colorful, hearty salad with tender black lentils, sweet cranberries and crispy sweet potato chips.",
+    "he": "סלט צבעוני ומשביע עם עדשים שחורות רכות, חמוציות מתוקות וצ'יפס בטטה פריך."
+  },
+  "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "4 servings",
+    "he": "4 מנות"
+  },
+  "image": "assets/images/beluga-lentil-harvest-salad.jpg",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the salad",
+        "items": [
+          "1 cup (200g) beluga lentils, rinsed",
+          "6 cups mixed greens or butter lettuce",
+          "1/2 medium red onion, thinly sliced",
+          "1/2 cup (50g) sliced almonds",
+          "1/2 cup (60g) dried cranberries",
+          "1/2 cup (55g) sun-dried tomatoes (oil-packed or rehydrated), chopped",
+          "1 large sweet potato",
+          "2 tbsp olive oil",
+          "Salt and pepper, to taste"
+        ]
+      },
+      {
+        "heading": "For the dressing (optional)",
+        "items": [
+          "3 tbsp balsamic vinegar",
+          "2 tbsp olive oil",
+          "1 tsp Dijon mustard",
+          "1 tsp honey or maple syrup",
+          "Salt and pepper, to taste"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לסלט",
+        "items": [
+          "200 גרם (1 כוס) עדשים שחורות (בלוגה), שטופות",
+          "6 כוסות עלים ירוקים מעורבים או חסה",
+          "1/2 בצל סגול בינוני, פרוס דק",
+          "50 גרם (1/2 כוס) שקדים פרוסים",
+          "60 גרם (1/2 כוס) חמוציות מיובשות",
+          "55 גרם (1/2 כוס) עגבניות מיובשות (בשמן או מושרות במים), קצוצות",
+          "1 בטטה גדולה",
+          "2 כפות שמן זית",
+          "מלח ופלפל, לפי הטעם"
+        ]
+      },
+      {
+        "heading": "לרוטב (לא חובה)",
+        "items": [
+          "3 כפות חומץ בלסמי",
+          "2 כפות שמן זית",
+          "1 כפית חרדל דיז'ון",
+          "1 כפית דבש או סירופ מייפל",
+          "מלח ופלפל, לפי הטעם"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Put the lentils in a medium saucepan with 3 cups (720ml) water and a pinch of salt. Bring to a boil, then lower the heat and simmer for 20 to 25 minutes, until tender but still firm. Drain and let cool.",
+      "Make the sweet potato chips. Heat the oven to 190°C (375°F). Slice the sweet potato very thinly with a mandoline or sharp knife, and toss with the olive oil, salt and pepper. Arrange in a single layer on a baking sheet and bake for 15 to 20 minutes, flipping halfway, until crispy and golden. Set aside to cool.",
+      "Toast the almonds in a dry skillet over medium heat for 3 to 4 minutes, stirring often, until fragrant and lightly golden. Set aside to cool.",
+      "For a milder onion flavor, soak the sliced red onion in cold water for 5 to 10 minutes, then drain.",
+      "If you're making the dressing, whisk together the balsamic vinegar, olive oil, mustard, honey, salt and pepper. Set aside.",
+      "Arrange the greens in a large bowl or on individual plates. Top with the cooled lentils, red onion, toasted almonds, cranberries and sun-dried tomatoes. Finish with the sweet potato chips.",
+      "Serve right away with the dressing on the side, a light drizzle, or no dressing at all."
+    ],
+    "he": [
+      "שמים את העדשים בסיר בינוני עם 720 מ\"ל (3 כוסות) מים וקורט מלח. מביאים לרתיחה, מנמיכים את האש ומבשלים 20 עד 25 דקות, עד שהעדשים רכות אבל עדיין יציבות. מסננים ומניחים להתקרר.",
+      "מכינים צ'יפס בטטה. מחממים את התנור ל-190 מעלות. פורסים את הבטטה דק מאוד במנדולינה או בסכין חדה, ומערבבים עם שמן הזית, המלח והפלפל. מסדרים בשכבה אחת על תבנית ואופים 15 עד 20 דקות, והופכים באמצע האפייה, עד שהצ'יפס פריך וזהוב. מניחים בצד להתקרר.",
+      "קולים את השקדים במחבת יבשה על אש בינונית 3 עד 4 דקות, תוך ערבוב תכוף, עד שהם ריחניים וזהובים מעט. מניחים בצד להתקרר.",
+      "לטעם בצל עדין יותר, משרים את פרוסות הבצל הסגול במים קרים 5 עד 10 דקות ומסננים.",
+      "אם מכינים את הרוטב, טורפים יחד את החומץ הבלסמי, שמן הזית, החרדל, הדבש, המלח והפלפל. מניחים בצד.",
+      "מסדרים את העלים הירוקים בקערה גדולה או בצלחות אישיות. מפזרים מעל את העדשים שהתקררו, הבצל הסגול, השקדים הקלויים, החמוציות והעגבניות המיובשות. מסיימים עם צ'יפס הבטטה.",
+      "מגישים מיד עם הרוטב בצד, עם זילוף קל, או בלי רוטב בכלל."
+    ]
+  },
+  "tips": {
+    "en": "",
+    "he": ""
+  }
+}
