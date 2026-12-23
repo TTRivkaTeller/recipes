@@ -1,0 +1,114 @@
+{
+  "id": "shredded-beef-pizza",
+  "category": "mains",
+  "dateAdded": "2026-12-23",
+  "title": {
+    "en": "Shredded Beef Pizza",
+    "he": "פיצה עם בשר מפורק"
+  },
+  "description": {
+    "en": "A crispy, cheese-free pizza piled with tender beef and drizzled with spicy mayo.",
+    "he": "פיצה פריכה בלי גבינה, עם בשר רך ומפורק וזילוף של מיונז חריף."
+  },
+  "time": {
+    "en": "20 min",
+    "he": "20 דקות"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "1 pizza",
+    "he": "פיצה אחת"
+  },
+  "image": "",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "For the pizza",
+        "items": [
+          "1 ball pizza dough (homemade or frozen), or 1 ready-baked crust",
+          "3 tbsp tomato paste",
+          "3 tbsp water",
+          "1/2 tsp Italian seasoning",
+          "1/4 tsp garlic powder",
+          "2 cups cooked shredded beef, ready-made or homemade (see below)",
+          "2 tbsp dairy-free Caesar dressing, for drizzling"
+        ]
+      },
+      {
+        "heading": "For the spicy mayo",
+        "items": [
+          "4 heaping tbsp mayonnaise",
+          "1 1/2 tsp sriracha sauce",
+          "1 dash soy sauce",
+          "1 tsp lemon juice"
+        ]
+      },
+      {
+        "heading": "For homemade shredded beef (optional)",
+        "items": [
+          "2-3 lb (900g-1.4kg) second-cut brisket",
+          "2 cups (480ml) BBQ sauce, plus a little extra for mixing",
+          "Water, to cover"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "לפיצה",
+        "items": [
+          "1 כדור בצק פיצה (ביתי או קפוא), או 1 בסיס פיצה אפוי מוכן",
+          "3 כפות רסק עגבניות",
+          "3 כפות מים",
+          "1/2 כפית תיבול איטלקי",
+          "1/4 כפית אבקת שום",
+          "2 כוסות בשר בקר מבושל ומפורק, קנוי או ביתי (ראו בהמשך)",
+          "2 כפות רוטב קיסר פרווה, לזילוף"
+        ]
+      },
+      {
+        "heading": "למיונז החריף",
+        "items": [
+          "4 כפות גדושות מיונז",
+          "1 1/2 כפיות רוטב סריראצ'ה",
+          "1 טפטוף רוטב סויה",
+          "1 כפית מיץ לימון"
+        ]
+      },
+      {
+        "heading": "לבשר מפורק ביתי (לא חובה)",
+        "items": [
+          "900 גרם-1.4 ק\"ג (2-3 lb) בשר חזה בקר (בריסקט), החלק השמן",
+          "480 מ\"ל (2 כוסות) רוטב ברביקיו, ועוד מעט לערבוב",
+          "מים, לכיסוי"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "If you're making your own beef, do this first (allow about 4 extra hours). Put the brisket in a 9x13 inch (23x33 cm) pan, add the BBQ sauce and enough water to cover, and cover the pan tightly. Bake at 180°C (350°F) for 4 hours. Shred with two forks and mix in a little fresh BBQ sauce.",
+      "Heat the oven to 260°C (500°F), or as hot as it goes. Roll out the dough on a sheet of baking paper that is safe for high heat.",
+      "Mix the tomato paste, water, Italian seasoning and garlic powder. Spread over the dough.",
+      "Scatter the shredded beef evenly on top.",
+      "Slide the pizza, still on its paper, straight onto the oven rack so the bottom gets crispy. Bake for 8 to 9 minutes, until the crust is golden. A ready-baked crust can go on a baking tray instead.",
+      "While it bakes, stir together the mayonnaise, sriracha, soy sauce and lemon juice.",
+      "Drizzle the hot pizza with the spicy mayo and Caesar dressing, slice and serve."
+    ],
+    "he": [
+      "אם מכינים את הבשר בבית, מתחילים בו (צריך כ-4 שעות נוספות). מניחים את הבשר בתבנית 23x33 ס\"מ, מוסיפים את רוטב הברביקיו ומים עד לכיסוי, ומכסים היטב. אופים ב-180 מעלות במשך 4 שעות. מפרקים בעזרת שני מזלגות ומערבבים עם מעט רוטב ברביקיו טרי.",
+      "מחממים את התנור ל-260 מעלות, או לחום הגבוה ביותר שלו. מרדדים את הבצק על נייר אפייה שמתאים לחום גבוה.",
+      "מערבבים את רסק העגבניות, המים, התיבול האיטלקי ואבקת השום. מורחים על הבצק.",
+      "מפזרים מעל את הבשר המפורק באופן אחיד.",
+      "מחליקים את הפיצה עם הנייר ישירות על רשת התנור, כדי שהתחתית תהיה פריכה. אופים 8 עד 9 דקות, עד שהבצק מזהיב. בסיס אפוי מוכן אפשר לאפות על תבנית.",
+      "בזמן האפייה מערבבים את המיונז, הסריראצ'ה, רוטב הסויה ומיץ הלימון.",
+      "מזלפים על הפיצה החמה את המיונז החריף ורוטב הקיסר, פורסים ומגישים."
+    ]
+  },
+  "tips": {
+    "en": "Leftover roast works beautifully: shred it while warm and mix in a little BBQ sauce.",
+    "he": "גם שאריות צלי מצוינות כאן: מפרקים כשהבשר חם ומערבבים עם מעט רוטב ברביקיו."
+  }
+}
