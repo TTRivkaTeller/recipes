@@ -1,0 +1,84 @@
+{
+  "id": "yapchik",
+  "category": "mains",
+  "dateAdded": "2026-12-25",
+  "title": {
+    "en": "Yapchik",
+    "he": "יאפצ'יק"
+  },
+  "description": {
+    "en": "Overnight potato kugel with tender meat inside, a cosy main dish for Shabbos.",
+    "he": "קוגל תפוחי אדמה עם בשר רך בפנים, בבישול של לילה שלם. מנה עיקרית מפנקת לשבת."
+  },
+  "time": {
+    "en": "24 hours (overnight)",
+    "he": "24 שעות (לילה שלם)"
+  },
+  "level": {
+    "en": "Easy",
+    "he": "קל"
+  },
+  "makes": {
+    "en": "8 servings",
+    "he": "8 מנות"
+  },
+  "image": "assets/images/yapchik.jpg",
+  "ingredients": {
+    "en": [
+      {
+        "heading": "",
+        "items": [
+          "10-12 russet potatoes",
+          "2 onions, quartered",
+          "4 eggs, beaten",
+          "2-4 tablespoons schmaltz or oil",
+          "6 or more semi-thick slices of meat, such as minute steaks or flanken",
+          "Salt and pepper to taste"
+        ]
+      }
+    ],
+    "he": [
+      {
+        "heading": "",
+        "items": [
+          "10-12 תפוחי אדמה",
+          "2 בצלים, חתוכים לרבעים",
+          "4 ביצים טרופות",
+          "2-4 כפות שמאלץ (שומן עוף) או שמן",
+          "6 פרוסות בשר או יותר, בעובי בינוני, כמו סטייק דקה או שפונדרה",
+          "מלח ופלפל לפי הטעם"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "en": [
+      "Grate the potatoes and onions in a food processor or by hand.",
+      "Rinse under cold water and squeeze out the liquid.",
+      "Mix with the beaten eggs, schmaltz or oil, and salt and pepper (if using).",
+      "Put balls of aluminum foil on the bottom of the slow cooker. This keeps the kugel from burning on the bottom.",
+      "Add water to about 1/2 to 3/4 of the way up the foil balls.",
+      "Fill a slow cooker liner bag halfway with the potato mixture.",
+      "Cut the meat slices in half and place them over the potato mixture.",
+      "Cover the meat with the remaining potato mixture.",
+      "Place the bag on top of the foil balls and close it with a loose knot.",
+      "Cover the slow cooker and cook on low heat overnight."
+    ],
+    "he": [
+      "מגררים את תפוחי האדמה והבצלים במעבד מזון או ביד.",
+      "שוטפים במים קרים וסוחטים היטב את הנוזלים.",
+      "מערבבים עם הביצים הטרופות, השמאלץ או השמן, ומלח ופלפל (אם רוצים).",
+      "מניחים כדורים של נייר כסף בתחתית סיר הבישול האיטי. כך הקוגל לא נשרף מלמטה.",
+      "מוסיפים מים עד לגובה של 1/2 עד 3/4 מכדורי נייר הכסף.",
+      "ממלאים חצי משקית בישול לסיר איטי בתערובת תפוחי האדמה.",
+      "חותכים את פרוסות הבשר לחצי ומניחים על תערובת תפוחי האדמה.",
+      "מכסים את הבשר בשאר תערובת תפוחי האדמה.",
+      "מניחים את השקית על כדורי נייר הכסף וסוגרים בקשר רפוי.",
+      "מכסים את הסיר ומבשלים על חום נמוך במשך הלילה."
+    ]
+  },
+  "tips": {
+    "en": "Start it at about noon the day before Shabbos.",
+    "he": "כדאי להתחיל בסביבות הצהריים, יום לפני שבת."
+  }
+}

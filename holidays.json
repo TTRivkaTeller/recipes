@@ -1,7 +1,7 @@
 [
   { "id": "shabbat", "emoji": "🕯️", "title": { "en": "Shabbat", "he": "שבת" },
     "description": { "en": "Challah, soup and cosy Friday-night favourites kids can help make.", "he": "חלה, מרק ומאכלים אהובים לליל שבת שילדים יכולים לעזור להכין." },
-    "recipes": ["tastiest-spelt-challah", "classic-chicken-soup", "kneidelach", "potato-kugel", "grape-juice-chicken", "yemenite-meat-soup", "chocolate-babka"] },
+    "recipes": ["tastiest-spelt-challah", "classic-chicken-soup", "kneidelach", "potato-kugel", "grape-juice-chicken", "yemenite-meat-soup", "chocolate-babka", "yapchik"] },
   { "id": "rosh-hashana", "emoji": "🍎", "title": { "en": "Rosh Hashana", "he": "ראש השנה" },
     "description": { "en": "Sweet recipes with honey and apples for a sweet new year.", "he": "מתכונים מתוקים עם דבש ותפוחים לשנה טובה ומתוקה." },
     "recipes": ["honey-cake", "apple-crumb-pie", "honey-carrot-basmati-rice", "honey-garlic-green-beans", "sriracha-honey-chicken", "tastiest-spelt-challah"] },
