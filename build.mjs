@@ -142,7 +142,7 @@ ${body}
       <p class="foot-tag">${esc(TAGLINE.he)}</p>
       <p class="small">מתכונים אלה נאספו ועובדו במשך הזמן ממשפחה, חברים, ספרי בישול ואתרי אינטרנט. למרות שאיננו זוכרים את כל המקורות, אנו מודים לכל מי ששיתף אותם.</p>
     </div>
-    <p class="foot-copy small">© ${new Date().getFullYear()} Rivka Teller et al.</p>
+    <p class="foot-copy small">© ${new Date().getFullYear()} a justryt production - justryt.co.il</p>
   </div>
 </footer>
 <script src="assets/app.js?v=${VERSION}" defer></script>
